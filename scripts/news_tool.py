@@ -17,7 +17,7 @@ Commands
                           'now' does this automatically for today's date.
   stats [FILE ...]        Recalculate the Daily Statistics block from the table rows
                           (default: every file in news/).
-  feeds [SINCE]           List items from feeds/items.json (mirrored hourly from the
+  feeds [SINCE] [--desc]  List items from feeds/items.json (mirrored hourly from the
                           core RSS feeds by the GitHub Action) published since SINCE
                           ('YYYY-MM-DD HH:MM' Amman, 'today', or default: the collect
                           window start), with Amman times and whether each URL is
@@ -167,6 +167,8 @@ def cmd_feeds(args):
         print("feeds/items.json not found: run the 'Fetch news feeds' GitHub Action first.")
         sys.exit(1)
     data = json.loads(f.read_text(encoding="utf-8"))
+    desc = "--desc" in args
+    args = [a for a in args if a != "--desc"]
     if args and args[0] == "today":
         since = now.replace(hour=0, minute=0, second=0, microsecond=0)
     elif args:
@@ -194,6 +196,8 @@ def cmd_feeds(args):
         link = it.get("link", "")
         mark = "IN FILE" if link and link.split("?")[0] in known else "new"
         print(f"{t:%Y-%m-%d %H:%M} | {it['source']} | {mark} | {it.get('title','')} | {link}")
+        if desc and it.get("description"):
+            print("    " + it["description"])
     print(f"\n{n} item(s)")
 
 

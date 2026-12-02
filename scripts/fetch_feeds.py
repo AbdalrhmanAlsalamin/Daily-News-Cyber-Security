@@ -6,7 +6,9 @@ daily news files can only reach GitHub. This script runs on GitHub, saves every 
 as raw XML plus one merged feeds/items.json, and `news_tool.py feeds` reads that file.
 Only the Python standard library is used.
 """
+import html
 import json
+import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -50,6 +52,11 @@ def parse_date(s):
     return d.astimezone(timezone.utc).isoformat()
 
 
+def clean(text, n=600):
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
+    return re.sub(r"\s+", " ", text).strip()[:n]
+
+
 def items(publisher, data):
     root = ET.fromstring(data)
     out = []
@@ -58,6 +65,7 @@ def items(publisher, data):
                     "title": (it.findtext("title") or "").strip(),
                     "link": (it.findtext("link") or "").strip(),
                     "published_utc": parse_date(it.findtext("pubDate")),
+                    "description": clean(it.findtext("description")),
                     "categories": [c.text.strip() for c in it.findall("category") if c.text]})
     for it in root.iter(ATOM + "entry"):
         link = it.find(ATOM + "link")
@@ -65,6 +73,7 @@ def items(publisher, data):
                     "title": (it.findtext(ATOM + "title") or "").strip(),
                     "link": link.get("href", "") if link is not None else "",
                     "published_utc": parse_date(it.findtext(ATOM + "published") or it.findtext(ATOM + "updated")),
+                    "description": clean(it.findtext(ATOM + "summary") or it.findtext(ATOM + "content")),
                     "categories": []})
     return out
 
