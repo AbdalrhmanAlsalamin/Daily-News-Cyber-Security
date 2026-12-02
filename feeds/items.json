@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T15:02:54+00:00",
+ "fetched_utc": "2026-12-02T16:02:42+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,42 @@
   }
  },
  "items": [
+  {
+   "source": "Krebs on Security",
+   "title": "Lawmakers Probe Data Security at ID Verification Firms",
+   "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "published_utc": "2026-12-02T15:17:48+00:00",
+   "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
+   "categories": [
+    "A Little Sunshine",
+    "Data Breaches",
+    "The Coming Storm",
+    "Clear Secure",
+    "Craig Allen Keefner",
+    "id.me",
+    "idscan.net",
+    "Intellicheck",
+    "Nexus",
+    "Persona Identities",
+    "The Industry Group"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+   "published_utc": "2026-12-02T14:57:04+00:00",
+   "description": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Artex Flaw Turns Websites into Platforms for Attacker Commands",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
+   "published_utc": "2026-12-02T14:46:10+00:00",
+   "description": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
@@ -885,14 +921,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-   "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-   "published_utc": "2026-11-24T16:54:07+00:00",
-   "description": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for command-and-control (C2) and deploys Homa, a post-compromise framework that's a reimplementation of",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "How Southeastern University Got a Handle on Its Data",
    "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
@@ -1159,14 +1187,6 @@
    "categories": []
   },
   {
-   "source": "Dark Reading",
-   "title": "Ransomware Attacks Increase Behind AI, but Payments Decline",
-   "link": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
-   "published_utc": "2026-11-16T19:56:05+00:00",
-   "description": "Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.",
-   "categories": []
-  },
-  {
    "source": "Krebs on Security",
    "title": "Who Runs the Ransomware Group Qilin?",
    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
@@ -1356,31 +1376,6 @@
     "VexPay",
     "WS Management and Advisory Corporation",
     "Xeltox Enterprises"
-   ]
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "Microsoft Patches More Than 1,400 Security Flaws",
-   "link": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
-   "published_utc": "2026-10-13T23:24:53+00:00",
-   "description": "Microsoft today issued updates to fix more than 1,400 security vulnerabilities in its Windows operating systems and other software. Today's epic patch batch dwarfs September's record of nearly 1,000 fixes, which was already about ten times the normal monthly patch load from Redmond.",
-   "categories": [
-    "Security Tools",
-    "The Coming Storm",
-    "Time to Patch",
-    ".NET",
-    "Cisco Talos",
-    "CVE-2026-108398",
-    "CVE-2026-96951",
-    "Fortra",
-    "microsoft",
-    "Patch Tuesday October 2026",
-    "sans internet storm center",
-    "Satnam Narang",
-    "Tenable",
-    "Tyler Reguly",
-    "Windows 10 updates",
-    "Windows shell"
    ]
   }
  ]
