@@ -1,0 +1,36 @@
+name: Fetch news feeds
+
+# Mirrors the core RSS feeds into feeds/ so the hourly Claude run (which can only
+# reach GitHub) can read them. Runs before each hourly run and on demand.
+on:
+  schedule:
+    - cron: "45 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-feeds
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download feeds
+        run: python3 scripts/fetch_feeds.py
+      - name: Commit if changed
+        run: |
+          git config user.name "Abdalrhman Alsalamin"
+          git config user.email "AbdalrhmanAlsalamin@users.noreply.github.com"
+          git add feeds
+          if git diff --cached --quiet; then echo "No feed changes"; exit 0; fi
+          git commit -m "Update news feeds - $(TZ=Asia/Amman date '+%Y-%m-%d %H:%M') Asia/Amman"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1

@@ -17,6 +17,11 @@ Commands
                           'now' does this automatically for today's date.
   stats [FILE ...]        Recalculate the Daily Statistics block from the table rows
                           (default: every file in news/).
+  feeds [SINCE]           List items from feeds/items.json (mirrored hourly from the
+                          core RSS feeds by the GitHub Action) published since SINCE
+                          ('YYYY-MM-DD HH:MM' Amman, 'today', or default: the collect
+                          window start), with Amman times and whether each URL is
+                          already in a daily file.
   validate [FILE ...]     Check table shape, categories, URLs, exploit-status values
                           and duplicate URLs/CVEs across all days. Exit 1 on errors.
 
@@ -153,6 +158,43 @@ def cmd_find(terms):
                 print(f"{f.relative_to(ROOT)}:{ln}: {title}")
                 hits += 1
     print(f"{hits} matching record(s)")
+
+
+def cmd_feeds(args):
+    now = datetime.now(TZ)
+    f = ROOT / "feeds" / "items.json"
+    if not f.exists():
+        print("feeds/items.json not found: run the 'Fetch news feeds' GitHub Action first.")
+        sys.exit(1)
+    data = json.loads(f.read_text(encoding="utf-8"))
+    if args and args[0] == "today":
+        since = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    elif args:
+        since = datetime.strptime(" ".join(args)[:16], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
+    else:
+        since = window_start(now)
+    fetched = data.get("fetched_utc")
+    if fetched:
+        age = now - datetime.fromisoformat(fetched)
+        print(f"Feeds fetched  : {datetime.fromisoformat(fetched).astimezone(TZ):%Y-%m-%d %H:%M} Amman "
+              f"({int(age.total_seconds() // 60)} min ago)")
+    for pub, st in data.get("status", {}).items():
+        if not st.get("ok"):
+            print(f"FEED FAILED    : {pub}: {st.get('error')}")
+    known = "\n".join(p.read_text(encoding="utf-8") for p in daily_files())
+    print(f"Items since    : {since:%Y-%m-%d %H:%M} Amman\n")
+    n = 0
+    for it in data.get("items", []):
+        if not it.get("published_utc"):
+            continue
+        t = datetime.fromisoformat(it["published_utc"]).astimezone(TZ)
+        if t < since:
+            continue
+        n += 1
+        link = it.get("link", "")
+        mark = "IN FILE" if link and link.split("?")[0] in known else "new"
+        print(f"{t:%Y-%m-%d %H:%M} | {it['source']} | {mark} | {it.get('title','')} | {link}")
+    print(f"\n{n} item(s)")
 
 
 def cmd_new_file(args):
@@ -320,7 +362,8 @@ def cmd_usage(args):
 
 if __name__ == "__main__":
     cmds = {"now": cmd_now, "find": cmd_find, "new-file": cmd_new_file,
-            "stats": cmd_stats, "validate": cmd_validate, "finish": cmd_finish, "usage": cmd_usage}
+            "stats": cmd_stats, "validate": cmd_validate, "finish": cmd_finish, "usage": cmd_usage,
+            "feeds": cmd_feeds}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         print(__doc__)
         sys.exit(2)
