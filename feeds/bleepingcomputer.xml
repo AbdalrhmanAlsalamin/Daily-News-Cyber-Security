@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+        xmlns:content="http://purl.org/rss/1.0/modules/content/"
+        xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+        xmlns:dc="http://purl.org/dc/elements/1.1/"
+        xmlns:atom="http://www.w3.org/2005/Atom"
+        >
+
+<channel>
+        <title>BleepingComputer</title>
+
+        <link>https://www.bleepingcomputer.com/</link>
+        <description>BleepingComputer - All Stories</description>
+        <pubDate>Wed, 02 Dec 2026 12:11:06 GMT</pubDate>
+        <generator>https://www.bleepingcomputer.com/</generator>
+        <language>en</language>
+        <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
+        
+ <item>
+        <title>HPE warns of hardcoded credentials in Networking COP platform</title>
+        <link>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</link>
+        <pubDate>Wed, 02 Dec 2026 06:31:04 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</guid>
+        <description><![CDATA[Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]]]></description>
+ </item>
+
+ <item>
+        <title>FBI warns of scammers impersonating European venture capitalists</title>
+        <link>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</link>
+        <pubDate>Wed, 02 Dec 2026 05:16:28 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[CryptoCurrency]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</guid>
+        <description><![CDATA[The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Google upgrades Android security and scam protection features</title>
+        <link>https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</link>
+        <pubDate>Wed, 02 Dec 2026 03:54:02 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Google]]></category>
+
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</guid>
+        <description><![CDATA[Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Docker Sandboxes bug could leak AI API keys via malicious updates</title>
+        <link>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</link>
+        <pubDate>Tue, 01 Dec 2026 16:59:05 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Artificial Intelligence]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</guid>
+        <description><![CDATA[A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Fake 2FA and AI apps on Microsoft Store hide backdoors</title>
+        <link>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</link>
+        <pubDate>Tue, 01 Dec 2026 15:35:25 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
+        <description><![CDATA[Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]]]></description>
+ </item>
+
+ <item>
+        <title>UK probes suspected AI-powered cyberattack on pensions department</title>
+        <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
+        <pubDate>Tue, 01 Dec 2026 14:59:41 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Artificial Intelligence]]></category>
+
+        <category><![CDATA[Government]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
+        <description><![CDATA[The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Canada says AI-driven attack breached its export permit system</title>
+        <link>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</link>
+        <pubDate>Tue, 01 Dec 2026 13:07:57 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Artificial Intelligence]]></category>
+
+        <category><![CDATA[Government]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</guid>
+        <description><![CDATA[Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Anthropic cryptography disclosure draws backlash after RSA panic</title>
+        <link>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</link>
+        <pubDate>Tue, 01 Dec 2026 12:50:15 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/</guid>
+        <description><![CDATA[Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]]]></description>
+ </item>
+
+ <item>
+        <title>Google lets users opt out of AI training on Search activity without disabling Search history</title>
+        <link>https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</link>
+        <pubDate>Tue, 01 Dec 2026 11:10:33 -0500</pubDate>
+        <dc:creator>Mayank Parmar</dc:creator>
+        
+        <category><![CDATA[Google]]></category>
+
+        <category><![CDATA[Software]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</guid>
+        <description><![CDATA[Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Why the Service Desk Must Rethink Identity Verification</title>
+        <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
+        <pubDate>Tue, 01 Dec 2026 10:01:11 -0500</pubDate>
+        <dc:creator>Sponsored by Specops Software</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
+        <description><![CDATA[AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Japan's largest power company JERA hacked, operations unaffected</title>
+        <link>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</link>
+        <pubDate>Tue, 01 Dec 2026 09:18:36 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</guid>
+        <description><![CDATA[JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]]]></description>
+ </item>
+
+ <item>
+        <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
+        <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</link>
+        <pubDate>Tue, 01 Dec 2026 08:08:08 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</guid>
+        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Microsoft rolls out Entra ID MFA checks to block automated fraud</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</link>
+        <pubDate>Tue, 01 Dec 2026 06:56:28 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</guid>
+        <description><![CDATA[Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]]]></description>
+ </item>
+
+ <item>
+        <title>CISA warns of hackers using AI tools to target federal agencies</title>
+        <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</link>
+        <pubDate>Tue, 01 Dec 2026 05:47:28 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
+        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Xerox replacing UK printer QR labels after old domain serves porn</title>
+        <link>https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</link>
+        <pubDate>Tue, 01 Dec 2026 02:00:00 -0500</pubDate>
+        <dc:creator>Ax Sharma</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</guid>
+        <description><![CDATA[Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]]]></description>
+ </item>
+
+</channel>
+</rss>

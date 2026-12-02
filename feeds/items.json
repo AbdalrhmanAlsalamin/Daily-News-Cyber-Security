@@ -1,0 +1,1253 @@
+{
+ "fetched_utc": "2026-12-02T12:17:33+00:00",
+ "status": {
+  "The Hacker News": {
+   "ok": true,
+   "items": 50
+  },
+  "BleepingComputer": {
+   "ok": true,
+   "items": 15
+  },
+  "SecurityWeek": {
+   "ok": true,
+   "items": 10
+  },
+  "Dark Reading": {
+   "ok": true,
+   "items": 50
+  },
+  "Krebs on Security": {
+   "ok": true,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+   "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+   "published_utc": "2026-12-02T11:50:57+00:00",
+   "categories": [
+    "Malware & Threats",
+    "Mobile & Wireless",
+    "iOS",
+    "iPhone",
+    "malware",
+    "Telegram",
+    "WhatsApp"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+   "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+   "published_utc": "2026-12-02T11:33:56+00:00",
+   "categories": [
+    "Data Breaches",
+    "Government",
+    "Canada",
+    "data breach"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "HPE warns of hardcoded credentials in Networking COP platform",
+   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+   "published_utc": "2026-12-02T11:31:04+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+   "published_utc": "2026-12-02T11:30:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+   "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+   "published_utc": "2026-12-02T10:55:11+00:00",
+   "categories": [
+    "Artificial Intelligence",
+    "Government",
+    "Artex",
+    "CISA",
+    "FBI",
+    "Featured",
+    "guidance"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+   "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+   "published_utc": "2026-12-02T10:47:13+00:00",
+   "categories": [
+    "Artificial Intelligence",
+    "AI",
+    "AISI",
+    "Featured",
+    "GPT-6 Astra",
+    "OpenAI",
+    "OpenAI Astra"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "published_utc": "2026-12-02T10:16:28+00:00",
+   "categories": [
+    "Security",
+    "CryptoCurrency"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+   "published_utc": "2026-12-02T09:26:17+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Google upgrades Android security and scam protection features",
+   "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "published_utc": "2026-12-02T08:54:02+00:00",
+   "categories": [
+    "Google",
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+   "published_utc": "2026-12-02T08:15:56+00:00",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Osaic Wealth"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "published_utc": "2026-12-02T07:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "published_utc": "2026-12-02T06:22:12+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "published_utc": "2026-12-01T21:59:05+00:00",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Canada Spots AI Threats to Government Networks",
+   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "published_utc": "2026-12-01T21:33:10+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "published_utc": "2026-12-01T21:09:18+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+   "published_utc": "2026-12-01T20:35:25+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "published_utc": "2026-12-01T19:59:41+00:00",
+   "categories": [
+    "Security",
+    "Artificial Intelligence",
+    "Government"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "published_utc": "2026-12-01T18:07:57+00:00",
+   "categories": [
+    "Security",
+    "Artificial Intelligence",
+    "Government"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "published_utc": "2026-12-01T17:50:15+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "published_utc": "2026-12-01T16:50:26+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "published_utc": "2026-12-01T16:31:45+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "published_utc": "2026-12-01T16:10:33+00:00",
+   "categories": [
+    "Google",
+    "Software"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+   "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "published_utc": "2026-12-01T15:42:30+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "published_utc": "2026-12-01T15:40:23+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Why the Service Desk Must Rethink Identity Verification",
+   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+   "published_utc": "2026-12-01T15:01:11+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "published_utc": "2026-12-01T14:18:36+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "easyDNS Data Breach Impacts Customer Information",
+   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+   "published_utc": "2026-12-01T13:37:38+00:00",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "easyDNS"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+   "published_utc": "2026-12-01T13:27:50+00:00",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "CMS",
+    "exploited",
+    "Typo3",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+   "published_utc": "2026-12-01T13:17:08+00:00",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Protection",
+    "Anthropic",
+    "encryption",
+    "Featured",
+    "PQC"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+   "published_utc": "2026-12-01T13:08:08+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "published_utc": "2026-12-01T12:36:27+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "published_utc": "2026-12-01T11:56:28+00:00",
+   "categories": [
+    "Microsoft",
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+   "published_utc": "2026-12-01T11:33:30+00:00",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+   "published_utc": "2026-12-01T11:22:16+00:00",
+   "categories": [
+    "Vulnerabilities",
+    "data leak",
+    "exploited",
+    "React2Keys",
+    "React2Shell",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "published_utc": "2026-12-01T11:11:46+00:00",
+   "categories": [
+    "Government",
+    "AI",
+    "Canada",
+    "cyberattack"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA warns of hackers using AI tools to target federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "published_utc": "2026-12-01T10:47:28+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "published_utc": "2026-12-01T10:23:27+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+   "published_utc": "2026-12-01T09:37:01+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "published_utc": "2026-12-01T07:38:25+00:00",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+   "published_utc": "2026-12-01T07:00:00+00:00",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "published_utc": "2026-12-01T06:26:48+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "published_utc": "2026-12-01T06:20:22+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "published_utc": "2026-12-01T05:27:31+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "published_utc": "2026-12-01T05:10:24+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "published_utc": "2026-12-01T02:29:47+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+   "published_utc": "2026-11-30T23:02:20+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "published_utc": "2026-11-30T22:09:52+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "The CISO's Evolving Role: From Risk to Resilience",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "published_utc": "2026-11-30T20:48:18+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "published_utc": "2026-11-30T19:36:32+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+   "published_utc": "2026-11-30T19:15:23+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "published_utc": "2026-11-30T17:53:41+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "published_utc": "2026-11-30T16:38:52+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "published_utc": "2026-11-30T16:02:56+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "published_utc": "2026-11-30T15:48:50+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "published_utc": "2026-11-30T15:16:38+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+   "published_utc": "2026-11-30T12:23:02+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "published_utc": "2026-11-30T12:04:14+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "published_utc": "2026-11-30T10:43:14+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "published_utc": "2026-11-30T08:51:11+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "published_utc": "2026-11-30T05:46:07+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "published_utc": "2026-11-28T08:08:11+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+   "published_utc": "2026-11-27T16:36:11+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
+   "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+   "published_utc": "2026-11-27T15:27:20+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+   "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+   "published_utc": "2026-11-27T11:49:34+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
+   "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+   "published_utc": "2026-11-27T10:32:18+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+   "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+   "published_utc": "2026-11-27T09:29:30+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "published_utc": "2026-11-27T06:04:20+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+   "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+   "published_utc": "2026-11-27T05:48:20+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+   "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
+   "published_utc": "2026-11-26T19:39:57+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+   "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+   "published_utc": "2026-11-26T15:13:41+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+   "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+   "published_utc": "2026-11-26T10:57:55+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+   "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+   "published_utc": "2026-11-26T10:57:25+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
+   "published_utc": "2026-11-26T08:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+   "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+   "published_utc": "2026-11-26T07:02:34+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
+   "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
+   "published_utc": "2026-11-26T06:44:46+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
+   "link": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+   "published_utc": "2026-11-26T03:48:52+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
+   "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+   "published_utc": "2026-11-25T15:48:04+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "It's a Bot World. We're Just Living in It",
+   "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
+   "published_utc": "2026-11-25T15:20:27+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
+   "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+   "published_utc": "2026-11-25T15:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "published_utc": "2026-11-25T14:06:06+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
+   "published_utc": "2026-11-25T14:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+   "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+   "published_utc": "2026-11-25T12:48:54+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
+   "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
+   "published_utc": "2026-11-25T12:30:08+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
+   "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+   "published_utc": "2026-11-25T11:51:48+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+   "published_utc": "2026-11-25T11:23:26+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
+   "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
+   "published_utc": "2026-11-25T10:43:07+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
+   "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+   "published_utc": "2026-11-25T09:06:59+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+   "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
+   "published_utc": "2026-11-25T06:50:19+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
+   "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
+   "published_utc": "2026-11-25T06:37:06+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
+   "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
+   "published_utc": "2026-11-25T06:21:12+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "published_utc": "2026-11-24T23:30:19+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Satellites Have a Ground-Level Cybersecurity Problem",
+   "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+   "published_utc": "2026-11-24T22:05:34+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
+   "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
+   "published_utc": "2026-11-24T21:48:06+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
+   "published_utc": "2026-11-24T21:36:11+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
+   "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
+   "published_utc": "2026-11-24T16:54:07+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "How Southeastern University Got a Handle on Its Data",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
+   "published_utc": "2026-11-24T15:46:46+00:00",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+   "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+   "published_utc": "2026-11-24T13:28:26+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Industrial Serial Gateways Broadcast That They're Insecure",
+   "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
+   "published_utc": "2026-11-23T22:02:46+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
+   "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
+   "published_utc": "2026-11-23T21:21:42+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "US Cyber Director Pick Signals Shift Toward Expertise",
+   "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
+   "published_utc": "2026-11-23T20:13:48+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
+   "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
+   "published_utc": "2026-11-23T17:45:52+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+   "published_utc": "2026-11-23T16:17:21+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+   "link": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
+   "published_utc": "2026-11-21T01:31:23+00:00",
+   "categories": []
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+   "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+   "published_utc": "2026-11-21T00:36:39+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Ne'er-Do-Well News",
+    "Ransomware",
+    "Web Fraud 2.0",
+    "Juan Ricardo Palacio Escobar",
+    "LockBit",
+    "Paul Ihme",
+    "ransomwarehelp.com",
+    "Soteria"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
+   "published_utc": "2026-11-20T21:03:27+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
+   "published_utc": "2026-11-20T20:43:45+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "In Security, Words Matter as Much as Tools — Maybe More",
+   "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
+   "published_utc": "2026-11-20T18:35:40+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
+   "link": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
+   "published_utc": "2026-11-20T17:04:04+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
+   "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
+   "published_utc": "2026-11-20T13:51:30+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
+   "link": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
+   "published_utc": "2026-11-19T22:40:03+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Second Norwegian Energy Company Breached in 2 Days",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
+   "published_utc": "2026-11-19T20:14:15+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
+   "link": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
+   "published_utc": "2026-11-19T19:57:31+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Navigating Vulnerability Hysteria in the AI Era",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
+   "published_utc": "2026-11-19T19:46:44+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Why Holiday Security Can't Wait for Black Friday",
+   "link": "https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday",
+   "published_utc": "2026-11-19T14:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
+   "link": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
+   "published_utc": "2026-11-19T08:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cold-relic-turns-one-cloud-breach-into-another",
+   "published_utc": "2026-11-18T21:59:46+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool",
+   "link": "https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool",
+   "published_utc": "2026-11-18T20:45:49+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "AttackIQ Research Reveals How Iranian Cyber Groups Hand Off Network Access to Enable Destructive Attacks",
+   "link": "https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups",
+   "published_utc": "2026-11-18T20:38:42+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
+   "published_utc": "2026-11-18T16:54:52+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Major Brazilian Signature Apps Enable RCE &amp; Fraud",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud",
+   "published_utc": "2026-11-18T14:00:00+00:00",
+   "categories": []
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+   "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+   "published_utc": "2026-11-18T02:52:04+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Data Breaches",
+    "Security Tools",
+    "Web Fraud 2.0",
+    "content security policy",
+    "Coruna",
+    "crawler.ninja",
+    "DarkSword",
+    "DecryptAds",
+    "Infoblox",
+    "javascript",
+    "Optimizely",
+    "Report URI",
+    "Scott Helme",
+    "Zach Edwards"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
+   "link": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
+   "published_utc": "2026-11-17T22:34:22+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
+   "link": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
+   "published_utc": "2026-11-17T20:58:13+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
+   "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
+   "published_utc": "2026-11-17T18:38:37+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Grok Bots Attempt to Access Corporate Data Without User Approval",
+   "link": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
+   "published_utc": "2026-11-17T13:12:56+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
+   "published_utc": "2026-11-16T22:08:20+00:00",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Ransomware Attacks Increase Behind AI, but Payments Decline",
+   "link": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
+   "published_utc": "2026-11-16T19:56:05+00:00",
+   "categories": []
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Who Runs the Ransomware Group Qilin?",
+   "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+   "published_utc": "2026-11-11T18:06:01+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Breadcrumbs",
+    "Ne'er-Do-Well News",
+    "Ransomware",
+    "Aleksey Mikhailovich Yakovtsev",
+    "aleksey1990yakov@mail.ru",
+    "Alexbigboss44",
+    "Constella Intelligence",
+    "Flashpoint",
+    "Haise",
+    "Intel 471",
+    "IntelHawk",
+    "Leo Bogod",
+    "mail-30a@mail.ru",
+    "NCC Group",
+    "Qilin",
+    "RAMP",
+    "Rjun",
+    "SpyCloud"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+   "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+   "published_utc": "2026-11-10T21:55:03+00:00",
+   "categories": [
+    "Latest Warnings",
+    "Security Tools",
+    "Time to Patch",
+    "adobe",
+    "Chris Goettl",
+    "CVE-2026-124194",
+    "CVE-2026-125350",
+    "google",
+    "Ivanti",
+    "Lee Neely",
+    "microsoft",
+    "Microsoft Office",
+    "Microsoft Outlook",
+    "Mozilla",
+    "SANS Institute"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Want to Rent an Internet Address at the White House?",
+   "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+   "published_utc": "2026-11-05T04:36:17+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Latest Warnings",
+    "AS2650",
+    "Ben Brundage",
+    "Infoblox",
+    "King Servers",
+    "Layer3 Intel",
+    "residential proxies",
+    "Spur",
+    "Synthient",
+    "Vladimir Fomenko"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+   "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+   "published_utc": "2026-11-03T02:24:31+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Internet of Things (IoT)",
+    "Ne'er-Do-Well News",
+    "Web Fraud 2.0",
+    "Alarum Technologies",
+    "AppSalt",
+    "Ben Brundage",
+    "BMW/IPWeb",
+    "EarnFM",
+    "GaGaNode",
+    "google",
+    "Google Threat Intelligence Group",
+    "Honeygain",
+    "Jaguar",
+    "Kimwolf",
+    "LINKFOG",
+    "MECOOL",
+    "Motion Picture Association",
+    "NetNut",
+    "Skyworth Technology",
+    "Source",
+    "Superbox",
+    "Synthient",
+    "Traffmonetizer",
+    "XCPE botnet"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+   "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+   "published_utc": "2026-10-21T15:26:07+00:00",
+   "categories": [
+    "Latest Warnings",
+    "Security Tools",
+    "The Coming Storm",
+    "Time to Patch",
+    "CVE-2026-109618",
+    "CVE-2026-109619",
+    "Drupal",
+    "Joomla",
+    "Magento",
+    "OpenAI",
+    "PHP vulnerability",
+    "Wiz",
+    "wordpress"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+   "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+   "published_utc": "2026-10-19T13:48:56+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Breadcrumbs",
+    "Data Breaches",
+    "Ne'er-Do-Well News",
+    "Ransomware",
+    "The Coming Storm",
+    "Angelo Martino",
+    "Aon Cyber Solutions Group",
+    "Apros Group",
+    "Bill Siegel",
+    "Coveware",
+    "CyberAcuView",
+    "CyberSteward",
+    "Cypfer",
+    "Cytelligence",
+    "Daniel Tobok",
+    "Dharma ransomware",
+    "Edward Dubrovsky",
+    "fbi",
+    "ghostbyte",
+    "Intuitive Surgical",
+    "Mark Camillo",
+    "Matthew Lane",
+    "MonsterCloud",
+    "Pepijn van der Stap",
+    "PowerSchool",
+    "ShinyHunters",
+    "Shinywire",
+    "The Globe and Mail",
+    "Unit 221B",
+    "Zohar Pinhasi"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
+   "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+   "published_utc": "2026-10-14T14:22:49+00:00",
+   "categories": [
+    "A Little Sunshine",
+    "Ne'er-Do-Well News",
+    "Russia's War on Ukraine",
+    "Web Fraud 2.0",
+    "Certa Payments",
+    "Chainalysis",
+    "Cryptomus",
+    "Heleket",
+    "Richard Sanders",
+    "TokenSpot",
+    "TRM Labs",
+    "Tsunami Payments",
+    "VexPay",
+    "WS Management and Advisory Corporation",
+    "Xeltox Enterprises"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Microsoft Patches More Than 1,400 Security Flaws",
+   "link": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
+   "published_utc": "2026-10-13T23:24:53+00:00",
+   "categories": [
+    "Security Tools",
+    "The Coming Storm",
+    "Time to Patch",
+    ".NET",
+    "Cisco Talos",
+    "CVE-2026-108398",
+    "CVE-2026-96951",
+    "Fortra",
+    "microsoft",
+    "Patch Tuesday October 2026",
+    "sans internet storm center",
+    "Satnam Narang",
+    "Tenable",
+    "Tyler Reguly",
+    "Windows 10 updates",
+    "Windows shell"
+   ]
+  }
+ ]
+}

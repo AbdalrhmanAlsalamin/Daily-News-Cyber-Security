@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>SecurityWeek</title>
+	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.securityweek.com/</link>
+	<description>Cybersecurity News, Insights &#38; Analysis</description>
+	<lastBuildDate>Wed, 02 Dec 2026 11:51:06 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://www.securityweek.com/wp-content/uploads/2023/01/cropped-SecurityWeek-Icon-32x32.jpeg</url>
+	<title>SecurityWeek</title>
+	<link>https://www.securityweek.com/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Telegram, WhatsApp Urge Users to Immediately Update Older iPhones</title>
+		<link>https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 11:50:57 +0000</pubDate>
+				<category><![CDATA[Malware & Threats]]></category>
+		<category><![CDATA[Mobile & Wireless]]></category>
+		<category><![CDATA[iOS]]></category>
+		<category><![CDATA[iPhone]]></category>
+		<category><![CDATA[malware]]></category>
+		<category><![CDATA[Telegram]]></category>
+		<category><![CDATA[WhatsApp]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51161</guid>
+
+					<description><![CDATA[<p>Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update.</p>
+<p>The post <a href="https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/">Telegram, WhatsApp Urge Users to Immediately Update Older iPhones</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat</title>
+		<link>https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 11:33:56 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Canada]]></category>
+		<category><![CDATA[data breach]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51158</guid>
+
+					<description><![CDATA[<p>Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach.</p>
+<p>The post <a href="https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/">Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance</title>
+		<link>https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 10:55:11 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Artex]]></category>
+		<category><![CDATA[CISA]]></category>
+		<category><![CDATA[FBI]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[guidance]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51156</guid>
+
+					<description><![CDATA[<p>AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement.</p>
+<p>The post <a href="https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/">Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round</title>
+		<link>https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 10:47:13 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[AISI]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[GPT-6 Astra]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[OpenAI Astra]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51154</guid>
+
+					<description><![CDATA[<p>OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI).</p>
+<p>The post <a href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/">UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Osaic Wealth Data Breach Affects 3.3 Million Individuals</title>
+		<link>https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 08:15:56 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Osaic Wealth]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51152</guid>
+
+					<description><![CDATA[<p>The wealth management company said hackers accessed names, SSNs, account numbers, and other information.</p>
+<p>The post <a href="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">Osaic Wealth Data Breach Affects 3.3 Million Individuals</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>easyDNS Data Breach Impacts Customer Information</title>
+		<link>https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 13:37:38 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[easyDNS]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51136</guid>
+
+					<description><![CDATA[<p>The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.</p>
+<p>The post <a href="https://www.securityweek.com/easydns-data-breach-impacts-customer-information/">easyDNS Data Breach Impacts Customer Information</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Typo3 CMS Vulnerability Exploited in Attacks</title>
+		<link>https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 13:27:50 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[CMS]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Typo3]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51134</guid>
+
+					<description><![CDATA[<p>It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks.</p>
+<p>The post <a href="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/">Typo3 CMS Vulnerability Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC</title>
+		<link>https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 13:17:08 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Protection]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[encryption]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[PQC]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51132</guid>
+
+					<description><![CDATA[<p>The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.</p>
+<p>The post <a href="https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/">Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</title>
+		<link>https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 11:22:16 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[data leak]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[React2Keys]]></category>
+		<category><![CDATA[React2Shell]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51130</guid>
+
+					<description><![CDATA[<p>The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.</p>
+<p>The post <a href="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/">React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline</title>
+		<link>https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 11:11:46 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Canada]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51128</guid>
+
+					<description><![CDATA[<p>The Office of the Chief Information Officer said the activity was detected over the past several weeks.</p>
+<p>The post <a href="https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/">Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>
