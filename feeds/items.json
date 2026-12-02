@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T12:17:33+00:00",
+ "fetched_utc": "2026-12-02T12:21:05+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -28,6 +28,7 @@
    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
    "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
    "published_utc": "2026-12-02T11:50:57+00:00",
+   "description": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
    "categories": [
     "Malware & Threats",
     "Mobile & Wireless",
@@ -43,6 +44,7 @@
    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
    "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
    "published_utc": "2026-12-02T11:33:56+00:00",
+   "description": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
    "categories": [
     "Data Breaches",
     "Government",
@@ -55,6 +57,7 @@
    "title": "HPE warns of hardcoded credentials in Networking COP platform",
    "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
    "published_utc": "2026-12-02T11:31:04+00:00",
+   "description": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
    "categories": [
     "Security"
    ]
@@ -64,6 +67,7 @@
    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
    "published_utc": "2026-12-02T11:30:00+00:00",
+   "description": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
    "categories": []
   },
   {
@@ -71,6 +75,7 @@
    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
    "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
    "published_utc": "2026-12-02T10:55:11+00:00",
+   "description": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
    "categories": [
     "Artificial Intelligence",
     "Government",
@@ -86,6 +91,7 @@
    "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
    "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
    "published_utc": "2026-12-02T10:47:13+00:00",
+   "description": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
    "categories": [
     "Artificial Intelligence",
     "AI",
@@ -101,6 +107,7 @@
    "title": "FBI warns of scammers impersonating European venture capitalists",
    "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
    "published_utc": "2026-12-02T10:16:28+00:00",
+   "description": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
    "categories": [
     "Security",
     "CryptoCurrency"
@@ -111,6 +118,7 @@
    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
    "published_utc": "2026-12-02T09:26:17+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
    "categories": []
   },
   {
@@ -118,6 +126,7 @@
    "title": "Google upgrades Android security and scam protection features",
    "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
    "published_utc": "2026-12-02T08:54:02+00:00",
+   "description": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
    "categories": [
     "Google",
     "Security"
@@ -128,6 +137,7 @@
    "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
    "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
    "published_utc": "2026-12-02T08:15:56+00:00",
+   "description": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
    "categories": [
     "Data Breaches",
     "data breach",
@@ -139,6 +149,7 @@
    "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
    "published_utc": "2026-12-02T07:00:00+00:00",
+   "description": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
    "categories": []
   },
   {
@@ -146,6 +157,7 @@
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
    "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
    "published_utc": "2026-12-02T06:22:12+00:00",
+   "description": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
    "categories": []
   },
   {
@@ -153,6 +165,7 @@
    "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
    "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
    "published_utc": "2026-12-01T21:59:05+00:00",
+   "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
    "categories": [
     "Security",
     "Artificial Intelligence"
@@ -163,6 +176,7 @@
    "title": "Canada Spots AI Threats to Government Networks",
    "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
    "published_utc": "2026-12-01T21:33:10+00:00",
+   "description": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
    "categories": []
   },
   {
@@ -170,6 +184,7 @@
    "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
    "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
    "published_utc": "2026-12-01T21:09:18+00:00",
+   "description": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "categories": []
   },
   {
@@ -177,6 +192,7 @@
    "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
    "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
    "published_utc": "2026-12-01T20:35:25+00:00",
+   "description": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
    "categories": [
     "Security"
    ]
@@ -186,6 +202,7 @@
    "title": "UK probes suspected AI-powered cyberattack on pensions department",
    "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
    "published_utc": "2026-12-01T19:59:41+00:00",
+   "description": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
    "categories": [
     "Security",
     "Artificial Intelligence",
@@ -197,6 +214,7 @@
    "title": "Canada says AI-driven attack breached its export permit system",
    "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
    "published_utc": "2026-12-01T18:07:57+00:00",
+   "description": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
    "categories": [
     "Security",
     "Artificial Intelligence",
@@ -208,6 +226,7 @@
    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
    "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
    "published_utc": "2026-12-01T17:50:15+00:00",
+   "description": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
    "categories": [
     "Security"
    ]
@@ -217,6 +236,7 @@
    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
    "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
    "published_utc": "2026-12-01T16:50:26+00:00",
+   "description": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
    "categories": []
   },
   {
@@ -224,6 +244,7 @@
    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
    "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
    "published_utc": "2026-12-01T16:31:45+00:00",
+   "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
    "categories": []
   },
   {
@@ -231,6 +252,7 @@
    "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
    "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
    "published_utc": "2026-12-01T16:10:33+00:00",
+   "description": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
    "categories": [
     "Google",
     "Software"
@@ -241,6 +263,7 @@
    "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
    "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
    "published_utc": "2026-12-01T15:42:30+00:00",
+   "description": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
    "categories": []
   },
   {
@@ -248,6 +271,7 @@
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
    "published_utc": "2026-12-01T15:40:23+00:00",
+   "description": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
    "categories": []
   },
   {
@@ -255,6 +279,7 @@
    "title": "Why the Service Desk Must Rethink Identity Verification",
    "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
    "published_utc": "2026-12-01T15:01:11+00:00",
+   "description": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
    "categories": [
     "Security"
    ]
@@ -264,6 +289,7 @@
    "title": "Japan's largest power company JERA hacked, operations unaffected",
    "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
    "published_utc": "2026-12-01T14:18:36+00:00",
+   "description": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
    "categories": [
     "Security"
    ]
@@ -273,6 +299,7 @@
    "title": "easyDNS Data Breach Impacts Customer Information",
    "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
    "published_utc": "2026-12-01T13:37:38+00:00",
+   "description": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
    "categories": [
     "Data Breaches",
     "data breach",
@@ -284,6 +311,7 @@
    "title": "Typo3 CMS Vulnerability Exploited in Attacks",
    "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
    "published_utc": "2026-12-01T13:27:50+00:00",
+   "description": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
    "categories": [
     "Vulnerabilities",
     "CISA KEV",
@@ -298,6 +326,7 @@
    "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
    "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
    "published_utc": "2026-12-01T13:17:08+00:00",
+   "description": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
    "categories": [
     "Artificial Intelligence",
     "Data Protection",
@@ -312,6 +341,7 @@
    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
    "published_utc": "2026-12-01T13:08:08+00:00",
+   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
    "categories": [
     "Security"
    ]
@@ -321,6 +351,7 @@
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
    "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
    "published_utc": "2026-12-01T12:36:27+00:00",
+   "description": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
    "categories": []
   },
   {
@@ -328,6 +359,7 @@
    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
    "published_utc": "2026-12-01T11:56:28+00:00",
+   "description": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
    "categories": [
     "Microsoft",
     "Security"
@@ -338,6 +370,7 @@
    "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
    "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
    "published_utc": "2026-12-01T11:33:30+00:00",
+   "description": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
    "categories": []
   },
   {
@@ -345,6 +378,7 @@
    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
    "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
    "published_utc": "2026-12-01T11:22:16+00:00",
+   "description": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
    "categories": [
     "Vulnerabilities",
     "data leak",
@@ -359,6 +393,7 @@
    "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
    "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
    "published_utc": "2026-12-01T11:11:46+00:00",
+   "description": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
    "categories": [
     "Government",
     "AI",
@@ -371,6 +406,7 @@
    "title": "CISA warns of hackers using AI tools to target federal agencies",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
    "published_utc": "2026-12-01T10:47:28+00:00",
+   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
    "categories": [
     "Security"
    ]
@@ -380,6 +416,7 @@
    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
    "published_utc": "2026-12-01T10:23:27+00:00",
+   "description": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
    "categories": []
   },
   {
@@ -387,6 +424,7 @@
    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
    "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
    "published_utc": "2026-12-01T09:37:01+00:00",
+   "description": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
    "categories": []
   },
   {
@@ -394,6 +432,7 @@
    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
    "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
    "published_utc": "2026-12-01T07:38:25+00:00",
+   "description": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
    "categories": []
   },
   {
@@ -401,6 +440,7 @@
    "title": "Xerox replacing UK printer QR labels after old domain serves porn",
    "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
    "published_utc": "2026-12-01T07:00:00+00:00",
+   "description": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
    "categories": [
     "Security"
    ]
@@ -410,6 +450,7 @@
    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
    "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
    "published_utc": "2026-12-01T06:26:48+00:00",
+   "description": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
    "categories": []
   },
   {
@@ -417,6 +458,7 @@
    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
    "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
    "published_utc": "2026-12-01T06:20:22+00:00",
+   "description": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
    "categories": []
   },
   {
@@ -424,6 +466,7 @@
    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
    "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
    "published_utc": "2026-12-01T05:27:31+00:00",
+   "description": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
    "categories": []
   },
   {
@@ -431,6 +474,7 @@
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
    "published_utc": "2026-12-01T05:10:24+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
    "categories": []
   },
   {
@@ -438,6 +482,7 @@
    "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
    "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
    "published_utc": "2026-12-01T02:29:47+00:00",
+   "description": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
    "categories": []
   },
   {
@@ -445,6 +490,7 @@
    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
    "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
    "published_utc": "2026-11-30T23:02:20+00:00",
+   "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
    "categories": []
   },
   {
@@ -452,6 +498,7 @@
    "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
    "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
    "published_utc": "2026-11-30T22:09:52+00:00",
+   "description": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
    "categories": []
   },
   {
@@ -459,6 +506,7 @@
    "title": "The CISO's Evolving Role: From Risk to Resilience",
    "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
    "published_utc": "2026-11-30T20:48:18+00:00",
+   "description": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
    "categories": []
   },
   {
@@ -466,6 +514,7 @@
    "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
    "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
    "published_utc": "2026-11-30T19:36:32+00:00",
+   "description": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
    "categories": []
   },
   {
@@ -473,6 +522,7 @@
    "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
    "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
    "published_utc": "2026-11-30T19:15:23+00:00",
+   "description": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
    "categories": []
   },
   {
@@ -480,6 +530,7 @@
    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
    "published_utc": "2026-11-30T17:53:41+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
    "categories": []
   },
   {
@@ -487,6 +538,7 @@
    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
    "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
    "published_utc": "2026-11-30T16:38:52+00:00",
+   "description": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
    "categories": []
   },
   {
@@ -494,6 +546,7 @@
    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
    "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
    "published_utc": "2026-11-30T16:02:56+00:00",
+   "description": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
    "categories": []
   },
   {
@@ -501,6 +554,7 @@
    "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
    "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
    "published_utc": "2026-11-30T15:48:50+00:00",
+   "description": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
    "categories": []
   },
   {
@@ -508,6 +562,7 @@
    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
    "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
    "published_utc": "2026-11-30T15:16:38+00:00",
+   "description": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
    "categories": []
   },
   {
@@ -515,6 +570,7 @@
    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
    "published_utc": "2026-11-30T12:23:02+00:00",
+   "description": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
    "categories": []
   },
   {
@@ -522,6 +578,7 @@
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
    "published_utc": "2026-11-30T12:04:14+00:00",
+   "description": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
    "categories": []
   },
   {
@@ -529,6 +586,7 @@
    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
    "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
    "published_utc": "2026-11-30T10:43:14+00:00",
+   "description": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
    "categories": []
   },
   {
@@ -536,6 +594,7 @@
    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
    "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
    "published_utc": "2026-11-30T08:51:11+00:00",
+   "description": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
    "categories": []
   },
   {
@@ -543,6 +602,7 @@
    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
    "published_utc": "2026-11-30T05:46:07+00:00",
+   "description": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
    "categories": []
   },
   {
@@ -550,6 +610,7 @@
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
    "published_utc": "2026-11-28T08:08:11+00:00",
+   "description": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
    "categories": []
   },
   {
@@ -557,6 +618,7 @@
    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
    "published_utc": "2026-11-27T16:36:11+00:00",
+   "description": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
    "categories": []
   },
   {
@@ -564,6 +626,7 @@
    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "published_utc": "2026-11-27T15:27:20+00:00",
+   "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
    "categories": []
   },
   {
@@ -571,6 +634,7 @@
    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
    "published_utc": "2026-11-27T11:49:34+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
    "categories": []
   },
   {
@@ -578,6 +642,7 @@
    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
    "published_utc": "2026-11-27T10:32:18+00:00",
+   "description": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
    "categories": []
   },
   {
@@ -585,6 +650,7 @@
    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
    "published_utc": "2026-11-27T09:29:30+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
    "categories": []
   },
   {
@@ -592,6 +658,7 @@
    "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
    "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
    "published_utc": "2026-11-27T06:04:20+00:00",
+   "description": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
    "categories": []
   },
   {
@@ -599,6 +666,7 @@
    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
    "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
    "published_utc": "2026-11-27T05:48:20+00:00",
+   "description": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
    "categories": []
   },
   {
@@ -606,6 +674,7 @@
    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
    "published_utc": "2026-11-26T19:39:57+00:00",
+   "description": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
    "categories": []
   },
   {
@@ -613,6 +682,7 @@
    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
    "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
    "published_utc": "2026-11-26T15:13:41+00:00",
+   "description": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
    "categories": []
   },
   {
@@ -620,6 +690,7 @@
    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
    "link": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
    "published_utc": "2026-11-26T10:57:55+00:00",
+   "description": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user. How an",
    "categories": []
   },
   {
@@ -627,6 +698,7 @@
    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
    "link": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
    "published_utc": "2026-11-26T10:57:25+00:00",
+   "description": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a",
    "categories": []
   },
   {
@@ -634,6 +706,7 @@
    "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
    "published_utc": "2026-11-26T08:00:00+00:00",
+   "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
    "categories": []
   },
   {
@@ -641,6 +714,7 @@
    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
    "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
    "published_utc": "2026-11-26T07:02:34+00:00",
+   "description": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states",
    "categories": []
   },
   {
@@ -648,6 +722,7 @@
    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
    "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
    "published_utc": "2026-11-26T06:44:46+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiCollab vulnerabilities are listed below - CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and",
    "categories": []
   },
   {
@@ -655,6 +730,7 @@
    "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
    "link": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
    "published_utc": "2026-11-26T03:48:52+00:00",
+   "description": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher Kush Pandya said in a technical write-up. \"In the versions we analyzed, building or running a",
    "categories": []
   },
   {
@@ -662,6 +738,7 @@
    "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
    "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
    "published_utc": "2026-11-25T15:48:04+00:00",
+   "description": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
    "categories": []
   },
   {
@@ -669,6 +746,7 @@
    "title": "It's a Bot World. We're Just Living in It",
    "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
    "published_utc": "2026-11-25T15:20:27+00:00",
+   "description": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
    "categories": []
   },
   {
@@ -676,6 +754,7 @@
    "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
    "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
    "published_utc": "2026-11-25T15:00:00+00:00",
+   "description": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
    "categories": []
   },
   {
@@ -683,6 +762,7 @@
    "title": "AI Is Exposing Problems Security Has Lived With for Years",
    "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
    "published_utc": "2026-11-25T14:06:06+00:00",
+   "description": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
    "categories": []
   },
   {
@@ -690,6 +770,7 @@
    "title": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
    "published_utc": "2026-11-25T14:00:00+00:00",
+   "description": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
    "categories": []
   },
   {
@@ -697,6 +778,7 @@
    "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
    "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
    "published_utc": "2026-11-25T12:48:54+00:00",
+   "description": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
    "categories": []
   },
   {
@@ -704,6 +786,7 @@
    "title": "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion",
    "link": "https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html",
    "published_utc": "2026-11-25T12:30:08+00:00",
+   "description": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in \"unauthorized access to a limited subset of its systems,\" the bureau said on Tuesday. As a precaution, it has taken some systems offline. The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial",
    "categories": []
   },
   {
@@ -711,6 +794,7 @@
    "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
    "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
    "published_utc": "2026-11-25T11:51:48+00:00",
+   "description": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
    "categories": []
   },
   {
@@ -718,6 +802,7 @@
    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
    "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
    "published_utc": "2026-11-25T11:23:26+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
    "categories": []
   },
   {
@@ -725,6 +810,7 @@
    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
    "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
    "published_utc": "2026-11-25T10:43:07+00:00",
+   "description": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
    "categories": []
   },
   {
@@ -732,6 +818,7 @@
    "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
    "link": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
    "published_utc": "2026-11-25T09:06:59+00:00",
+   "description": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 minutes of the first malicious request. Checks",
    "categories": []
   },
   {
@@ -739,6 +826,7 @@
    "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
    "link": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
    "published_utc": "2026-11-25T06:50:19+00:00",
+   "description": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13), is assessed to have targeted organizations in the financial services, energy, government,",
    "categories": []
   },
   {
@@ -746,6 +834,7 @@
    "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
    "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
    "published_utc": "2026-11-25T06:37:06+00:00",
+   "description": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts. The attacks have targeted financial services, healthcare, and legal services located in the U.S., the U.K., and Australia. Other targets include construction,",
    "categories": []
   },
   {
@@ -753,6 +842,7 @@
    "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
    "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
    "published_utc": "2026-11-25T06:21:12+00:00",
+   "description": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account. The WordPress plugins team has proactively detected and blocked the threat before it could be officially released. Visiting each plugin listing now",
    "categories": []
   },
   {
@@ -760,6 +850,7 @@
    "title": "What Chasing the Holy Grail of Hacking Was Like",
    "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
    "published_utc": "2026-11-24T23:30:19+00:00",
+   "description": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
    "categories": []
   },
   {
@@ -767,6 +858,7 @@
    "title": "Satellites Have a Ground-Level Cybersecurity Problem",
    "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
    "published_utc": "2026-11-24T22:05:34+00:00",
+   "description": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
    "categories": []
   },
   {
@@ -774,6 +866,7 @@
    "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
    "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
    "published_utc": "2026-11-24T21:48:06+00:00",
+   "description": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
    "categories": []
   },
   {
@@ -781,6 +874,7 @@
    "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
    "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
    "published_utc": "2026-11-24T21:36:11+00:00",
+   "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
    "categories": []
   },
   {
@@ -788,6 +882,7 @@
    "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
    "link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
    "published_utc": "2026-11-24T16:54:07+00:00",
+   "description": "A previously undocumented Iran-aligned cyber espionage group called Volant Manticore has targeted telecommunications companies, airlines, and critical infrastructure in Cyprus. Central to the group's operations is a backdoor called KuboShell that uses the InterPlanetary File System (IPFS) for command-and-control (C2) and deploys Homa, a post-compromise framework that's a reimplementation of",
    "categories": []
   },
   {
@@ -795,6 +890,7 @@
    "title": "How Southeastern University Got a Handle on Its Data",
    "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
    "published_utc": "2026-11-24T15:46:46+00:00",
+   "description": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
    "categories": []
   },
   {
@@ -802,6 +898,7 @@
    "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
    "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
    "published_utc": "2026-11-24T13:28:26+00:00",
+   "description": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\"). \"A malicious actor with",
    "categories": []
   },
   {
@@ -809,6 +906,7 @@
    "title": "Industrial Serial Gateways Broadcast That They're Insecure",
    "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
    "published_utc": "2026-11-23T22:02:46+00:00",
+   "description": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
    "categories": []
   },
   {
@@ -816,6 +914,7 @@
    "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
    "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
    "published_utc": "2026-11-23T21:21:42+00:00",
+   "description": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
    "categories": []
   },
   {
@@ -823,6 +922,7 @@
    "title": "US Cyber Director Pick Signals Shift Toward Expertise",
    "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
    "published_utc": "2026-11-23T20:13:48+00:00",
+   "description": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
    "categories": []
   },
   {
@@ -830,6 +930,7 @@
    "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
    "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
    "published_utc": "2026-11-23T17:45:52+00:00",
+   "description": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
    "categories": []
   },
   {
@@ -837,6 +938,7 @@
    "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
    "published_utc": "2026-11-23T16:17:21+00:00",
+   "description": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
    "categories": []
   },
   {
@@ -844,6 +946,7 @@
    "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
    "link": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
    "published_utc": "2026-11-21T01:31:23+00:00",
+   "description": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
    "categories": []
   },
   {
@@ -851,6 +954,7 @@
    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
    "published_utc": "2026-11-21T00:36:39+00:00",
+   "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
    "categories": [
     "A Little Sunshine",
     "Ne'er-Do-Well News",
@@ -868,6 +972,7 @@
    "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
    "published_utc": "2026-11-20T21:03:27+00:00",
+   "description": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
    "categories": []
   },
   {
@@ -875,6 +980,7 @@
    "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
    "published_utc": "2026-11-20T20:43:45+00:00",
+   "description": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
    "categories": []
   },
   {
@@ -882,6 +988,7 @@
    "title": "In Security, Words Matter as Much as Tools — Maybe More",
    "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
    "published_utc": "2026-11-20T18:35:40+00:00",
+   "description": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
    "categories": []
   },
   {
@@ -889,6 +996,7 @@
    "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
    "link": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
    "published_utc": "2026-11-20T17:04:04+00:00",
+   "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
    "categories": []
   },
   {
@@ -896,6 +1004,7 @@
    "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
    "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
    "published_utc": "2026-11-20T13:51:30+00:00",
+   "description": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
    "categories": []
   },
   {
@@ -903,6 +1012,7 @@
    "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
    "link": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
    "published_utc": "2026-11-19T22:40:03+00:00",
+   "description": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
    "categories": []
   },
   {
@@ -910,6 +1020,7 @@
    "title": "Second Norwegian Energy Company Breached in 2 Days",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
    "published_utc": "2026-11-19T20:14:15+00:00",
+   "description": "No specific link has been drawn between the two incidents, though they certainly sing the same notes.",
    "categories": []
   },
   {
@@ -917,6 +1028,7 @@
    "title": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
    "link": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
    "published_utc": "2026-11-19T19:57:31+00:00",
+   "description": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
    "categories": []
   },
   {
@@ -924,6 +1036,7 @@
    "title": "Navigating Vulnerability Hysteria in the AI Era",
    "link": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
    "published_utc": "2026-11-19T19:46:44+00:00",
+   "description": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
    "categories": []
   },
   {
@@ -931,6 +1044,7 @@
    "title": "Why Holiday Security Can't Wait for Black Friday",
    "link": "https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday",
    "published_utc": "2026-11-19T14:00:00+00:00",
+   "description": "Bot-driven fraud and holiday social engineering attacks stretch across many weeks, straining security teams and small businesses alike.",
    "categories": []
   },
   {
@@ -938,6 +1052,7 @@
    "title": "Africa Retakes Top Spot as Most Attacked Region, Led by Nigeria Surge",
    "link": "https://www.darkreading.com/threat-intelligence/africa-top-spot-most-attacked-region-nigeria-surge",
    "published_utc": "2026-11-19T08:00:00+00:00",
+   "description": "Nigeria faced more than double the cyber threats of the previous year, with Angola and Kenya also in the top 5 most-attacked countries globally.",
    "categories": []
   },
   {
@@ -945,6 +1060,7 @@
    "title": "Russia's Cold Relic APT Turns One Cloud Breach Into Another",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cold-relic-turns-one-cloud-breach-into-another",
    "published_utc": "2026-11-18T21:59:46+00:00",
+   "description": "The state-sponsored threat group is using data stolen from one victim to target others via convincing impersonations and social engineering attacks.",
    "categories": []
   },
   {
@@ -952,6 +1068,7 @@
    "title": "Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool",
    "link": "https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool",
    "published_utc": "2026-11-18T20:45:49+00:00",
+   "description": "New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work.",
    "categories": []
   },
   {
@@ -959,6 +1076,7 @@
    "title": "AttackIQ Research Reveals How Iranian Cyber Groups Hand Off Network Access to Enable Destructive Attacks",
    "link": "https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups",
    "published_utc": "2026-11-18T20:38:42+00:00",
+   "description": "Analysis of 20 Iranian state-sponsored threat groups details how espionage, ransomware, and hacktivism intersect in state-backed cyber campaigns.",
    "categories": []
   },
   {
@@ -966,6 +1084,7 @@
    "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
    "link": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
    "published_utc": "2026-11-18T16:54:52+00:00",
+   "description": "Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems.",
    "categories": []
   },
   {
@@ -973,6 +1092,7 @@
    "title": "Major Brazilian Signature Apps Enable RCE &amp; Fraud",
    "link": "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud",
    "published_utc": "2026-11-18T14:00:00+00:00",
+   "description": "Government-sanctioned authentication middleware is used for exceptionally important legal documents, yet it's often rife with RCE bugs.",
    "categories": []
   },
   {
@@ -980,6 +1100,7 @@
    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
    "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
    "published_utc": "2026-11-18T02:52:04+00:00",
+   "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN, Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
    "categories": [
     "A Little Sunshine",
     "Data Breaches",
@@ -1003,6 +1124,7 @@
    "title": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
    "link": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks",
    "published_utc": "2026-11-17T22:34:22+00:00",
+   "description": "At least 178 organizations, including several major brands, unwittingly exposed website visitors to hydra-like malware via a third-party platform.",
    "categories": []
   },
   {
@@ -1010,6 +1132,7 @@
    "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
    "link": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
    "published_utc": "2026-11-17T20:58:13+00:00",
+   "description": "The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets.",
    "categories": []
   },
   {
@@ -1017,6 +1140,7 @@
    "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
    "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
    "published_utc": "2026-11-17T18:38:37+00:00",
+   "description": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials.",
    "categories": []
   },
   {
@@ -1024,6 +1148,7 @@
    "title": "Grok Bots Attempt to Access Corporate Data Without User Approval",
    "link": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
    "published_utc": "2026-11-17T13:12:56+00:00",
+   "description": "Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner permission.",
    "categories": []
   },
   {
@@ -1031,6 +1156,7 @@
    "title": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
    "link": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
    "published_utc": "2026-11-16T22:08:20+00:00",
+   "description": "One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.",
    "categories": []
   },
   {
@@ -1038,6 +1164,7 @@
    "title": "Ransomware Attacks Increase Behind AI, but Payments Decline",
    "link": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
    "published_utc": "2026-11-16T19:56:05+00:00",
+   "description": "Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.",
    "categories": []
   },
   {
@@ -1045,6 +1172,7 @@
    "title": "Who Runs the Ransomware Group Qilin?",
    "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
    "published_utc": "2026-11-11T18:06:01+00:00",
+   "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
    "categories": [
     "A Little Sunshine",
     "Breadcrumbs",
@@ -1072,6 +1200,7 @@
    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
    "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
    "published_utc": "2026-11-10T21:55:03+00:00",
+   "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important security updates from other software makers, including Adobe, Apple, Google and Mozilla.",
    "categories": [
     "Latest Warnings",
     "Security Tools",
@@ -1095,6 +1224,7 @@
    "title": "Want to Rent an Internet Address at the White House?",
    "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
    "published_utc": "2026-11-05T04:36:17+00:00",
+   "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
    "categories": [
     "A Little Sunshine",
     "Latest Warnings",
@@ -1114,6 +1244,7 @@
    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
    "published_utc": "2026-11-03T02:24:31+00:00",
+   "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
    "categories": [
     "A Little Sunshine",
     "Internet of Things (IoT)",
@@ -1147,6 +1278,7 @@
    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
    "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
    "published_utc": "2026-10-21T15:26:07+00:00",
+   "description": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
    "categories": [
     "Latest Warnings",
     "Security Tools",
@@ -1168,6 +1300,7 @@
    "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
    "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
    "published_utc": "2026-10-19T13:48:56+00:00",
+   "description": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.",
    "categories": [
     "A Little Sunshine",
     "Breadcrumbs",
@@ -1207,6 +1340,7 @@
    "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
    "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
    "published_utc": "2026-10-14T14:22:49+00:00",
+   "description": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
    "categories": [
     "A Little Sunshine",
     "Ne'er-Do-Well News",
@@ -1230,6 +1364,7 @@
    "title": "Microsoft Patches More Than 1,400 Security Flaws",
    "link": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
    "published_utc": "2026-10-13T23:24:53+00:00",
+   "description": "Microsoft today issued updates to fix more than 1,400 security vulnerabilities in its Windows operating systems and other software. Today's epic patch batch dwarfs September's record of nearly 1,000 fixes, which was already about ten times the normal monthly patch load from Redmond.",
    "categories": [
     "Security Tools",
     "The Coming Storm",
