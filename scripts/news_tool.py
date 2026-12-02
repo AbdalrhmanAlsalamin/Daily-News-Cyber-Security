@@ -177,6 +177,8 @@ def cmd_validate(args):
             errors.append(f"{f.name}: table header missing or changed")
         if STATS_START not in text or STATS_END not in text:
             errors.append(f"{f.name}: stats markers missing")
+        elif text.split(STATS_START, 1)[1].split(STATS_END, 1)[0].strip() != stats_block(f).strip():
+            errors.append(f"{f.name}: Daily Statistics are out of date - run 'news_tool.py stats'")
         day = f.stem
         for ln, line, cells in rows(f):
             if not cells or len(cells) != NCOLS:
