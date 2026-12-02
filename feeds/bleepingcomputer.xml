@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 02 Dec 2026 20:00:59 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 20:57:25 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>New TZRat Android malware silently livestreams victims’ screens</title>
+        <link>https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</link>
+        <pubDate>Wed, 02 Dec 2026 15:57:23 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Mobile]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/</guid>
+        <description><![CDATA[A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]]]></description>
+ </item>
+
  <item>
         <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
         <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
@@ -200,18 +214,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/</guid>
         <description><![CDATA[Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]]]></description>
- </item>
-
- <item>
-        <title>Why the Service Desk Must Rethink Identity Verification</title>
-        <link>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</link>
-        <pubDate>Tue, 01 Dec 2026 10:01:11 -0500</pubDate>
-        <dc:creator>Sponsored by Specops Software</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
-        <description><![CDATA[AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]]]></description>
  </item>
 
 </channel>

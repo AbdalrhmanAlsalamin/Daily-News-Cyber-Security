@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T20:02:44+00:00",
+ "fetched_utc": "2026-12-02T21:02:25+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "New TZRat Android malware silently livestreams victims’ screens",
+   "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+   "published_utc": "2026-12-02T20:57:23+00:00",
+   "description": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+   "categories": [
+    "Security",
+    "Mobile"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
@@ -445,16 +456,6 @@
    "published_utc": "2026-12-01T15:40:23+00:00",
    "description": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Why the Service Desk Must Rethink Identity Verification",
-   "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-   "published_utc": "2026-12-01T15:01:11+00:00",
-   "description": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
