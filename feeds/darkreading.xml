@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP]]></title>
+            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp]]></link>
+                        <description><![CDATA[AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.]]></description>
+                                                        <pubDate>Wed, 02 Dec 2026 20:53:15 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">sound_wave-piranka-GettyImages-1287065728.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Artex Flaw Turns Websites into Platforms for Attacker Commands]]></title>
             <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands]]></link>
                         <description><![CDATA[A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.]]></description>
@@ -592,18 +604,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte89802188fbf7517/6afc5ddc05f01c312ef66082/rogue_AO_bot_Chris_Light_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte89802188fbf7517/6afc5ddc05f01c312ef66082/rogue_AO_bot_Chris_Light_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">rogue_AO_bot_Chris_Light_Alamy.png</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines]]></link>
-                        <description><![CDATA[One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.]]></description>
-                                                        <pubDate>Mon, 16 Nov 2026 22:08:20 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9eb0a69ea15c3e0c/6afb7143ea20de309e24d604/zero_day_over_text-JUN_LI-GettyImages-2179992195.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9eb0a69ea15c3e0c/6afb7143ea20de309e24d604/zero_day_over_text-JUN_LI-GettyImages-2179992195.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">zero_day_over_text-JUN_LI-GettyImages-2179992195.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

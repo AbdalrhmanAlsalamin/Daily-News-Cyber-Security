@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T21:02:25+00:00",
+ "fetched_utc": "2026-12-02T22:02:21+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,17 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "published_utc": "2026-12-02T21:06:22+00:00",
+   "description": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
    "title": "New TZRat Android malware silently livestreams victims’ screens",
    "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
    "published_utc": "2026-12-02T20:57:23+00:00",
@@ -33,6 +44,14 @@
     "Security",
     "Mobile"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "published_utc": "2026-12-02T20:53:15+00:00",
+   "description": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -429,17 +448,6 @@
    "published_utc": "2026-12-01T16:31:45+00:00",
    "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-   "published_utc": "2026-12-01T16:10:33+00:00",
-   "description": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-   "categories": [
-    "Google",
-    "Software"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1177,14 +1185,6 @@
    "link": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
    "published_utc": "2026-11-17T13:12:56+00:00",
    "description": "Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner permission.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
-   "published_utc": "2026-11-16T22:08:20+00:00",
-   "description": "One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.",
    "categories": []
   },
   {
