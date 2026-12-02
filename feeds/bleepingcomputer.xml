@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 02 Dec 2026 15:55:46 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 16:56:26 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>pCloud confirms hackers accessed encrypted password vaults</title>
+        <link>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</link>
+        <pubDate>Wed, 02 Dec 2026 11:06:23 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</guid>
+        <description><![CDATA[pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]]]></description>
+ </item>
+
  <item>
         <title>WhatsApp blocks logins on iPhones running older iOS versions</title>
         <link>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</link>
@@ -200,18 +212,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/</guid>
         <description><![CDATA[Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]]]></description>
- </item>
-
- <item>
-        <title>CISA warns of hackers using AI tools to target federal agencies</title>
-        <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</link>
-        <pubDate>Tue, 01 Dec 2026 05:47:28 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
-        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]]]></description>
  </item>
 
 </channel>

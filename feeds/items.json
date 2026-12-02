@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T16:02:42+00:00",
+ "fetched_utc": "2026-12-02T17:02:17+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "published_utc": "2026-12-02T16:06:23+00:00",
+   "description": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "published_utc": "2026-12-02T15:30:43+00:00",
+   "description": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
+   "categories": []
+  },
   {
    "source": "Krebs on Security",
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -455,16 +473,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "CISA warns of hackers using AI tools to target federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-   "published_utc": "2026-12-01T10:47:28+00:00",
-   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
@@ -878,14 +886,6 @@
    "link": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
    "published_utc": "2026-11-25T06:37:06+00:00",
    "description": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts. The attacks have targeted financial services, healthcare, and legal services located in the U.S., the U.K., and Australia. Other targets include construction,",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
-   "link": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html",
-   "published_utc": "2026-11-25T06:21:12+00:00",
-   "description": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account. The WordPress plugins team has proactively detected and blocked the threat before it could be officially released. Visiting each plugin listing now",
    "categories": []
   },
   {
