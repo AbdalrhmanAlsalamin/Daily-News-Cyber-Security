@@ -26,10 +26,14 @@ NEWS = ROOT / "news"
 LEGACY = ROOT / "attacks.md"
 TZ = ZoneInfo("Asia/Amman")
 
-HEADER = ("| Time Added | Category | News Title | Summary | Source | "
-          "Original Publication Date | Article URL | Public Exploit / PoC Availability |")
-SEP = "|---|---|---|---|---|---|---|---|"
-NCOLS = 8
+HEADER = "| Category | News Title | Summary | Published (Amman) | Source | Exploit / PoC |"
+SEP = "|---|---|---|---|---|---|"
+NCOLS = 6
+LEGEND = ("Exploit / PoC: **YES** = public exploit or PoC code verified (link given) · **NO** = none found · "
+          "**UNKNOWN** = not enough evidence · **N/A** = not a vulnerability. Checked on public exploit sources "
+          "(GitHub, Nuclei, Metasploit and others); being exploited in the wild alone is not counted as a public exploit.")
+# column index
+C_CAT, C_TITLE, C_SUM, C_PUB, C_SRC, C_EXP = range(6)
 
 CATEGORIES = [
     "Cyber Attack", "Data Breach", "Ransomware", "Malware", "Phishing",
@@ -47,11 +51,7 @@ GROUPS = {
                                                "APT / Threat Actor", "Security Research"],
     "Other Cybersecurity News": ["Other Cybersecurity News"],
 }
-EXPLOIT_STATUSES = [
-    "YES - Public Exploit Available", "YES - Public PoC Available",
-    "YES - Exploit and PoC Available", "NO - Not Found",
-    "UNKNOWN - Insufficient Evidence", "N/A - Not Applicable",
-]
+EXPLOIT_STATUSES = ["YES – Exploit + PoC", "YES – Exploit", "YES – PoC", "NO", "UNKNOWN", "N/A"]
 STATS_START, STATS_END = "<!-- STATS:START -->", "<!-- STATS:END -->"
 URL_RE = re.compile(r"https?://[^\s)\]<>|]+")
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,}", re.I)
@@ -65,9 +65,17 @@ def split_row(line):
 
 
 def rows(path):
-    out = []
+    """Data rows of the news table (legacy attacks.md: rows starting with a date)."""
+    out, in_table = [], path.name == LEGACY.name
     for i, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
-        if line.startswith("| 20"):
+        if path.name == LEGACY.name:
+            if line.startswith("| 20"):
+                out.append((i, line, split_row(line)))
+            continue
+        if line.strip() == HEADER:
+            in_table = True
+            continue
+        if in_table and line.startswith("|") and line.strip() != SEP:
             out.append((i, line, split_row(line)))
     return out
 
@@ -93,7 +101,7 @@ def cmd_find(terms):
             low = line.lower()
             if any(t.lower() in low for t in terms):
                 cells = split_row(line) or []
-                title = cells[1] if len(cells) == 4 else cells[2] if len(cells) > 2 else line[:80]
+                title = cells[1] if len(cells) > 1 else line[:80]
                 print(f"{f.relative_to(ROOT)}:{ln}: {title}")
                 hits += 1
     print(f"{hits} matching record(s)")
@@ -110,18 +118,18 @@ def cmd_new_file(args):
         f"# Cybersecurity News - {day}\n\n"
         f"Collection period: {day} 00:00:00 to 23:59:59 (Asia/Amman). Newest items first.\n\n"
         f"## Daily Statistics\n\n{STATS_START}\n{STATS_END}\n\n"
-        f"## News\n\n{HEADER}\n{SEP}\n", encoding="utf-8")
+        f"## News\n\n{LEGEND}\n\n{HEADER}\n{SEP}\n", encoding="utf-8")
     cmd_stats([str(path)])
     print("created:", path)
 
 
 def stats_block(path):
-    cats = [r[2][1] for r in rows(path) if r[2] and len(r[2]) == NCOLS]
+    cats = [r[2][C_CAT] for r in rows(path) if r[2] and len(r[2]) == NCOLS]
     total = len(cats)
     lines = ["| Metric | Count |", "|---|---|", f"| **Total Cybersecurity News** | **{total}** |"]
     for g, members in GROUPS.items():
         lines.append(f"| {g} | {sum(c in members for c in cats)} |")
-    expl = [r[2][7] for r in rows(path) if r[2] and len(r[2]) == NCOLS]
+    expl = [r[2][C_EXP] for r in rows(path) if r[2] and len(r[2]) == NCOLS]
     yes = sum(e.replace("**", "").startswith("YES") for e in expl)
     lines.append(f"| Items with a public exploit / PoC | {yes} |")
     lines.append("")
@@ -162,12 +170,12 @@ def cmd_validate(args):
         for ln, line, cells in rows(f):
             if not cells or len(cells) != NCOLS:
                 continue
-            for u in URL_RE.findall(cells[6]):
+            for u in URL_RE.findall(cells[C_SRC]):
                 u = u.rstrip(".,").split("?")[0].rstrip("/")
                 if u in url_seen and url_seen[u] != (f, ln):
                     errors.append(f"{f.name}:{ln}: duplicate article URL also at {url_seen[u][0].name}:{url_seen[u][1]}: {u}")
                 url_seen.setdefault(u, (f, ln))
-            for c in set(x.upper() for x in CVE_RE.findall(cells[2] + " " + cells[3])):
+            for c in set(x.upper() for x in CVE_RE.findall(cells[C_TITLE] + " " + cells[C_SUM])):
                 if c in cve_seen and cve_seen[c] != (f, ln):
                     warns.append(f"{f.name}:{ln}: {c} also recorded at {cve_seen[c][0].name}:{cve_seen[c][1]} (merge unless genuinely new development)")
                 cve_seen.setdefault(c, (f, ln))
@@ -184,22 +192,24 @@ def cmd_validate(args):
             if not cells or len(cells) != NCOLS:
                 errors.append(f"{f.name}:{ln}: expected {NCOLS} cells, got {len(cells or [])}")
                 continue
-            if not re.match(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$", cells[0]):
-                errors.append(f"{f.name}:{ln}: Time Added must be 'YYYY-MM-DD HH:MM' (Amman)")
-            if cells[1] not in CATEGORIES:
-                errors.append(f"{f.name}:{ln}: unknown category '{cells[1]}'")
-            if not URL_RE.search(cells[6]):
-                errors.append(f"{f.name}:{ln}: no article URL")
-            for u in URL_RE.findall(cells[6] + " " + cells[7]):
+            if not re.match(r"^\d{4}-\d{2}-\d{2}( \d{2}:\d{2})?", cells[C_PUB]):
+                errors.append(f"{f.name}:{ln}: Published must start 'YYYY-MM-DD[ HH:MM]' (Amman)")
+            if cells[C_CAT] not in CATEGORIES:
+                errors.append(f"{f.name}:{ln}: unknown category '{cells[C_CAT]}'")
+            if not re.search(r"\[[^\]]+\]\(https?://", cells[C_SRC]):
+                errors.append(f"{f.name}:{ln}: Source must contain [Publisher](article URL) links")
+            for u in URL_RE.findall(cells[C_SRC] + " " + cells[C_EXP]):
                 if not u.startswith("https://"):
                     warns.append(f"{f.name}:{ln}: non-https URL {u}")
-            st = cells[7].replace("**", "")
-            if not any(st.startswith(s) for s in EXPLOIT_STATUSES):
-                errors.append(f"{f.name}:{ln}: exploit column must start with one of {EXPLOIT_STATUSES}")
-            if st.startswith("YES") and "Link:" not in st:
-                errors.append(f"{f.name}:{ln}: YES status needs a 'Link:' to the verified exploit/PoC")
-            if not cells[5].startswith(day[:4]) and not cells[5].startswith("20"):
-                warns.append(f"{f.name}:{ln}: odd publication date '{cells[5]}'")
+            st = cells[C_EXP].replace("**", "")
+            if not any(st == s or st.startswith(s + "<br>") for s in EXPLOIT_STATUSES):
+                errors.append(f"{f.name}:{ln}: Exploit / PoC must be one of {EXPLOIT_STATUSES}")
+            if st.startswith("YES") and not URL_RE.search(st):
+                errors.append(f"{f.name}:{ln}: YES needs a link to the verified exploit/PoC")
+            if st.startswith("YES") and "verified" not in st:
+                errors.append(f"{f.name}:{ln}: YES needs '<sub>verified YYYY-MM-DD</sub>'")
+            if not cells[C_PUB].startswith(day):
+                warns.append(f"{f.name}:{ln}: published date '{cells[C_PUB][:16]}' is not this file's day (ok if first report was earlier)")
     for w in warns:
         print("WARN ", w)
     for e in errors:
