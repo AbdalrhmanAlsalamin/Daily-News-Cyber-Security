@@ -11,11 +11,37 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 02 Dec 2026 18:59:00 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 20:00:59 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>AI pentest tool used to breach ISP’s Linux servers, steal customer data</title>
+        <link>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</link>
+        <pubDate>Wed, 02 Dec 2026 14:30:57 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Artificial Intelligence]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/</guid>
+        <description><![CDATA[Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Foxconn confirms security breach after hackers demand $15 million</title>
+        <link>https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</link>
+        <pubDate>Wed, 02 Dec 2026 14:28:48 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/</guid>
+        <description><![CDATA[Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]]]></description>
+ </item>
+
  <item>
         <title>AI Agents Are Turning the Open Web Into a Checkpoint Web</title>
         <link>https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/</link>
@@ -186,30 +212,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/</guid>
         <description><![CDATA[AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]]]></description>
- </item>
-
- <item>
-        <title>Japan's largest power company JERA hacked, operations unaffected</title>
-        <link>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</link>
-        <pubDate>Tue, 01 Dec 2026 09:18:36 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/</guid>
-        <description><![CDATA[JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]]]></description>
- </item>
-
- <item>
-        <title>CISA orders federal agencies to patch HFS servers by Thursday</title>
-        <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</link>
-        <pubDate>Tue, 01 Dec 2026 08:08:08 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/</guid>
-        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]]]></description>
  </item>
 
 </channel>

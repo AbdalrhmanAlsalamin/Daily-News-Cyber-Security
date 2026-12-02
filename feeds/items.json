@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T18:02:18+00:00",
+ "fetched_utc": "2026-12-02T20:02:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,27 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "published_utc": "2026-12-02T19:30:57+00:00",
+   "description": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "published_utc": "2026-12-02T19:28:48+00:00",
+   "description": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
@@ -431,26 +452,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
    "published_utc": "2026-12-01T15:01:11+00:00",
    "description": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Japan's largest power company JERA hacked, operations unaffected",
-   "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "published_utc": "2026-12-01T14:18:36+00:00",
-   "description": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-   "published_utc": "2026-12-01T13:08:08+00:00",
-   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
    "categories": [
     "Security"
    ]
