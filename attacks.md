@@ -1,5 +1,7 @@
 # Daily Cyber Attack Intelligence
 
+> **Legacy archive (2026-11-30 to 2026-12-02 08:17).** All of these items have been migrated to the daily files in [`news/`](news/). New items are recorded hourly in `news/YYYY-MM-DD.md`; this file is kept unchanged for history.
+
 | Date Reported | Attack / Incident Title | Summary | Sources |
 |---|---|---|---|
 | 2026-12-01 | Pro-Iran CyberAv3ngers group builds PLC attack platform aimed at US water systems | **What:** Unit 42 says CyberAv3ngers (Storm-0784) spent about 18 months building infrastructure to reach internet-exposed PLCs from several major vendors. <br>**Impact:** US water and wastewater systems; activity shifted from defacements to changing PLC logic and operator views. <br>**Status:** No confirmed outage reported; Iran link is suspected, not confirmed. <br>**Note:** Dark Reading article not reachable; details via Unit 42 coverage summaries. | [Dark Reading](https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems) |
