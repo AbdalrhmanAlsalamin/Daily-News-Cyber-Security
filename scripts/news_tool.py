@@ -7,6 +7,10 @@ Commands
                           (last_run.json) minus a 30-minute safety overlap.
   finish NEW UPDATED      Save this run's time and counts to last_run.json
                           (run at the end of every hourly run, even with 0 new).
+  usage IN CW CR OUT [REQ] Add this run's measured tokens (input, cache write,
+                          cache read, output, requests) to the "Tokens used today"
+                          line at the top of today's file. Use only measured
+                          numbers; run `usage unavailable` if they could not be read.
   find TERM [TERM ...]    Search every daily file (and the legacy attacks.md) for
                           URLs, CVE IDs or keywords, to deduplicate before adding.
   new-file [YYYY-MM-DD]   Create news/YYYY-MM-DD.md with header + empty table.
@@ -32,6 +36,8 @@ STATE = ROOT / "last_run.json"
 OVERLAP = timedelta(minutes=30)   # safety margin for late/backdated articles
 MAX_WINDOW = timedelta(hours=48)
 LAST_RE = re.compile(r"^\*\*Last updated:\*\* .*$", re.M)
+USAGE_RE = re.compile(r"^\*\*Tokens used today:\*\* .*$\n?(<!-- USAGE .*? -->\n?)?", re.M)
+USAGE_DATA_RE = re.compile(r"<!-- USAGE (.*?) -->")
 TZ = ZoneInfo("Asia/Amman")
 
 HEADER = "| Category | News Title | Summary | Published (Amman) | Source | Exploit / PoC |"
@@ -194,7 +200,7 @@ def stats_block(path):
 
 def cmd_stats(args):
     """Recalculate statistics; refresh 'Last updated' only if the file's content changed."""
-    files = [Path(a) for a in args] if args else daily_files()
+    files = [Path(a).resolve() for a in args] if args else daily_files()
     stamp = f"**Last updated:** {datetime.now(TZ):%Y-%m-%d %H:%M} (Asia/Amman)"
     for f in files:
         text = f.read_text(encoding="utf-8")
@@ -212,14 +218,14 @@ def cmd_stats(args):
                                  capture_output=True, text=True).stdout
         except OSError:
             old = ""
-        if LAST_RE.sub("", old) != LAST_RE.sub("", new):
+        if LAST_RE.sub("", USAGE_RE.sub("", old)) != LAST_RE.sub("", USAGE_RE.sub("", new)):
             new = LAST_RE.sub(stamp, new, count=1)
         f.write_text(new, encoding="utf-8")
         print("stats updated:", f.relative_to(ROOT))
 
 
 def cmd_validate(args):
-    files = [Path(a) for a in args] if args else daily_files()
+    files = [Path(a).resolve() for a in args] if args else daily_files()
     errors, warns = [], []
     url_seen, cve_seen = {}, {}
     for f in daily_files():  # duplicates are checked across ALL days
@@ -276,9 +282,45 @@ def cmd_validate(args):
     sys.exit(1 if errors else 0)
 
 
+def cmd_usage(args):
+    """Accumulate measured token usage of hourly runs into today's file header."""
+    now = datetime.now(TZ)
+    f = NEWS / f"{now:%Y-%m-%d}.md"
+    if not f.exists():
+        cmd_new_file([f"{now:%Y-%m-%d}"])
+    text = f.read_text(encoding="utf-8")
+    m = USAGE_DATA_RE.search(text)
+    d = dict(kv.split("=") for kv in m.group(1).split()) if m else {}
+    d = {k: int(v) for k, v in d.items()}
+    for k in ("runs", "unmeasured", "input", "cw", "cr", "out", "req"):
+        d.setdefault(k, 0)
+    if args and args[0] == "unavailable":
+        d["unmeasured"] += 1
+    else:
+        vals = [int(str(a).replace(",", "")) for a in args]
+        if len(vals) < 4:
+            sys.exit("usage: news_tool.py usage INPUT CACHE_WRITE CACHE_READ OUTPUT [REQUESTS]")
+        d["runs"] += 1
+        d["input"] += vals[0]; d["cw"] += vals[1]; d["cr"] += vals[2]; d["out"] += vals[3]
+        d["req"] += vals[4] if len(vals) > 4 else 0
+    total = d["input"] + d["cw"] + d["cr"] + d["out"]
+    eff = round(d["input"] + 2 * d["cw"] + 0.1 * d["cr"] + 5 * d["out"])
+    line = (f"**Tokens used today:** {total:,} tokens (≈ {eff:,} effective) by {d['runs']} measured hourly run(s)"
+            + (f", {d['unmeasured']} run(s) not measurable" if d["unmeasured"] else "")
+            + f" · output {d['out']:,} · new context {d['cw']:,} · re-read {d['cr']:,}"
+            + f" · as of {now:%H:%M}. Final total after the last run of the day.")
+    block = line + "\n" + "<!-- USAGE " + " ".join(f"{k}={v}" for k, v in d.items()) + " -->\n"
+    if USAGE_RE.search(text):
+        text = USAGE_RE.sub(block, text, count=1)
+    else:
+        text = LAST_RE.sub(lambda mm: mm.group(0) + "  \n" + block.rstrip("\n"), text, count=1)
+    f.write_text(text, encoding="utf-8")
+    print(line)
+
+
 if __name__ == "__main__":
     cmds = {"now": cmd_now, "find": cmd_find, "new-file": cmd_new_file,
-            "stats": cmd_stats, "validate": cmd_validate, "finish": cmd_finish}
+            "stats": cmd_stats, "validate": cmd_validate, "finish": cmd_finish, "usage": cmd_usage}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         print(__doc__)
         sys.exit(2)
