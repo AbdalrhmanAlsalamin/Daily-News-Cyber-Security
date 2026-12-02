@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 02 Dec 2026 11:51:06 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 13:13:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million</title>
+		<link>https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 13:11:38 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[healthcare]]></category>
+		<category><![CDATA[Omni Insurance]]></category>
+		<category><![CDATA[Proliance Surgeons]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51163</guid>
+
+					<description><![CDATA[<p>A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted.</p>
+<p>The post <a href="https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/">Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Telegram, WhatsApp Urge Users to Immediately Update Older iPhones</title>
 		<link>https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/</link>
 		
@@ -206,25 +227,6 @@
 
 					<description><![CDATA[<p>The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.</p>
 <p>The post <a href="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/">React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline</title>
-		<link>https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 11:11:46 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Canada]]></category>
-		<category><![CDATA[cyberattack]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51128</guid>
-
-					<description><![CDATA[<p>The Office of the Chief Information Officer said the activity was detected over the past several weeks.</p>
-<p>The post <a href="https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/">Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

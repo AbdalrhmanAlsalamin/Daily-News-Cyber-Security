@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T12:21:05+00:00",
+ "fetched_utc": "2026-12-02T14:02:45+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+   "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "published_utc": "2026-12-02T13:11:38+00:00",
+   "description": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Ransomware",
+    "data breach",
+    "healthcare",
+    "Omni Insurance",
+    "Proliance Surgeons"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "published_utc": "2026-12-02T13:05:42+00:00",
+   "description": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
@@ -389,19 +414,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-   "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "published_utc": "2026-12-01T11:11:46+00:00",
-   "description": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
-   "categories": [
-    "Government",
-    "AI",
-    "Canada",
-    "cyberattack"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "CISA warns of hackers using AI tools to target federal agencies",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
@@ -434,16 +446,6 @@
    "published_utc": "2026-12-01T07:38:25+00:00",
    "description": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-   "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-   "published_utc": "2026-12-01T07:00:00+00:00",
-   "description": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",

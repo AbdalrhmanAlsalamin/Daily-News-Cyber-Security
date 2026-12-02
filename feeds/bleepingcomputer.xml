@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 02 Dec 2026 13:01:07 GMT</pubDate>
+        <pubDate>Wed, 02 Dec 2026 13:55:44 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>WhatsApp blocks logins on iPhones running older iOS versions</title>
+        <link>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</link>
+        <pubDate>Wed, 02 Dec 2026 08:05:42 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</guid>
+        <description><![CDATA[WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]]]></description>
+ </item>
+
  <item>
         <title>HPE warns of hardcoded credentials in Networking COP platform</title>
         <link>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</link>
@@ -200,18 +212,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/</guid>
         <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]]]></description>
- </item>
-
- <item>
-        <title>Xerox replacing UK printer QR labels after old domain serves porn</title>
-        <link>https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</link>
-        <pubDate>Tue, 01 Dec 2026 02:00:00 -0500</pubDate>
-        <dc:creator>Ax Sharma</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/</guid>
-        <description><![CDATA[Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]]]></description>
  </item>
 
 </channel>
