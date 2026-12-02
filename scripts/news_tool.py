@@ -9,8 +9,8 @@ Commands
                           (run at the end of every hourly run, even with 0 new).
   find TERM [TERM ...]    Search every daily file (and the legacy attacks.md) for
                           URLs, CVE IDs or keywords, to deduplicate before adding.
-  new-file [YYYY-MM-DD]   Create news/YYYY-MM-DD.md with header + empty table
-                          (only when the first item of that day is being added).
+  new-file [YYYY-MM-DD]   Create news/YYYY-MM-DD.md with header + empty table.
+                          'now' does this automatically for today's date.
   stats [FILE ...]        Recalculate the Daily Statistics block from the table rows
                           (default: every file in news/).
   validate [FILE ...]     Check table shape, categories, URLs, exploit-status values
@@ -107,6 +107,8 @@ def window_start(now):
 
 def cmd_now(_args):
     now = datetime.now(TZ)
+    if not (NEWS / f"{now:%Y-%m-%d}.md").exists():   # new day -> new file, even before the first item
+        cmd_new_file([f"{now:%Y-%m-%d}"])
     st = load_state()
     start = window_start(now)
     print("Amman time     :", now.strftime("%Y-%m-%d %H:%M %Z"))
