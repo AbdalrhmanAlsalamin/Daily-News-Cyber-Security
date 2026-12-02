@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T22:02:21+00:00",
+ "fetched_utc": "2026-12-02T23:02:21+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "published_utc": "2026-12-02T22:32:39+00:00",
+   "description": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
+   "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "published_utc": "2026-12-02T21:57:23+00:00",
+   "description": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
@@ -421,16 +439,6 @@
     "Security",
     "Artificial Intelligence",
     "Government"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "published_utc": "2026-12-01T17:50:15+00:00",
-   "description": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
@@ -1177,14 +1185,6 @@
    "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
    "published_utc": "2026-11-17T18:38:37+00:00",
    "description": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Grok Bots Attempt to Access Corporate Data Without User Approval",
-   "link": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
-   "published_utc": "2026-11-17T13:12:56+00:00",
-   "description": "Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner permission.",
    "categories": []
   },
   {
