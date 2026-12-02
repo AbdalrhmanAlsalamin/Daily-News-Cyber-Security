@@ -3,7 +3,10 @@
 
 Commands
   now                     Print current Asia/Amman time, today's file path and the
-                          start of the overlapping discovery window.
+                          collection window, which starts at the last saved run
+                          (last_run.json) minus a 30-minute safety overlap.
+  finish NEW UPDATED      Save this run's time and counts to last_run.json
+                          (run at the end of every hourly run, even with 0 new).
   find TERM [TERM ...]    Search every daily file (and the legacy attacks.md) for
                           URLs, CVE IDs or keywords, to deduplicate before adding.
   new-file [YYYY-MM-DD]   Create news/YYYY-MM-DD.md with header + empty table
@@ -15,6 +18,7 @@ Commands
 
 Only the Python standard library is used.
 """
+import json
 import re
 import sys
 from datetime import datetime, timedelta
@@ -24,6 +28,10 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "news"
 LEGACY = ROOT / "attacks.md"
+STATE = ROOT / "last_run.json"
+OVERLAP = timedelta(minutes=30)   # safety margin for late/backdated articles
+MAX_WINDOW = timedelta(hours=48)
+LAST_RE = re.compile(r"^\*\*Last updated:\*\* .*$", re.M)
 TZ = ZoneInfo("Asia/Amman")
 
 HEADER = "| Category | News Title | Summary | Published (Amman) | Source | Exploit / PoC |"
@@ -84,13 +92,45 @@ def daily_files():
     return sorted(NEWS.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].md"))
 
 
+def load_state():
+    try:
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def window_start(now):
+    st = load_state().get("last_run")
+    start = datetime.fromisoformat(st) - OVERLAP if st else now - timedelta(hours=3)
+    return max(start, now - MAX_WINDOW)
+
+
 def cmd_now(_args):
     now = datetime.now(TZ)
+    st = load_state()
+    start = window_start(now)
     print("Amman time     :", now.strftime("%Y-%m-%d %H:%M %Z"))
     print("Today's file   :", NEWS / f"{now:%Y-%m-%d}.md")
-    print("Window (>=3h)  :", (now - timedelta(hours=3)).strftime("%Y-%m-%d %H:%M"), "->", now.strftime("%H:%M"))
+    print("Last run       :", st.get("last_run", "none saved (using last 3h)"))
+    print("Collect window :", start.strftime("%Y-%m-%d %H:%M"), "->", now.strftime("%Y-%m-%d %H:%M"),
+          f"Asia/Amman  ({start.astimezone(ZoneInfo('UTC')):%Y-%m-%d %H:%M} -> {now.astimezone(ZoneInfo('UTC')):%H:%M} UTC)")
     print("Day period     :", f"{now:%Y-%m-%d} 00:00:00 -> 23:59:59 Asia/Amman")
     print("Commit message :", f"Hourly cybersecurity news update - {now:%Y-%m-%d %H:%M} Asia/Amman")
+
+
+def cmd_finish(args):
+    now = datetime.now(TZ)
+    new = int(args[0]) if args else 0
+    upd = int(args[1]) if len(args) > 1 else 0
+    state = {
+        "last_run": now.isoformat(timespec="seconds"),
+        "window_start": window_start(now).isoformat(timespec="seconds"),
+        "new_items": new,
+        "updated_items": upd,
+        "timezone": "Asia/Amman",
+    }
+    STATE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+    print("saved", STATE.name, state)
 
 
 def cmd_find(terms):
@@ -116,6 +156,7 @@ def cmd_new_file(args):
     NEWS.mkdir(exist_ok=True)
     path.write_text(
         f"# Cybersecurity News - {day}\n\n"
+        f"**Last updated:** {datetime.now(TZ):%Y-%m-%d %H:%M} (Asia/Amman)\n\n"
         f"Collection period: {day} 00:00:00 to 23:59:59 (Asia/Amman). Newest items first.\n\n"
         f"## Daily Statistics\n\n{STATS_START}\n{STATS_END}\n\n"
         f"## News\n\n{LEGEND}\n\n{HEADER}\n{SEP}\n", encoding="utf-8")
@@ -150,7 +191,9 @@ def stats_block(path):
 
 
 def cmd_stats(args):
+    """Recalculate statistics; refresh 'Last updated' only if the file's content changed."""
     files = [Path(a) for a in args] if args else daily_files()
+    stamp = f"**Last updated:** {datetime.now(TZ):%Y-%m-%d %H:%M} (Asia/Amman)"
     for f in files:
         text = f.read_text(encoding="utf-8")
         if STATS_START not in text:
@@ -158,7 +201,18 @@ def cmd_stats(args):
             continue
         pre, rest = text.split(STATS_START, 1)
         _, post = rest.split(STATS_END, 1)
-        f.write_text(pre + STATS_START + "\n" + stats_block(f) + "\n" + STATS_END + post, encoding="utf-8")
+        new = pre + STATS_START + "\n" + stats_block(f) + "\n" + STATS_END + post
+        if not LAST_RE.search(new):  # add the line under the title
+            new = new.replace("\n\n", "\n\n" + stamp + "\n\n", 1)
+        try:  # compare with the committed version, ignoring the timestamp line
+            import subprocess
+            old = subprocess.run(["git", "show", f"HEAD:{f.relative_to(ROOT).as_posix()}"], cwd=ROOT,
+                                 capture_output=True, text=True).stdout
+        except OSError:
+            old = ""
+        if LAST_RE.sub("", old) != LAST_RE.sub("", new):
+            new = LAST_RE.sub(stamp, new, count=1)
+        f.write_text(new, encoding="utf-8")
         print("stats updated:", f.relative_to(ROOT))
 
 
@@ -181,6 +235,8 @@ def cmd_validate(args):
                 cve_seen.setdefault(c, (f, ln))
     for f in files:
         text = f.read_text(encoding="utf-8")
+        if not LAST_RE.search(text):
+            errors.append(f"{f.name}: '**Last updated:**' line missing - run 'news_tool.py stats'")
         if HEADER not in text:
             errors.append(f"{f.name}: table header missing or changed")
         if STATS_START not in text or STATS_END not in text:
@@ -220,7 +276,7 @@ def cmd_validate(args):
 
 if __name__ == "__main__":
     cmds = {"now": cmd_now, "find": cmd_find, "new-file": cmd_new_file,
-            "stats": cmd_stats, "validate": cmd_validate}
+            "stats": cmd_stats, "validate": cmd_validate, "finish": cmd_finish}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         print(__doc__)
         sys.exit(2)
