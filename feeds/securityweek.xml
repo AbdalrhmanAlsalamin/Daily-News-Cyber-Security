@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 02 Dec 2026 13:13:12 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Dec 2026 14:41:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,84 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
+		<link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:40:38 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[emerge from stealth]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[Rival Security]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51177</guid>
+
+					<description><![CDATA[<p>Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.</p>
+<p>The post <a href="https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/">Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Mint Security Emerges From Stealth With $35 Million in Funding</title>
+		<link>https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:24:38 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[emerge from stealth]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[Mint Security]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51172</guid>
+
+					<description><![CDATA[<p>The startup provides a unified platform that secures AI agents across enterprise environments.</p>
+<p>The post <a href="https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/">Mint Security Emerges From Stealth With $35 Million in Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>2026 CISO Salary Report: Company Size Matters More Than AI</title>
+		<link>https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/</link>
+		
+		<dc:creator><![CDATA[Kevin Townsend]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[CISO Strategy]]></category>
+		<category><![CDATA[CISO]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51165</guid>
+
+					<description><![CDATA[<p>Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise.</p>
+<p>The post <a href="https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/">2026 CISO Salary Report: Company Size Matters More Than AI</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Chrome 158 Update Patches 229 Vulnerabilities</title>
+		<link>https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 13:59:24 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Chrome]]></category>
+		<category><![CDATA[Patch]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51166</guid>
+
+					<description><![CDATA[<p>Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’.</p>
+<p>The post <a href="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">Chrome 158 Update Patches 229 Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million</title>
 		<link>https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/</link>
 		
@@ -146,87 +224,6 @@
 
 					<description><![CDATA[<p>The wealth management company said hackers accessed names, SSNs, account numbers, and other information.</p>
 <p>The post <a href="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">Osaic Wealth Data Breach Affects 3.3 Million Individuals</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>easyDNS Data Breach Impacts Customer Information</title>
-		<link>https://www.securityweek.com/easydns-data-breach-impacts-customer-information/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 13:37:38 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[easyDNS]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51136</guid>
-
-					<description><![CDATA[<p>The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes.</p>
-<p>The post <a href="https://www.securityweek.com/easydns-data-breach-impacts-customer-information/">easyDNS Data Breach Impacts Customer Information</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Typo3 CMS Vulnerability Exploited in Attacks</title>
-		<link>https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 13:27:50 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[CISA KEV]]></category>
-		<category><![CDATA[CMS]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Typo3]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51134</guid>
-
-					<description><![CDATA[<p>It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks.</p>
-<p>The post <a href="https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/">Typo3 CMS Vulnerability Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC</title>
-		<link>https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 13:17:08 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Data Protection]]></category>
-		<category><![CDATA[Anthropic]]></category>
-		<category><![CDATA[encryption]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[PQC]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51132</guid>
-
-					<description><![CDATA[<p>The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign.</p>
-<p>The post <a href="https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/">Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</title>
-		<link>https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 11:22:16 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[data leak]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[React2Keys]]></category>
-		<category><![CDATA[React2Shell]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51130</guid>
-
-					<description><![CDATA[<p>The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials.</p>
-<p>The post <a href="https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/">React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-02T14:02:45+00:00",
+ "fetched_utc": "2026-12-02T15:02:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,68 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+   "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+   "published_utc": "2026-12-02T14:40:38+00:00",
+   "description": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Cybersecurity Funding",
+    "AI",
+    "emerge from stealth",
+    "funding",
+    "Rival Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
+   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+   "published_utc": "2026-12-02T14:24:38+00:00",
+   "description": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Cybersecurity Funding",
+    "AI",
+    "emerge from stealth",
+    "funding",
+    "Mint Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
+   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+   "published_utc": "2026-12-02T14:00:00+00:00",
+   "description": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
+   "categories": [
+    "CISO Strategy",
+    "CISO"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Chrome 158 Update Patches 229 Vulnerabilities",
+   "link": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "published_utc": "2026-12-02T13:59:24+00:00",
+   "description": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Chrome",
+    "Patch",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+   "published_utc": "2026-12-02T13:30:23+00:00",
+   "description": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
@@ -320,48 +382,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "easyDNS Data Breach Impacts Customer Information",
-   "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-   "published_utc": "2026-12-01T13:37:38+00:00",
-   "description": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "easyDNS"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-   "published_utc": "2026-12-01T13:27:50+00:00",
-   "description": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "CISA KEV",
-    "CMS",
-    "exploited",
-    "Typo3",
-    "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
-   "link": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
-   "published_utc": "2026-12-01T13:17:08+00:00",
-   "description": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Protection",
-    "Anthropic",
-    "encryption",
-    "Featured",
-    "PQC"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
@@ -397,21 +417,6 @@
    "published_utc": "2026-12-01T11:33:30+00:00",
    "description": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
-   "link": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-   "published_utc": "2026-12-01T11:22:16+00:00",
-   "description": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "data leak",
-    "exploited",
-    "React2Keys",
-    "React2Shell",
-    "vulnerability"
-   ]
   },
   {
    "source": "BleepingComputer",
@@ -893,14 +898,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
    "published_utc": "2026-11-24T15:46:46+00:00",
    "description": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-   "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-   "published_utc": "2026-11-24T13:28:26+00:00",
-   "description": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS scoring system. It resides in the VMware Directory Service (\"vmdir\"). \"A malicious actor with",
    "categories": []
   },
   {
