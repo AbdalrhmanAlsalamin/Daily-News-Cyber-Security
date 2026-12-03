@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T08:02:26+00:00",
+ "fetched_utc": "2026-12-03T09:02:29+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "published_utc": "2026-12-03T09:00:00+00:00",
+   "description": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
@@ -1175,14 +1183,6 @@
    "link": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat",
    "published_utc": "2026-11-17T20:58:13+00:00",
    "description": "The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-   "link": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "published_utc": "2026-11-17T18:38:37+00:00",
-   "description": "A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials.",
    "categories": []
   },
   {

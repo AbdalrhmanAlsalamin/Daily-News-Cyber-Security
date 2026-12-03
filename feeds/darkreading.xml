@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms']]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms]]></link>
+                        <description><![CDATA[Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.]]></description>
+                                                        <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
+                                                                <dc:creator>Nate Nelson</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Ghana_currency-RODWORKS-Getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats]]></link>
                         <description><![CDATA[Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.]]></description>
@@ -592,18 +604,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6f7643977746699c/6afcac2049ae9b70b9695c91/red_mailbox_white_brick_wall-Liudmila_Chernetska-GettyImages-1477282383.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6f7643977746699c/6afcac2049ae9b70b9695c91/red_mailbox_white_brick_wall-Liudmila_Chernetska-GettyImages-1477282383.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">red_mailbox_white_brick_wall-Liudmila_Chernetska-GettyImages-1477282383.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Cursor Traces Malicious Claude Code Extensions to Third-Party Breach]]></title>
-            <link><![CDATA[https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach]]></link>
-                        <description><![CDATA[A compromised key issued to AI infrastructure provider Fireworks was used by threat actors to access Cursor data and credentials.]]></description>
-                                                        <pubDate>Tue, 17 Nov 2026 18:38:37 GMT</pubDate>
-                                                                <dc:creator>Jai Vijayan</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ac2db6d8dd7d25d/6afb79babb3cf32830e383ff/cursor_Erman_Gunes_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ac2db6d8dd7d25d/6afb79babb3cf32830e383ff/cursor_Erman_Gunes_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">cursor_Erman_Gunes_shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
