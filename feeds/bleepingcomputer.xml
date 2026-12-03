@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 03 Dec 2026 13:56:47 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 14:54:20 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
+        <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
+        <pubDate>Thu, 03 Dec 2026 09:14:17 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</guid>
+        <description><![CDATA[Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]]]></description>
+ </item>
+
  <item>
         <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
         <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
@@ -190,20 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</guid>
         <description><![CDATA[Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]]]></description>
- </item>
-
- <item>
-        <title>FBI warns of scammers impersonating European venture capitalists</title>
-        <link>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</link>
-        <pubDate>Wed, 02 Dec 2026 05:16:28 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[CryptoCurrency]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</guid>
-        <description><![CDATA[The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]]]></description>
  </item>
 
 </channel>

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T14:02:54+00:00",
+ "fetched_utc": "2026-12-03T15:02:22+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "published_utc": "2026-12-03T14:14:17+00:00",
+   "description": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "published_utc": "2026-12-03T14:13:09+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
@@ -445,17 +463,6 @@
    "published_utc": "2026-12-02T11:30:00+00:00",
    "description": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FBI warns of scammers impersonating European venture capitalists",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-   "published_utc": "2026-12-02T10:16:28+00:00",
-   "description": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
-   "categories": [
-    "Security",
-    "CryptoCurrency"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -895,14 +902,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
    "published_utc": "2026-11-25T14:00:00+00:00",
    "description": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-   "published_utc": "2026-11-25T12:48:54+00:00",
-   "description": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch",
    "categories": []
   },
   {
