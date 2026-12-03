@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T22:02:12+00:00",
+ "fetched_utc": "2026-12-03T23:02:00+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+   "published_utc": "2026-12-03T22:27:31+00:00",
+   "description": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "published_utc": "2026-12-03T22:14:03+00:00",
+   "description": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "American Bar Association battles AI-powered cyberattack",
@@ -436,16 +454,6 @@
    "categories": [
     "Security",
     "Artificial Intelligence"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "published_utc": "2026-12-02T19:28:48+00:00",
-   "description": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
@@ -1147,14 +1155,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
    "published_utc": "2026-11-18T16:54:52+00:00",
    "description": "Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Major Brazilian Signature Apps Enable RCE &amp; Fraud",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud",
-   "published_utc": "2026-11-18T14:00:00+00:00",
-   "description": "Government-sanctioned authentication middleware is used for exceptionally important legal documents, yet it's often rife with RCE bugs.",
    "categories": []
   },
   {

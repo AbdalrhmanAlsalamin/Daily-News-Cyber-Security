@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Game Consoles, Smartwatches Lurk on Critical Networks]]></title>
+            <link><![CDATA[https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks]]></link>
+                        <description><![CDATA[A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.]]></description>
+                                                        <pubDate>Thu, 03 Dec 2026 22:27:31 GMT</pubDate>
+                                                                <dc:creator>Jai Vijayan</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">gaming_issaro_prakalung_shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[UK to Ban Ransom Payments &amp; Mandate Incident Reporting]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting]]></link>
                         <description><![CDATA[Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.]]></description>
@@ -29,7 +41,12 @@
                                                         <pubDate>Thu, 03 Dec 2026 20:50:06 GMT</pubDate>
                                                                 <dc:creator>Rob Wright</dc:creator>
                                     <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account]]></guid>
-                    </item>        <item>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">databreach-Just_Super-Getty-1472024368.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms']]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms]]></link>
                         <description><![CDATA[Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.]]></description>
@@ -587,18 +604,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt99cd31a80daa3833/6afdaa35fe696e77159c89b6/dangerous_coffee_cup_Nikreats_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt99cd31a80daa3833/6afdaa35fe696e77159c89b6/dangerous_coffee_cup_Nikreats_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">dangerous_coffee_cup_Nikreats_Alamy.png</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Major Brazilian Signature Apps Enable RCE &amp; Fraud]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud]]></link>
-                        <description><![CDATA[Government-sanctioned authentication middleware is used for exceptionally important legal documents, yet it's often rife with RCE bugs.]]></description>
-                                                        <pubDate>Wed, 18 Nov 2026 14:00:00 GMT</pubDate>
-                                                                <dc:creator>Nate Nelson</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/major-brazilian-signature-app-rce-fraud]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd3d76d438281428b/6afb51c99f6beb04c5e535c4/Brazil_CNH-RafaPress-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd3d76d438281428b/6afb51c99f6beb04c5e535c4/Brazil_CNH-RafaPress-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Brazil_CNH-RafaPress-Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
