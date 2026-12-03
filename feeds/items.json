@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T15:02:22+00:00",
+ "fetched_utc": "2026-12-03T15:19:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "published_utc": "2026-12-03T15:01:11+00:00",
+   "description": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
@@ -442,16 +452,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
    "published_utc": "2026-12-02T13:05:42+00:00",
    "description": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "HPE warns of hardcoded credentials in Networking COP platform",
-   "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "published_utc": "2026-12-02T11:31:04+00:00",
-   "description": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
    "categories": [
     "Security"
    ]

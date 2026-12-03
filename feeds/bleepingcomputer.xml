@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 03 Dec 2026 14:54:20 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 15:14:20 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
+        <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
+        <pubDate>Thu, 03 Dec 2026 10:01:11 -0500</pubDate>
+        <dc:creator>Sponsored by Huntress Labs</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</guid>
+        <description><![CDATA[ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]]]></description>
+ </item>
+
  <item>
         <title>Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
         <link>https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</guid>
         <description><![CDATA[WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]]]></description>
- </item>
-
- <item>
-        <title>HPE warns of hardcoded credentials in Networking COP platform</title>
-        <link>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</link>
-        <pubDate>Wed, 02 Dec 2026 06:31:04 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/</guid>
-        <description><![CDATA[Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]]]></description>
  </item>
 
 </channel>
