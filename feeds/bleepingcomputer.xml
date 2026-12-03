@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 03 Dec 2026 12:53:17 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 13:56:47 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Zero-Click attacks in Microsoft 365 Copilot enabled data theft</title>
+        <link>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</link>
+        <pubDate>Thu, 03 Dec 2026 08:30:00 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Artificial Intelligence]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/</guid>
+        <description><![CDATA[Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]]]></description>
+ </item>
+
  <item>
         <title>UK announces ransomware payment ban for public sector orgs</title>
         <link>https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/</link>
@@ -190,20 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/</guid>
         <description><![CDATA[The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]]]></description>
- </item>
-
- <item>
-        <title>Google upgrades Android security and scam protection features</title>
-        <link>https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</link>
-        <pubDate>Wed, 02 Dec 2026 03:54:02 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Google]]></category>
-
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/</guid>
-        <description><![CDATA[Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]]]></description>
  </item>
 
 </channel>

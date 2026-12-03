@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 03 Dec 2026 12:23:19 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 13:52:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</title>
+		<link>https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 13:51:00 +0000</pubDate>
+				<category><![CDATA[Data Protection]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[data protection]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[NSA]]></category>
+		<category><![CDATA[PQC]]></category>
+		<category><![CDATA[Quantum]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51192</guid>
+
+					<description><![CDATA[<p>The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption.</p>
+<p>The post <a href="https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/">Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</title>
 		<link>https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/</link>
 		
@@ -199,25 +221,6 @@
 
 					<description><![CDATA[<p>Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise.</p>
 <p>The post <a href="https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/">2026 CISO Salary Report: Company Size Matters More Than AI</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Chrome 158 Update Patches 229 Vulnerabilities</title>
-		<link>https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 13:59:24 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Chrome]]></category>
-		<category><![CDATA[Patch]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51166</guid>
-
-					<description><![CDATA[<p>Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’.</p>
-<p>The post <a href="https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/">Chrome 158 Update Patches 229 Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
