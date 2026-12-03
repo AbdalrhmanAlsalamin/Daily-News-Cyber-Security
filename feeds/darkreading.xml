@@ -11,6 +11,25 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[UK to Ban Ransom Payments &amp; Mandate Incident Reporting]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting]]></link>
+                        <description><![CDATA[Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.]]></description>
+                                                        <pubDate>Thu, 03 Dec 2026 21:23:04 GMT</pubDate>
+                                                                <dc:creator>Nate Nelson</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">UK_cabinet-Yau_Ming_Low-Getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[What We Missed: 1Password Breached Via GitHub Account]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account]]></link>
+                        <description><![CDATA[In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.]]></description>
+                                                        <pubDate>Thu, 03 Dec 2026 20:50:06 GMT</pubDate>
+                                                                <dc:creator>Rob Wright</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account]]></guid>
+                    </item>        <item>
             <title><![CDATA[Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms']]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms]]></link>
                         <description><![CDATA[Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.]]></description>
@@ -580,30 +599,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd3d76d438281428b/6afb51c99f6beb04c5e535c4/Brazil_CNH-RafaPress-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd3d76d438281428b/6afb51c99f6beb04c5e535c4/Brazil_CNH-RafaPress-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Brazil_CNH-RafaPress-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Optimizely Malware Attacks Highlight Third-Party Vendor Risks]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks]]></link>
-                        <description><![CDATA[At least 178 organizations, including several major brands, unwittingly exposed website visitors to hydra-like malware via a third-party platform.]]></description>
-                                                        <pubDate>Tue, 17 Nov 2026 22:34:22 GMT</pubDate>
-                                                                <dc:creator>Jai Vijayan</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0c54a284942546cd/6afccec91ecf5c62546c1c34/hydra_Daniel_Eskridge_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0c54a284942546cd/6afccec91ecf5c62546c1c34/hydra_Daniel_Eskridge_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">hydra_Daniel_Eskridge_shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA['TheMailer' Phishing Kit Puts AI in the Driver's Seat]]></title>
-            <link><![CDATA[https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat]]></link>
-                        <description><![CDATA[The commercial kit uses attacker-supplied AI models to personalize lures, evade spam filters, and scale campaigns to tens of thousands of targets.]]></description>
-                                                        <pubDate>Tue, 17 Nov 2026 20:58:13 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6f7643977746699c/6afcac2049ae9b70b9695c91/red_mailbox_white_brick_wall-Liudmila_Chernetska-GettyImages-1477282383.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6f7643977746699c/6afcac2049ae9b70b9695c91/red_mailbox_white_brick_wall-Liudmila_Chernetska-GettyImages-1477282383.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">red_mailbox_white_brick_wall-Liudmila_Chernetska-GettyImages-1477282383.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
