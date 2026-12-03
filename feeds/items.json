@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T18:02:18+00:00",
+ "fetched_utc": "2026-12-03T20:02:10+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "published_utc": "2026-12-03T19:21:39+00:00",
+   "description": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "categories": [
+    "Security",
+    "Linux"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -470,16 +481,6 @@
    "published_utc": "2026-12-02T13:30:23+00:00",
    "description": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-   "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-   "published_utc": "2026-12-02T13:05:42+00:00",
-   "description": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",

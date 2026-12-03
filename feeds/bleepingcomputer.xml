@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 03 Dec 2026 18:55:23 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 20:01:41 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Critical 21-year-old Linux flaw lets hackers bypass firewall rules</title>
+        <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
+        <pubDate>Thu, 03 Dec 2026 14:21:39 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Linux]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</guid>
+        <description><![CDATA[A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]]]></description>
+ </item>
+
  <item>
         <title>How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
         <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
@@ -190,18 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/</guid>
         <description><![CDATA[pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]]]></description>
- </item>
-
- <item>
-        <title>WhatsApp blocks logins on iPhones running older iOS versions</title>
-        <link>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</link>
-        <pubDate>Wed, 02 Dec 2026 08:05:42 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/</guid>
-        <description><![CDATA[WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]]]></description>
  </item>
 
 </channel>
