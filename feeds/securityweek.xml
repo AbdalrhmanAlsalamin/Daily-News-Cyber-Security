@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 03 Dec 2026 13:52:55 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 16:51:40 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
+		<link>https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 16:51:28 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Foxconn]]></category>
+		<category><![CDATA[WhiteArmor]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51197</guid>
+
+					<description><![CDATA[<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p>
+<p>The post <a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>GitHub History Exposes Two Years of Chinese Espionage Orders</title>
+		<link>https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 16:04:12 +0000</pubDate>
+				<category><![CDATA[Malware & Threats]]></category>
+		<category><![CDATA[Nation-State]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[China APT]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51194</guid>
+
+					<description><![CDATA[<p>The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors.</p>
+<p>The post <a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/">GitHub History Exposes Two Years of Chinese Espionage Orders</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography</title>
 		<link>https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/</link>
 		
@@ -182,45 +222,6 @@
 
 					<description><![CDATA[<p>Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.</p>
 <p>The post <a href="https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/">Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Mint Security Emerges From Stealth With $35 Million in Funding</title>
-		<link>https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 14:24:38 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[emerge from stealth]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[Mint Security]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51172</guid>
-
-					<description><![CDATA[<p>The startup provides a unified platform that secures AI agents across enterprise environments.</p>
-<p>The post <a href="https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/">Mint Security Emerges From Stealth With $35 Million in Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>2026 CISO Salary Report: Company Size Matters More Than AI</title>
-		<link>https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/</link>
-		
-		<dc:creator><![CDATA[Kevin Townsend]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
-				<category><![CDATA[CISO Strategy]]></category>
-		<category><![CDATA[CISO]]></category>
-		<category><![CDATA[Featured]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51165</guid>
-
-					<description><![CDATA[<p>Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise.</p>
-<p>The post <a href="https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/">2026 CISO Salary Report: Company Size Matters More Than AI</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

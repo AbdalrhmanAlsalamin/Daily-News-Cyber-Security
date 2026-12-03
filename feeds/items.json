@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T15:19:58+00:00",
+ "fetched_utc": "2026-12-03T17:02:36+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,34 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "published_utc": "2026-12-03T16:51:28+00:00",
+   "description": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Ransomware",
+    "data breach",
+    "Featured",
+    "Foxconn",
+    "WhiteArmor"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "published_utc": "2026-12-03T16:04:12+00:00",
+   "description": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
+   "categories": [
+    "Malware & Threats",
+    "Nation-State",
+    "China",
+    "China APT"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
@@ -409,33 +437,6 @@
     "emerge from stealth",
     "funding",
     "Rival Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
-   "link": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
-   "published_utc": "2026-12-02T14:24:38+00:00",
-   "description": "The startup provides a unified platform that secures AI agents across enterprise environments. The post Mint Security Emerges From Stealth With $35 Million in Funding appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Cybersecurity Funding",
-    "AI",
-    "emerge from stealth",
-    "funding",
-    "Mint Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
-   "link": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
-   "published_utc": "2026-12-02T14:00:00+00:00",
-   "description": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek .",
-   "categories": [
-    "CISO Strategy",
-    "CISO",
-    "Featured"
    ]
   },
   {
