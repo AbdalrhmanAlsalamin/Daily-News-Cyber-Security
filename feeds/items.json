@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T11:02:49+00:00",
+ "fetched_utc": "2026-12-03T12:02:34+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "published_utc": "2026-12-03T11:33:14+00:00",
+   "description": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
@@ -455,17 +465,6 @@
    "published_utc": "2026-12-02T06:22:12+00:00",
    "description": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "published_utc": "2026-12-01T21:59:05+00:00",
-   "description": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
-   ]
   },
   {
    "source": "Dark Reading",
