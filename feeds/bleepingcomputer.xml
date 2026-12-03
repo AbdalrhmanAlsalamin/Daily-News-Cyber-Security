@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 03 Dec 2026 08:56:01 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 09:58:16 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Port of Rotterdam Authority discloses data breach after cyberattack</title>
+        <link>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</link>
+        <pubDate>Thu, 03 Dec 2026 04:08:34 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</guid>
+        <description><![CDATA[The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft: Recent Windows updates cause boot issues on some PCs</title>
         <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</link>
@@ -194,22 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</guid>
         <description><![CDATA[Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]]]></description>
- </item>
-
- <item>
-        <title>UK probes suspected AI-powered cyberattack on pensions department</title>
-        <link>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</link>
-        <pubDate>Tue, 01 Dec 2026 14:59:41 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Artificial Intelligence]]></category>
-
-        <category><![CDATA[Government]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
-        <description><![CDATA[The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]]]></description>
  </item>
 
 </channel>

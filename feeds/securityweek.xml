@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 02 Dec 2026 14:41:39 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 09:31:00 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</title>
+		<link>https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 09:29:48 +0000</pubDate>
+				<category><![CDATA[Application Security]]></category>
+		<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[Aikido]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[valuation]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51179</guid>
+
+					<description><![CDATA[<p>The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.</p>
+<p>The post <a href="https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/">Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
 		<link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
 		
@@ -206,24 +226,6 @@
 
 					<description><![CDATA[<p>OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI).</p>
 <p>The post <a href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/">UK&#8217;s Hardest AI Hacking Test Doesn&#8217;t Survive Its First Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Osaic Wealth Data Breach Affects 3.3 Million Individuals</title>
-		<link>https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 08:15:56 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Osaic Wealth]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51152</guid>
-
-					<description><![CDATA[<p>The wealth management company said hackers accessed names, SSNs, account numbers, and other information.</p>
-<p>The post <a href="https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/">Osaic Wealth Data Breach Affects 3.3 Million Individuals</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T09:02:29+00:00",
+ "fetched_utc": "2026-12-03T10:02:36+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,11 +24,51 @@
  },
  "items": [
   {
+   "source": "The Hacker News",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "published_utc": "2026-12-03T09:33:45+00:00",
+   "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+   "published_utc": "2026-12-03T09:29:48+00:00",
+   "description": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
+   "categories": [
+    "Application Security",
+    "Cybersecurity Funding",
+    "Aikido",
+    "funding",
+    "valuation"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "published_utc": "2026-12-03T09:08:34+00:00",
+   "description": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
    "source": "Dark Reading",
    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
    "published_utc": "2026-12-03T09:00:00+00:00",
    "description": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "published_utc": "2026-12-03T08:56:46+00:00",
+   "description": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
    "categories": []
   },
   {
@@ -380,7 +420,7 @@
    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
    "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
    "published_utc": "2026-12-02T09:26:17+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
+   "description": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
    "categories": []
   },
   {
@@ -392,18 +432,6 @@
    "categories": [
     "Google",
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-   "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "published_utc": "2026-12-02T08:15:56+00:00",
-   "description": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Osaic Wealth"
    ]
   },
   {
@@ -457,18 +485,6 @@
    "description": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "published_utc": "2026-12-01T19:59:41+00:00",
-   "description": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence",
-    "Government"
    ]
   },
   {
@@ -893,22 +909,6 @@
    "link": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
    "published_utc": "2026-11-25T11:51:48+00:00",
    "description": "TL;DR More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break. Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-   "link": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-   "published_utc": "2026-11-25T11:23:26+00:00",
-   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core. \"Drupal Core",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
-   "link": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-   "published_utc": "2026-11-25T10:43:07+00:00",
-   "description": "A former OpenAI employee accused of concealing a covert recording device at the company's San Francisco offices will be allowed to be released from jail on a $1 million bond, a San Francisco federal court judge ruled Tuesday. Abdulrahman Alfozan, a 35-year-old Saudi national, was arrested on October 9, 2026, for allegedly bugging the artificial intelligence (AI) company's offices with the aim",
    "categories": []
   },
   {
