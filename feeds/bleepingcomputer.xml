@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 03 Dec 2026 06:52:48 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 07:56:00 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Microsoft: Recent Windows updates cause boot issues on some PCs</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</link>
+        <pubDate>Thu, 03 Dec 2026 02:25:58 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</guid>
+        <description><![CDATA[Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]]]></description>
+ </item>
+
  <item>
         <title>Osaic Wealth data breach impacts personal info of 3.3 million people</title>
         <link>https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/</link>
@@ -198,22 +210,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/</guid>
         <description><![CDATA[The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]]]></description>
- </item>
-
- <item>
-        <title>Canada says AI-driven attack breached its export permit system</title>
-        <link>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</link>
-        <pubDate>Tue, 01 Dec 2026 13:07:57 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Artificial Intelligence]]></category>
-
-        <category><![CDATA[Government]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/</guid>
-        <description><![CDATA[Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]]]></description>
  </item>
 
 </channel>
