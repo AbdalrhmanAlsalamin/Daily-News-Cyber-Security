@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T02:01:55+00:00",
+ "fetched_utc": "2026-12-04T05:02:00+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "published_utc": "2026-12-04T04:19:14+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
@@ -880,14 +888,6 @@
    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
    "published_utc": "2026-11-26T19:39:57+00:00",
    "description": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much. Then there’s the question of who gets to use what. Stolen logins are opening",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-   "link": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "published_utc": "2026-11-26T15:13:41+00:00",
-   "description": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
    "categories": []
   },
   {
