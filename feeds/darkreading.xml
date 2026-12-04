@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Millions of PLCs At Risk From 40 New CODESYS Bugs]]></title>
+            <link><![CDATA[https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs]]></link>
+                        <description><![CDATA[Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.]]></description>
+                                                        <pubDate>Fri, 04 Dec 2026 20:39:25 GMT</pubDate>
+                                                                <dc:creator>Nate Nelson</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">PLC-piyaset-Getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[November's Outages Are a Resilience Wake-up Call]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call]]></link>
                         <description><![CDATA[From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d04c37959ab5304/6aff50a7d42cb182cb40c79e/panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d04c37959ab5304/6aff50a7d42cb182cb40c79e/panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Why Holiday Security Can't Wait for Black Friday]]></title>
-            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday]]></link>
-                        <description><![CDATA[Bot-driven fraud and holiday social engineering attacks stretch across many weeks, straining security teams and small businesses alike.]]></description>
-                                                        <pubDate>Thu, 19 Nov 2026 14:00:00 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3a97d098a9dd9e12/6afe0f2eb91ada7c366c492c/Holiday_shopping_tap_to_pay-Nastasic-GettyImages-2235710285.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3a97d098a9dd9e12/6afe0f2eb91ada7c366c492c/Holiday_shopping_tap_to_pay-Nastasic-GettyImages-2235710285.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Holiday_shopping_tap_to_pay-Nastasic-GettyImages-2235710285.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

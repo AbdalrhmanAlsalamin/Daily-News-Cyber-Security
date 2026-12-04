@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T20:01:50+00:00",
+ "fetched_utc": "2026-12-04T21:02:10+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "published_utc": "2026-12-04T20:39:25+00:00",
+   "description": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
@@ -1143,14 +1151,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
    "published_utc": "2026-11-19T19:46:44+00:00",
    "description": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Why Holiday Security Can't Wait for Black Friday",
-   "link": "https://www.darkreading.com/cybersecurity-operations/why-holiday-security-cant-wait-black-friday",
-   "published_utc": "2026-11-19T14:00:00+00:00",
-   "description": "Bot-driven fraud and holiday social engineering attacks stretch across many weeks, straining security teams and small businesses alike.",
    "categories": []
   },
   {
