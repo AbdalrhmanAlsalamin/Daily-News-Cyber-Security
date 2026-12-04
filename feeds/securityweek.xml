@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 04 Dec 2026 10:51:29 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 11:50:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,42 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>DoorDash User Information Compromised in AI-Assisted Attack</title>
+		<link>https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 11:50:11 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[DoorDash]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51211</guid>
+
+					<description><![CDATA[<p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p>
+<p>The post <a href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/">DoorDash User Information Compromised in AI-Assisted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Acquia Data Breach Puts Customer Credentials at Risk</title>
+		<link>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 11:34:01 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Acquia]]></category>
+		<category><![CDATA[data breach]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51209</guid>
+
+					<description><![CDATA[<p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p>
+<p>The post <a href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</title>
 		<link>https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</link>
 		
@@ -184,46 +220,6 @@
 
 					<description><![CDATA[<p>Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO.</p>
 <p>The post <a href="https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/">CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE</title>
-		<link>https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 12:13:50 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Django]]></category>
-		<category><![CDATA[Django4Shell]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51189</guid>
-
-					<description><![CDATA[<p>Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available.</p>
-<p>The post <a href="https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/">Django Patches &#8216;Django4Shell&#8217; Flaw Leading to RCE</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Accenture Responds to INC Ransomware Group’s Data Theft Claims</title>
-		<link>https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 12:01:49 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Accenture]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Inc Ransom]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51187</guid>
-
-					<description><![CDATA[<p>Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.</p>
-<p>The post <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/">Accenture Responds to INC Ransomware Group’s Data Theft Claims</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

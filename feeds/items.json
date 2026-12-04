@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T11:02:17+00:00",
+ "fetched_utc": "2026-12-04T12:02:08+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,46 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "published_utc": "2026-12-04T11:50:11+00:00",
+   "description": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "DoorDash"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published_utc": "2026-12-04T11:36:14+00:00",
+   "description": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "published_utc": "2026-12-04T11:34:01+00:00",
+   "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Acquia",
+    "data breach"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "published_utc": "2026-12-04T11:01:47+00:00",
+   "description": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
@@ -381,40 +421,12 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
-   "link": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-   "published_utc": "2026-12-03T12:13:50+00:00",
-   "description": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Django",
-    "Django4Shell",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Patches Take Weeks, Here's What to Do Until Then",
    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
    "published_utc": "2026-12-03T12:03:32+00:00",
    "description": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-   "link": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
-   "published_utc": "2026-12-03T12:01:49+00:00",
-   "description": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Accenture",
-    "data breach",
-    "Featured",
-    "Inc Ransom",
-    "Ransomware"
-   ]
   },
   {
    "source": "BleepingComputer",
@@ -872,22 +884,6 @@
    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
    "published_utc": "2026-11-27T11:49:34+00:00",
    "description": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-   "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-   "published_utc": "2026-11-27T10:32:18+00:00",
-   "description": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-   "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-   "published_utc": "2026-11-27T09:29:30+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
    "categories": []
   },
   {
