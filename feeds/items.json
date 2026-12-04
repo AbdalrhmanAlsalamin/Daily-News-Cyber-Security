@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T17:02:09+00:00",
+ "fetched_utc": "2026-12-04T18:02:08+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,7 +25,7 @@
  "items": [
   {
    "source": "Dark Reading",
-   "title": "November's Outages Are a Resilience Wake-Up Call",
+   "title": "November's Outages Are a Resilience Wake-up Call",
    "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
    "published_utc": "2026-12-04T16:25:19+00:00",
    "description": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
