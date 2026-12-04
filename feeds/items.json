@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T08:47:26+00:00",
+ "fetched_utc": "2026-12-04T09:01:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,21 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "published_utc": "2026-12-04T08:54:17+00:00",
+   "description": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
+   "categories": [
+    "Funding/M&A",
+    "M&A Tracker",
+    "Acquisition",
+    "F5",
+    "M&A",
+    "Zenity"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Woolworths discloses data breach affecting 14 million Australians",
@@ -399,20 +414,6 @@
    "published_utc": "2026-12-03T09:33:45+00:00",
    "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
-   "link": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-   "published_utc": "2026-12-03T09:29:48+00:00",
-   "description": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on SecurityWeek .",
-   "categories": [
-    "Application Security",
-    "Cybersecurity Funding",
-    "Aikido",
-    "funding",
-    "valuation"
-   ]
   },
   {
    "source": "BleepingComputer",

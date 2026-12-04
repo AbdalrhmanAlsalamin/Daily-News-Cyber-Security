@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 04 Dec 2026 08:02:53 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 08:54:25 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>F5 Bets $700 Million on AI Agent Security With Zenity Deal</title>
+		<link>https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 08:54:17 +0000</pubDate>
+				<category><![CDATA[Funding/M&A]]></category>
+		<category><![CDATA[M&A Tracker]]></category>
+		<category><![CDATA[Acquisition]]></category>
+		<category><![CDATA[F5]]></category>
+		<category><![CDATA[M&A]]></category>
+		<category><![CDATA[Zenity]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51203</guid>
+
+					<description><![CDATA[<p>This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.</p>
+<p>The post <a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Another Acronis Backup Plugin Zero-Day Exploited in Attacks</title>
 		<link>https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</link>
 		
@@ -202,26 +223,6 @@
 
 					<description><![CDATA[<p>Google rolled out enhanced security and privacy features and improved scam protections for more Android users.</p>
 <p>The post <a href="https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/">Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</title>
-		<link>https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 09:29:48 +0000</pubDate>
-				<category><![CDATA[Application Security]]></category>
-		<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[Aikido]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[valuation]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51179</guid>
-
-					<description><![CDATA[<p>The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.</p>
-<p>The post <a href="https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/">Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
