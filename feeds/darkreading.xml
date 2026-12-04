@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Who's Responsible for the AI Agents Running in Your Network?]]></title>
+            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network]]></link>
+                        <description><![CDATA[If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.]]></description>
+                                                        <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+                                                                <dc:creator>Justin Henkel</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes]]></title>
             <link><![CDATA[https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought]]></link>
                         <description><![CDATA[Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.]]></description>
@@ -598,12 +610,5 @@
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0cf0a0b934852050/6afe1492ac3412795c5370fe/russia_Skorzewiak_shutterstoc.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">russia_Skorzewiak_shutterstoc.jpg</media:title>
                 </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Strike Graph Launches Integration AI to Automate Continuous Compliance Evidence Using Any Existing Tool]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool]]></link>
-                        <description><![CDATA[New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work.]]></description>
-                                                        <pubDate>Wed, 18 Nov 2026 20:45:49 GMT</pubDate>
-                                                                <dc:creator></dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool]]></guid>
-                    </item>    </channel>
+                                    </item>    </channel>
 </rss>
