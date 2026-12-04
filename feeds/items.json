@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-03T23:02:00+00:00",
+ "fetched_utc": "2026-12-04T00:02:05+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+   "published_utc": "2026-12-03T22:51:31+00:00",
+   "description": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
@@ -1147,14 +1155,6 @@
    "link": "https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups",
    "published_utc": "2026-11-18T20:38:42+00:00",
    "description": "Analysis of 20 Iranian state-sponsored threat groups details how espionage, ransomware, and hacktivism intersect in state-backed cyber campaigns.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Java4Shell Flaw Threatens Global Enterprises, Java Application Ecosystem",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem",
-   "published_utc": "2026-11-18T16:54:52+00:00",
-   "description": "Discovered using AI, the memory corruption vulnerability affects the OpenJDK runtime and could allow unauthenticated attackers to take over systems.",
    "categories": []
   },
   {
