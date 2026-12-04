@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 04 Dec 2026 20:58:22 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 21:56:43 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>G.SKILL website hacked to distribute malware in software downloads</title>
+        <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
+        <pubDate>Fri, 04 Dec 2026 16:56:42 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
+        <description><![CDATA[The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]]]></description>
+ </item>
+
  <item>
         <title>Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
         <link>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</guid>
         <description><![CDATA[A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]]]></description>
- </item>
-
- <item>
-        <title>How Attackers Are Adapting ClickFix Into Longer Attack Chains</title>
-        <link>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</link>
-        <pubDate>Thu, 03 Dec 2026 10:01:11 -0500</pubDate>
-        <dc:creator>Sponsored by Huntress Labs</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/</guid>
-        <description><![CDATA[ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]]]></description>
  </item>
 
 </channel>

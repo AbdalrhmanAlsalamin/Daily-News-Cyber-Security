@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T21:02:10+00:00",
+ "fetched_utc": "2026-12-04T22:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published_utc": "2026-12-04T21:56:42+00:00",
+   "description": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
@@ -479,16 +489,6 @@
     "Nation-State",
     "China",
     "China APT"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "published_utc": "2026-12-03T15:01:11+00:00",
-   "description": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {

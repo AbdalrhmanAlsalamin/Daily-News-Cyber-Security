@@ -67,7 +67,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
+			<slash:comments>18</slash:comments>
 		
 		
 			</item>
@@ -598,5 +598,5 @@ Object Caching 20/20 objects using Memcached
 Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-04 15:51:39 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-04 16:56:03 by W3 Total Cache
 -->
