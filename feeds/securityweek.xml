@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 03 Dec 2026 16:51:40 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 08:02:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Another Acronis Backup Plugin Zero-Day Exploited in Attacks</title>
+		<link>https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 08:02:45 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Acronis]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51200</guid>
+
+					<description><![CDATA[<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>
+<p>The post <a href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
 		<link>https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</link>
 		
@@ -201,27 +222,6 @@
 
 					<description><![CDATA[<p>The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B.</p>
 <p>The post <a href="https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/">Aikido Security&#8217;s Valuation Climbs to $4B With $370M Funding Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</title>
-		<link>https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 14:40:38 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[emerge from stealth]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[Rival Security]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51177</guid>
-
-					<description><![CDATA[<p>Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results.</p>
-<p>The post <a href="https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/">Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

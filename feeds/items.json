@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T08:02:17+00:00",
+ "fetched_utc": "2026-12-04T08:47:26+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "published_utc": "2026-12-04T08:38:40+00:00",
+   "description": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "published_utc": "2026-12-04T08:02:45+00:00",
+   "description": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Acronis",
+    "exploited",
+    "Featured",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
@@ -468,17 +493,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "published_utc": "2026-12-02T21:06:22+00:00",
-   "description": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
    "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
@@ -529,21 +543,6 @@
    "published_utc": "2026-12-02T14:46:10+00:00",
    "description": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
-   "link": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
-   "published_utc": "2026-12-02T14:40:38+00:00",
-   "description": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Cybersecurity Funding",
-    "AI",
-    "emerge from stealth",
-    "funding",
-    "Rival Security"
-   ]
   },
   {
    "source": "The Hacker News",
