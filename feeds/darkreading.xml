@@ -35,6 +35,18 @@
                     <media:title type="html">gaming_issaro_prakalung_shutterstock.jpg</media:title>
                 </media:content>
                                     </item>        <item>
+            <title><![CDATA[AWS Announces New Continuum Capabilities to Boost AI Security]]></title>
+            <link><![CDATA[https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent]]></link>
+                        <description><![CDATA[At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.]]></description>
+                                                        <pubDate>Thu, 03 Dec 2026 21:47:22 GMT</pubDate>
+                                                                <dc:creator>Agam Shah</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">aws_CynthiaLee_Alamy.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[UK to Ban Ransom Payments &amp; Mandate Incident Reporting]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting]]></link>
                         <description><![CDATA[Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.]]></description>
@@ -593,17 +605,5 @@
                                                         <pubDate>Wed, 18 Nov 2026 20:45:49 GMT</pubDate>
                                                                 <dc:creator></dc:creator>
                                     <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool]]></guid>
-                    </item>        <item>
-            <title><![CDATA[AttackIQ Research Reveals How Iranian Cyber Groups Hand Off Network Access to Enable Destructive Attacks]]></title>
-            <link><![CDATA[https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups]]></link>
-                        <description><![CDATA[Analysis of 20 Iranian state-sponsored threat groups details how espionage, ransomware, and hacktivism intersect in state-backed cyber campaigns.]]></description>
-                                                        <pubDate>Wed, 18 Nov 2026 20:38:42 GMT</pubDate>
-                                                                <dc:creator></dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt850556f866500627/654a5a8e05eb4d040a046894/325351_DR23_Graphics_General_Large_Text_v1.png?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt850556f866500627/654a5a8e05eb4d040a046894/325351_DR23_Graphics_General_Large_Text_v1.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">325351_DR23_Graphics_General_Large_Text_v1.png</media:title>
-                </media:content>
-                                    </item>    </channel>
+                    </item>    </channel>
 </rss>

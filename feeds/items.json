@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T13:02:11+00:00",
+ "fetched_utc": "2026-12-04T14:02:20+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,33 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "published_utc": "2026-12-04T13:18:36+00:00",
+   "description": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Protection",
+    "Management & Strategy",
+    "AI",
+    "encryption",
+    "Feedback Friday",
+    "Quantum"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published_utc": "2026-12-04T13:05:24+00:00",
+   "description": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+   "categories": [
+    "Security",
+    "Healthcare"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -80,6 +107,7 @@
    "categories": [
     "Vulnerabilities",
     "exploited",
+    "Featured",
     "JetBrains",
     "TeamCity",
     "vulnerability"
@@ -236,6 +264,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+   "published_utc": "2026-12-03T21:47:22+00:00",
+   "description": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -417,18 +453,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
-   "link": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
-   "published_utc": "2026-12-03T12:23:15+00:00",
-   "description": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on SecurityWeek .",
-   "categories": [
-    "CISO Conversations",
-    "CISO Strategy",
-    "CISO"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Patches Take Weeks, Here's What to Do Until Then",
    "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
@@ -463,16 +487,6 @@
    "published_utc": "2026-12-03T09:33:45+00:00",
    "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "published_utc": "2026-12-03T09:08:34+00:00",
-   "description": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1142,14 +1156,6 @@
    "link": "https://www.darkreading.com/cyber-risk/strike-graph-launches-integration-ai-to-automate-continuous-compliance-evidence-using-any-existing-tool",
    "published_utc": "2026-11-18T20:45:49+00:00",
    "description": "New agentic AI solution leverages APIs to collect compliance evidence from systems and applies it to over 30 frameworks with no duplicate work.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "AttackIQ Research Reveals How Iranian Cyber Groups Hand Off Network Access to Enable Destructive Attacks",
-   "link": "https://www.darkreading.com/threat-intelligence/attackiq-research-reveals-iranian-cyber-groups",
-   "published_utc": "2026-11-18T20:38:42+00:00",
-   "description": "Analysis of 20 Iranian state-sponsored threat groups details how espionage, ransomware, and hacktivism intersect in state-backed cyber campaigns.",
    "categories": []
   },
   {

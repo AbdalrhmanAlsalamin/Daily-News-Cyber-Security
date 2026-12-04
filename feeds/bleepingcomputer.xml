@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 04 Dec 2026 13:01:32 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 13:55:31 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>OpenEMR healthcare software bugs exploited for credential theft</title>
+        <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</link>
+        <pubDate>Fri, 04 Dec 2026 08:05:24 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Healthcare]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</guid>
+        <description><![CDATA[Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]]]></description>
+ </item>
+
  <item>
         <title>Hackers now exploiting critical Veeam flaws patched in August</title>
         <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
@@ -188,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/</guid>
         <description><![CDATA[Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]]]></description>
- </item>
-
- <item>
-        <title>Port of Rotterdam Authority discloses data breach after cyberattack</title>
-        <link>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</link>
-        <pubDate>Thu, 03 Dec 2026 04:08:34 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</guid>
-        <description><![CDATA[The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]]]></description>
  </item>
 
 </channel>
