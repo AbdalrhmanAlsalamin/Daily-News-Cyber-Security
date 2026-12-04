@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T10:01:52+00:00",
+ "fetched_utc": "2026-12-04T11:02:17+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,52 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+   "published_utc": "2026-12-04T10:51:24+00:00",
+   "description": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "JetBrains",
+    "TeamCity",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "published_utc": "2026-12-04T10:50:25+00:00",
+   "description": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "UK Advances Targeted Ransomware Payment Ban",
+   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+   "published_utc": "2026-12-04T10:42:06+00:00",
+   "description": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+   "categories": [
+    "Government",
+    "Ransomware",
+    "ban",
+    "Featured",
+    "UK"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "published_utc": "2026-12-04T09:56:39+00:00",
+   "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -381,33 +427,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
-   "link": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
-   "published_utc": "2026-12-03T10:54:19+00:00",
-   "description": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "HPE",
-    "patches",
-    "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
-   "link": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-   "published_utc": "2026-12-03T10:32:11+00:00",
-   "description": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on SecurityWeek .",
-   "categories": [
-    "Mobile & Wireless",
-    "Vulnerabilities",
-    "Android",
-    "patches",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
@@ -450,16 +469,6 @@
    "published_utc": "2026-12-03T08:56:46+00:00",
    "description": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "published_utc": "2026-12-03T07:25:58+00:00",
-   "description": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
-   "categories": [
-    "Microsoft"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -879,14 +888,6 @@
    "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
    "published_utc": "2026-11-27T09:29:30+00:00",
    "description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "published_utc": "2026-11-27T06:04:20+00:00",
-   "description": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
    "categories": []
   },
   {

@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 04 Dec 2026 10:01:28 GMT</pubDate>
+        <pubDate>Fri, 04 Dec 2026 11:01:30 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Hackers now exploiting critical Veeam flaws patched in August</title>
+        <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
+        <pubDate>Fri, 04 Dec 2026 05:50:25 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</guid>
+        <description><![CDATA[Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]]]></description>
+ </item>
+
  <item>
         <title>Meta faces massive EU fine over Facebook, Instagram scam ads</title>
         <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
@@ -188,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/</guid>
         <description><![CDATA[The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]]]></description>
- </item>
-
- <item>
-        <title>Microsoft: Recent Windows updates cause boot issues on some PCs</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</link>
-        <pubDate>Thu, 03 Dec 2026 02:25:58 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/</guid>
-        <description><![CDATA[Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]]]></description>
  </item>
 
 </channel>

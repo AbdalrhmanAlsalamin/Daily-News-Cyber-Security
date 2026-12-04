@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 04 Dec 2026 08:54:25 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 04 Dec 2026 10:51:29 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</title>
+		<link>https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 10:51:24 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[JetBrains]]></category>
+		<category><![CDATA[TeamCity]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51207</guid>
+
+					<description><![CDATA[<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>
+<p>The post <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>UK Advances Targeted Ransomware Payment Ban</title>
+		<link>https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 10:42:06 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<category><![CDATA[ban]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51205</guid>
+
+					<description><![CDATA[<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p>
+<p>The post <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>F5 Bets $700 Million on AI Agent Security With Zenity Deal</title>
 		<link>https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</link>
 		
@@ -184,45 +224,6 @@
 
 					<description><![CDATA[<p>Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.</p>
 <p>The post <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/">Accenture Responds to INC Ransomware Group’s Data Theft Claims</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>HPE Patches Critical Flaws in Central On-Premises Platform</title>
-		<link>https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 10:54:19 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[HPE]]></category>
-		<category><![CDATA[patches]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51185</guid>
-
-					<description><![CDATA[<p>Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information.</p>
-<p>The post <a href="https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/">HPE Patches Critical Flaws in Central On-Premises Platform</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</title>
-		<link>https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 10:32:11 +0000</pubDate>
-				<category><![CDATA[Mobile & Wireless]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Android]]></category>
-		<category><![CDATA[patches]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51183</guid>
-
-					<description><![CDATA[<p>Google rolled out enhanced security and privacy features and improved scam protections for more Android users.</p>
-<p>The post <a href="https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/">Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
