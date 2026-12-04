@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-04T09:01:50+00:00",
+ "fetched_utc": "2026-12-04T10:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,16 @@
  },
  "items": [
   {
+   "source": "BleepingComputer",
+   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+   "published_utc": "2026-12-04T09:44:22+00:00",
+   "description": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
    "source": "SecurityWeek",
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
@@ -40,10 +50,10 @@
   },
   {
    "source": "BleepingComputer",
-   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
    "published_utc": "2026-12-04T08:38:40+00:00",
-   "description": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "description": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
    "categories": [
     "Security"
    ]
@@ -474,16 +484,6 @@
    "published_utc": "2026-12-03T05:44:47+00:00",
    "description": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "published_utc": "2026-12-02T22:32:39+00:00",
-   "description": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
