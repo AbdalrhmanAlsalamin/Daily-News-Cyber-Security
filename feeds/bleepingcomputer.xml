@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Sat, 05 Dec 2026 14:00:03 GMT</pubDate>
+        <pubDate>Sat, 05 Dec 2026 15:00:04 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>CTM360: Fake Google Play and App Store pages push casino scams</title>
+        <link>https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</link>
+        <pubDate>Sat, 05 Dec 2026 09:10:19 -0500</pubDate>
+        <dc:creator>Sponsored by CTM360</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</guid>
+        <description><![CDATA[ [...]]]></description>
+ </item>
+
  <item>
         <title>G.SKILL website hacked to distribute malware in software downloads</title>
         <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
@@ -188,20 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/</guid>
         <description><![CDATA[A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]]]></description>
- </item>
-
- <item>
-        <title>Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</title>
-        <link>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</link>
-        <pubDate>Thu, 03 Dec 2026 14:21:39 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Linux]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/</guid>
-        <description><![CDATA[A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]]]></description>
  </item>
 
 </channel>

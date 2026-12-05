@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T12:01:57+00:00",
+ "fetched_utc": "2026-12-05T15:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "published_utc": "2026-12-05T14:10:19+00:00",
+   "description": "[...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -443,17 +453,6 @@
    "published_utc": "2026-12-03T20:50:06+00:00",
    "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "published_utc": "2026-12-03T19:21:39+00:00",
-   "description": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-   "categories": [
-    "Security",
-    "Linux"
-   ]
   },
   {
    "source": "The Hacker News",
