@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 04 Dec 2026 15:15:25 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 05 Dec 2026 18:48:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,22 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</title>
+		<link>https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 18:48:22 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51238</guid>
+
+					<description><![CDATA[<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p>
+<p>The post <a href="https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</title>
 		<link>https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/</link>
 		
@@ -201,25 +217,6 @@
 
 					<description><![CDATA[<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p>
 <p>The post <a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>GitHub History Exposes Two Years of Chinese Espionage Orders</title>
-		<link>https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 16:04:12 +0000</pubDate>
-				<category><![CDATA[Malware & Threats]]></category>
-		<category><![CDATA[Nation-State]]></category>
-		<category><![CDATA[China]]></category>
-		<category><![CDATA[China APT]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51194</guid>
-
-					<description><![CDATA[<p>The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors.</p>
-<p>The post <a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/">GitHub History Exposes Two Years of Chinese Espionage Orders</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

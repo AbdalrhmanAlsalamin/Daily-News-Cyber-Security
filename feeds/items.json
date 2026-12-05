@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T16:01:47+00:00",
+ "fetched_utc": "2026-12-05T18:58:30+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "published_utc": "2026-12-05T18:48:22+00:00",
+   "description": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "published_utc": "2026-12-05T17:28:53+00:00",
+   "description": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -510,19 +528,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "link": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-   "published_utc": "2026-12-03T16:04:12+00:00",
-   "description": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek .",
-   "categories": [
-    "Malware & Threats",
-    "Nation-State",
-    "China",
-    "China APT"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
    "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
@@ -908,14 +913,6 @@
    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
    "published_utc": "2026-11-30T12:23:02+00:00",
    "description": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "published_utc": "2026-11-30T12:04:14+00:00",
-   "description": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
    "categories": []
   },
   {
