@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T15:01:53+00:00",
+ "fetched_utc": "2026-12-05T16:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published_utc": "2026-12-05T15:05:15+00:00",
+   "description": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
@@ -435,16 +445,6 @@
    "published_utc": "2026-12-03T21:23:04+00:00",
    "description": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "published_utc": "2026-12-03T21:04:26+00:00",
-   "description": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
