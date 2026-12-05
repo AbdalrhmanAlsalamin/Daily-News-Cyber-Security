@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T18:58:30+00:00",
+ "fetched_utc": "2026-12-05T19:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -128,6 +128,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "published_utc": "2026-12-04T18:15:04+00:00",
+   "description": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -1139,14 +1147,6 @@
    "link": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
    "published_utc": "2026-11-19T19:57:31+00:00",
    "description": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Navigating Vulnerability Hysteria in the AI Era",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era",
-   "published_utc": "2026-11-19T19:46:44+00:00",
-   "description": "This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.",
    "categories": []
   },
   {

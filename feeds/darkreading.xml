@@ -23,6 +23,18 @@
                     <media:title type="html">PLC-piyaset-Getty.jpg</media:title>
                 </media:content>
                                     </item>        <item>
+            <title><![CDATA[A Security Skeptic's Guide to Frontier Model Speculation]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation]]></link>
+                        <description><![CDATA[A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.]]></description>
+                                                        <pubDate>Fri, 04 Dec 2026 18:15:04 GMT</pubDate>
+                                                                <dc:creator>Ericka Chickowski</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">skeptic-ArmandBurger-Getty2067745860.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[November's Outages Are a Resilience Wake-up Call]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call]]></link>
                         <description><![CDATA[From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt63f30aa2e4f7a5b8/6aff560d615b4f7719adda8c/source_code_background-scanrail-GettyImages-832282452.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt63f30aa2e4f7a5b8/6aff560d615b4f7719adda8c/source_code_background-scanrail-GettyImages-832282452.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">source_code_background-scanrail-GettyImages-832282452.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Navigating Vulnerability Hysteria in the AI Era]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era]]></link>
-                        <description><![CDATA[This installment of the Reporters' Notebook video series examines the fallout from recent high-severity flaw disclosures, exploring how fears of AI-assisted exploits trigger widespread panic, operational disruptions, and growing warning fatigue.]]></description>
-                                                        <pubDate>Thu, 19 Nov 2026 19:46:44 GMT</pubDate>
-                                                                <dc:creator>Fahmida Y. Rashid</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/navigating-vulnerability-hysteria-ai-era]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d04c37959ab5304/6aff50a7d42cb182cb40c79e/panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7d04c37959ab5304/6aff50a7d42cb182cb40c79e/panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">panic_Kzenon_Alamy_REWORKED_FOR_16_BY_9_FORMAT.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
