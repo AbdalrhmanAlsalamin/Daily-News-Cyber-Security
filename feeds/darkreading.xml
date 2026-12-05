@@ -23,6 +23,18 @@
                     <media:title type="html">PLC-piyaset-Getty.jpg</media:title>
                 </media:content>
                                     </item>        <item>
+            <title><![CDATA[How Frontier Models Change Everything &amp; Nothing About Cybersecurity]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity]]></link>
+                        <description><![CDATA[Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.]]></description>
+                                                        <pubDate>Fri, 04 Dec 2026 18:59:17 GMT</pubDate>
+                                                                <dc:creator>Ericka Chickowski</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">crossroads-gremlin-Getty2289528312.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[A Security Skeptic's Guide to Frontier Model Speculation]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation]]></link>
                         <description><![CDATA[A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte4910babc7878a94/6aff5ad57ab982a4c314744c/Equinor-makasana-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte4910babc7878a94/6aff5ad57ab982a4c314744c/Equinor-makasana-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Equinor-makasana-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style]]></title>
-            <link><![CDATA[https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell]]></link>
-                        <description><![CDATA[November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.]]></description>
-                                                        <pubDate>Thu, 19 Nov 2026 19:57:31 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt63f30aa2e4f7a5b8/6aff560d615b4f7719adda8c/source_code_background-scanrail-GettyImages-832282452.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt63f30aa2e4f7a5b8/6aff560d615b4f7719adda8c/source_code_background-scanrail-GettyImages-832282452.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">source_code_background-scanrail-GettyImages-832282452.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

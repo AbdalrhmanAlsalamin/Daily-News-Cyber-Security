@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T19:01:48+00:00",
+ "fetched_utc": "2026-12-05T20:01:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,16 @@
  },
  "items": [
   {
+   "source": "BleepingComputer",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "published_utc": "2026-12-05T19:29:11+00:00",
+   "description": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
    "source": "SecurityWeek",
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -32,6 +42,14 @@
    "categories": [
     "Artificial Intelligence"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "published_utc": "2026-12-05T18:12:30+00:00",
+   "description": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+   "categories": []
   },
   {
    "source": "The Hacker News",
@@ -128,6 +146,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "published_utc": "2026-12-04T18:59:17+00:00",
+   "description": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "categories": []
   },
   {
    "source": "Dark Reading",
@@ -452,17 +478,6 @@
    "published_utc": "2026-12-03T21:47:22+00:00",
    "description": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "published_utc": "2026-12-03T21:39:06+00:00",
-   "description": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "categories": [
-    "Security",
-    "Legal"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -916,14 +931,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "published_utc": "2026-11-30T12:23:02+00:00",
-   "description": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
@@ -1139,14 +1146,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
    "published_utc": "2026-11-19T20:14:15+00:00",
    "description": "No specific link has been drawn between the two incidents, though they certainly sing the same notes.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Critical PHP Flaws Allow Code Execution, but Don't Panic 'PHP2Shell'-Style",
-   "link": "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell",
-   "published_utc": "2026-11-19T19:57:31+00:00",
-   "description": "November's monthly security release patches seven critical PHP flaws that should be addressed ASAP, though experts say exploitability varies and depends heavily on configuration.",
    "categories": []
   },
   {
