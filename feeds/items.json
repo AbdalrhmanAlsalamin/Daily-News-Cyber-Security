@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-05T07:01:58+00:00",
+ "fetched_utc": "2026-12-05T12:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,30 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "published_utc": "2026-12-05T11:17:01+00:00",
+   "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "published_utc": "2026-12-05T11:16:48+00:00",
+   "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "published_utc": "2026-12-05T11:04:59+00:00",
+   "description": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -254,14 +278,6 @@
     "Featured",
     "UK"
    ]
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published_utc": "2026-12-04T09:56:39+00:00",
-   "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -901,22 +917,6 @@
    "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
    "published_utc": "2026-11-30T12:04:14+00:00",
    "description": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "published_utc": "2026-11-30T10:43:14+00:00",
-   "description": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "published_utc": "2026-11-30T08:51:11+00:00",
-   "description": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
    "categories": []
   },
   {
