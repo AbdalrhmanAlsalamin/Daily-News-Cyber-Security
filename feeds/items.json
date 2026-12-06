@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-06T21:01:57+00:00",
+ "fetched_utc": "2026-12-06T22:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "published_utc": "2026-12-06T21:27:55+00:00",
+   "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "categories": [
+    "Security",
+    "Software"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Liberty Mutual investigates data breach after hackers email customers",
@@ -378,16 +389,6 @@
     "JetBrains",
     "TeamCity",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "published_utc": "2026-12-04T10:50:25+00:00",
-   "description": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
