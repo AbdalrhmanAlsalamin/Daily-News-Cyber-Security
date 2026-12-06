@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-06T20:01:49+00:00",
+ "fetched_utc": "2026-12-06T21:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "published_utc": "2026-12-06T21:01:30+00:00",
+   "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -392,16 +402,6 @@
     "ban",
     "Featured",
     "UK"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "published_utc": "2026-12-04T09:44:22+00:00",
-   "description": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
