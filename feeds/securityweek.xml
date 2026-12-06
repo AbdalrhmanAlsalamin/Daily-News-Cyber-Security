@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Sat, 05 Dec 2026 18:48:26 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Dec 2026 19:09:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -71,6 +71,7 @@
 		<category><![CDATA[Management & Strategy]]></category>
 		<category><![CDATA[AI]]></category>
 		<category><![CDATA[encryption]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Feedback Friday]]></category>
 		<category><![CDATA[Quantum]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51216</guid>
@@ -91,6 +92,7 @@
 				<category><![CDATA[Data Breaches]]></category>
 		<category><![CDATA[data breach]]></category>
 		<category><![CDATA[DoorDash]]></category>
+		<category><![CDATA[Featured]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51211</guid>
 
 					<description><![CDATA[<p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p>
