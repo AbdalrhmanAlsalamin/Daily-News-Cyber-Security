@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Sun, 06 Dec 2026 14:56:36 GMT</pubDate>
+        <pubDate>Sun, 06 Dec 2026 15:56:37 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Monash IVF data breach exposes fertility, patient data</title>
+        <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
+        <pubDate>Sun, 06 Dec 2026 10:13:25 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Healthcare]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</guid>
+        <description><![CDATA[Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]]]></description>
+ </item>
+
  <item>
         <title>Mixpanel discloses new security breach impacting customers</title>
         <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
@@ -186,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</guid>
         <description><![CDATA[Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]]]></description>
- </item>
-
- <item>
-        <title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
-        <link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
-        <pubDate>Thu, 03 Dec 2026 20:08:48 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
-        <description><![CDATA[DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]]]></description>
  </item>
 
 </channel>
