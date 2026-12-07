@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T23:01:49+00:00",
+ "fetched_utc": "2026-12-07T23:20:00+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "published_utc": "2026-12-07T22:53:21+00:00",
+   "description": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
@@ -1139,14 +1147,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
    "published_utc": "2026-11-20T18:35:40+00:00",
    "description": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "What We Missed: Nvidia CEO Scandal Rocks AI Industry",
-   "link": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-   "published_utc": "2026-11-20T17:04:04+00:00",
-   "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
    "categories": []
   },
   {
