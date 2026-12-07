@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 07 Dec 2026 10:50:22 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 11:23:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>CISA Adds Exploited Azure API Management Vulnerability to KEV</title>
+		<link>https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 11:03:36 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Azure]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Microsoft]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51251</guid>
+
+					<description><![CDATA[<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p>
+<p>The post <a href="https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Critical PingIDM Vulnerabilities Exploited in Attacks</title>
 		<link>https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/</link>
 		
@@ -199,26 +219,6 @@
 
 					<description><![CDATA[<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>
 <p>The post <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>UK Advances Targeted Ransomware Payment Ban</title>
-		<link>https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 10:42:06 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<category><![CDATA[ban]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[UK]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51205</guid>
-
-					<description><![CDATA[<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p>
-<p>The post <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
