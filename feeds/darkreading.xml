@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[FBI: Artex Won't Wait for Human-Speed Containment Measures]]></title>
+            <link><![CDATA[https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures]]></link>
+                        <description><![CDATA[A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.]]></description>
+                                                        <pubDate>Mon, 07 Dec 2026 21:35:47 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk]]></link>
                         <description><![CDATA[Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltafa9df51f75884e4/6b007fead61f59302a23c588/nvidia-Benjamin_Fanjoy_-Getty-2304259055.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltafa9df51f75884e4/6b007fead61f59302a23c588/nvidia-Benjamin_Fanjoy_-Getty-2304259055.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">nvidia-Benjamin_Fanjoy_-Getty-2304259055.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Microsoft Debuts Offensive, Defensive Security Tools for the AI Era]]></title>
-            <link><![CDATA[https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools]]></link>
-                        <description><![CDATA[At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.]]></description>
-                                                        <pubDate>Fri, 20 Nov 2026 13:51:30 GMT</pubDate>
-                                                                <dc:creator>Agam Shah</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt823dceb89b6bf324/6a1dd1f32928e11bac7b2d1a/microsoft_DrewAngerer_Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt823dceb89b6bf324/6a1dd1f32928e11bac7b2d1a/microsoft_DrewAngerer_Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">microsoft_DrewAngerer_Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

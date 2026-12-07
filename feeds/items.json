@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T21:01:41+00:00",
+ "fetched_utc": "2026-12-07T22:01:35+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "published_utc": "2026-12-07T21:35:47+00:00",
+   "description": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "LG Energy Solution cyberattack disrupts global production",
@@ -1138,14 +1146,6 @@
    "link": "https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
    "published_utc": "2026-11-20T17:04:04+00:00",
    "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, from Jensen Huang's resignation from Nvidia to Microsoft's recent cloud outage.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Microsoft Debuts Offensive, Defensive Security Tools for the AI Era",
-   "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
-   "published_utc": "2026-11-20T13:51:30+00:00",
-   "description": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
    "categories": []
   },
   {
