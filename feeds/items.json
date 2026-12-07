@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T07:28:34+00:00",
+ "fetched_utc": "2026-12-07T08:59:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,40 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "published_utc": "2026-12-07T08:30:41+00:00",
+   "description": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "categories": [
+    "Security",
+    "Microsoft"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "published_utc": "2026-12-07T08:28:10+00:00",
+   "description": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "published_utc": "2026-12-07T07:48:45+00:00",
+   "description": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Exchange",
+    "exploited",
+    "Featured",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
@@ -333,17 +367,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "OpenEMR healthcare software bugs exploited for credential theft",
-   "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "published_utc": "2026-12-04T13:05:24+00:00",
-   "description": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "categories": [
-    "Security",
-    "Healthcare"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
    "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
@@ -554,21 +577,6 @@
    "published_utc": "2026-12-03T17:04:49+00:00",
    "description": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "published_utc": "2026-12-03T16:51:28+00:00",
-   "description": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Ransomware",
-    "data breach",
-    "Featured",
-    "Foxconn",
-    "WhiteArmor"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -916,14 +924,6 @@
    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
    "published_utc": "2026-11-30T17:53:41+00:00",
    "description": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "published_utc": "2026-11-30T16:38:52+00:00",
-   "description": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
    "categories": []
   },
   {

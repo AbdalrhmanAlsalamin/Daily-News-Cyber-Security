@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 07 Dec 2026 06:14:40 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 07:48:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Microsoft Warns of Exploited Exchange Zero-Day</title>
+		<link>https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 07:48:45 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Exchange]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51244</guid>
+
+					<description><![CDATA[<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p>
+<p>The post <a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</title>
 		<link>https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/</link>
 		
@@ -198,27 +219,6 @@
 
 					<description><![CDATA[<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>
 <p>The post <a href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
-		<link>https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 16:51:28 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Foxconn]]></category>
-		<category><![CDATA[WhiteArmor]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51197</guid>
-
-					<description><![CDATA[<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p>
-<p>The post <a href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
