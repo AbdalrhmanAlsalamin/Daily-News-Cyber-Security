@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T08:59:50+00:00",
+ "fetched_utc": "2026-12-07T10:55:11+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,47 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "published_utc": "2026-12-07T10:49:47+00:00",
+   "description": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Ping Identity",
+    "PingIDM",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "published_utc": "2026-12-07T09:35:00+00:00",
+   "description": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Protection",
+    "AI",
+    "cryptography",
+    "Featured",
+    "PQC"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "published_utc": "2026-12-07T09:34:17+00:00",
+   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "categories": [
+    "Security",
+    "Microsoft"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
@@ -332,16 +373,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "published_utc": "2026-12-04T14:15:23+00:00",
-   "description": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
@@ -442,36 +473,6 @@
     "ban",
     "Featured",
     "UK"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-   "link": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-   "published_utc": "2026-12-04T08:54:17+00:00",
-   "description": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
-   "categories": [
-    "Funding/M&A",
-    "M&A Tracker",
-    "Acquisition",
-    "F5",
-    "M&A",
-    "Zenity"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "published_utc": "2026-12-04T08:02:45+00:00",
-   "description": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Acronis",
-    "exploited",
-    "Featured",
-    "vulnerability",
-    "Zero-Day"
    ]
   },
   {

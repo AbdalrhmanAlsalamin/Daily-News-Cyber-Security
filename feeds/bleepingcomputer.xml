@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 07 Dec 2026 08:52:49 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 10:46:16 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>CISA warns of actively exploited Microsoft Azure vulnerability</title>
+        <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</link>
+        <pubDate>Mon, 07 Dec 2026 04:34:17 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Microsoft]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</guid>
+        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft warns of Exchange Server zero-day exploited in attacks</title>
         <link>https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/</link>
@@ -190,18 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/</guid>
         <description><![CDATA[AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]]]></description>
- </item>
-
- <item>
-        <title>Hackers use 820 YouTube videos to spread Roblox-themed malware</title>
-        <link>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</link>
-        <pubDate>Fri, 04 Dec 2026 09:15:23 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</guid>
-        <description><![CDATA[A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]]]></description>
  </item>
 
 </channel>

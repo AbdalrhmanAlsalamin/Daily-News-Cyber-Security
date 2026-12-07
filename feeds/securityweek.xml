@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 07 Dec 2026 07:48:50 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 10:50:22 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,48 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Critical PingIDM Vulnerabilities Exploited in Attacks</title>
+		<link>https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 10:49:47 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Ping Identity]]></category>
+		<category><![CDATA[PingIDM]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51249</guid>
+
+					<description><![CDATA[<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p>
+<p>The post <a href="https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256</title>
+		<link>https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 09:35:00 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Protection]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[cryptography]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[PQC]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51246</guid>
+
+					<description><![CDATA[<p>Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.</p>
+<p>The post <a href="https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/">OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Microsoft Warns of Exploited Exchange Zero-Day</title>
 		<link>https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/</link>
 		
@@ -177,48 +219,6 @@
 
 					<description><![CDATA[<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p>
 <p>The post <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>F5 Bets $700 Million on AI Agent Security With Zenity Deal</title>
-		<link>https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 08:54:17 +0000</pubDate>
-				<category><![CDATA[Funding/M&A]]></category>
-		<category><![CDATA[M&A Tracker]]></category>
-		<category><![CDATA[Acquisition]]></category>
-		<category><![CDATA[F5]]></category>
-		<category><![CDATA[M&A]]></category>
-		<category><![CDATA[Zenity]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51203</guid>
-
-					<description><![CDATA[<p>This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.</p>
-<p>The post <a href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Another Acronis Backup Plugin Zero-Day Exploited in Attacks</title>
-		<link>https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 08:02:45 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Acronis]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51200</guid>
-
-					<description><![CDATA[<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p>
-<p>The post <a href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
