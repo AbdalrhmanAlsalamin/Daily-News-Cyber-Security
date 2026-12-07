@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw]]></title>
+            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day]]></link>
+                        <description><![CDATA[An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.]]></description>
+                                                        <pubDate>Mon, 07 Dec 2026 15:55:18 GMT</pubDate>
+                                                                <dc:creator>Elizabeth Montalbano</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">vulnerability-gorodenkoff-Getty-817486068.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Millions of PLCs At Risk From 40 New CODESYS Bugs]]></title>
             <link><![CDATA[https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs]]></link>
                         <description><![CDATA[Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdca0689384b67fb8/6aff731dfef3359545395d0a/old-ship-steering-wheel-DmitriiElj-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdca0689384b67fb8/6aff731dfef3359545395d0a/old-ship-steering-wheel-DmitriiElj-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">old-ship-steering-wheel-DmitriiElj-shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Second Norwegian Energy Company Breached in 2 Days]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached]]></link>
-                        <description><![CDATA[No specific link has been drawn between the two incidents, though they certainly sing the same notes.]]></description>
-                                                        <pubDate>Thu, 19 Nov 2026 20:14:15 GMT</pubDate>
-                                                                <dc:creator>Nate Nelson</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte4910babc7878a94/6aff5ad57ab982a4c314744c/Equinor-makasana-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte4910babc7878a94/6aff5ad57ab982a4c314744c/Equinor-makasana-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Equinor-makasana-Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T16:02:04+00:00",
+ "fetched_utc": "2026-12-07T17:02:15+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "published_utc": "2026-12-07T16:12:42+00:00",
+   "description": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+   "published_utc": "2026-12-07T15:55:18+00:00",
+   "description": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
@@ -875,14 +891,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
-   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-   "published_utc": "2026-12-01T05:27:31+00:00",
-   "description": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
    "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
@@ -1138,14 +1146,6 @@
    "link": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
    "published_utc": "2026-11-19T22:40:03+00:00",
    "description": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Second Norwegian Energy Company Breached in 2 Days",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
-   "published_utc": "2026-11-19T20:14:15+00:00",
-   "description": "No specific link has been drawn between the two incidents, though they certainly sing the same notes.",
    "categories": []
   },
   {
