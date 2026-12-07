@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 07 Dec 2026 19:55:30 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 21:00:41 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>LG Energy Solution cyberattack disrupts global production</title>
+        <link>https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</link>
+        <pubDate>Mon, 07 Dec 2026 15:30:40 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/</guid>
+        <description><![CDATA[LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]]]></description>
+ </item>
+
  <item>
         <title>HashiCorp GitHub breach exposes keys used to publish software</title>
         <link>https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</guid>
         <description><![CDATA[Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]]]></description>
- </item>
-
- <item>
-        <title>GL.iNet admits using reverse shells on routers during breach response</title>
-        <link>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</link>
-        <pubDate>Sat, 05 Dec 2026 10:05:15 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</guid>
-        <description><![CDATA[GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]]]></description>
  </item>
 
 </channel>
