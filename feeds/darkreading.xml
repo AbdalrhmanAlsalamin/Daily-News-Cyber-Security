@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk]]></link>
+                        <description><![CDATA[Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.]]></description>
+                                                        <pubDate>Mon, 07 Dec 2026 18:20:28 GMT</pubDate>
+                                                                <dc:creator>Vaishnavi Khosla</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">magnifying_glass_-_spawns_-_Getty-2251056437.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw]]></title>
             <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day]]></link>
                         <description><![CDATA[An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt823dceb89b6bf324/6a1dd1f32928e11bac7b2d1a/microsoft_DrewAngerer_Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt823dceb89b6bf324/6a1dd1f32928e11bac7b2d1a/microsoft_DrewAngerer_Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">microsoft_DrewAngerer_Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering]]></link>
-                        <description><![CDATA[Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.]]></description>
-                                                        <pubDate>Thu, 19 Nov 2026 22:40:03 GMT</pubDate>
-                                                                <dc:creator>Robert Lemos</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdca0689384b67fb8/6aff731dfef3359545395d0a/old-ship-steering-wheel-DmitriiElj-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdca0689384b67fb8/6aff731dfef3359545395d0a/old-ship-steering-wheel-DmitriiElj-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">old-ship-steering-wheel-DmitriiElj-shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

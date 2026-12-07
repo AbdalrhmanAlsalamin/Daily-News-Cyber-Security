@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T19:01:56+00:00",
+ "fetched_utc": "2026-12-07T20:01:40+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -32,6 +32,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+   "published_utc": "2026-12-07T18:20:28+00:00",
+   "description": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+   "categories": []
   },
   {
    "source": "The Hacker News",
@@ -1138,14 +1146,6 @@
    "link": "https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
    "published_utc": "2026-11-20T13:51:30+00:00",
    "description": "At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering",
-   "link": "https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering",
-   "published_utc": "2026-11-19T22:40:03+00:00",
-   "description": "Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.",
    "categories": []
   },
   {
