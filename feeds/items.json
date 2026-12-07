@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T22:01:35+00:00",
+ "fetched_utc": "2026-12-07T23:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,27 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "published_utc": "2026-12-07T22:32:02+00:00",
+   "description": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "published_utc": "2026-12-07T22:15:18+00:00",
+   "description": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "categories": [
+    "Security",
+    "Cloud"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
@@ -355,26 +376,6 @@
    "categories": [
     "Security",
     "Healthcare"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "published_utc": "2026-12-05T20:33:30+00:00",
-   "description": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "published_utc": "2026-12-05T19:29:11+00:00",
-   "description": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
