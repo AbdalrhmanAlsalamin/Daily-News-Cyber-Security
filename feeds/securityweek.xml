@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 07 Dec 2026 11:23:12 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 12:49:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,44 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>US Power Giant NRG Reveals Customer Data Theft</title>
+		<link>https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[energy]]></category>
+		<category><![CDATA[NRG Energy]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51255</guid>
+
+					<description><![CDATA[<p>The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.</p>
+<p>The post <a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/">US Power Giant NRG Reveals Customer Data Theft</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Mixpanel Resets Credentials in Response to Cyberattack</title>
+		<link>https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 12:00:38 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Mixpanel]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51253</guid>
+
+					<description><![CDATA[<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p>
+<p>The post <a href="https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>CISA Adds Exploited Azure API Management Vulnerability to KEV</title>
 		<link>https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</link>
 		
@@ -180,45 +218,6 @@
 
 					<description><![CDATA[<p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p>
 <p>The post <a href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/">DoorDash User Information Compromised in AI-Assisted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Acquia Data Breach Puts Customer Credentials at Risk</title>
-		<link>https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 11:34:01 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Acquia]]></category>
-		<category><![CDATA[data breach]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51209</guid>
-
-					<description><![CDATA[<p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p>
-<p>The post <a href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</title>
-		<link>https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 10:51:24 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[JetBrains]]></category>
-		<category><![CDATA[TeamCity]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51207</guid>
-
-					<description><![CDATA[<p>Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.</p>
-<p>The post <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

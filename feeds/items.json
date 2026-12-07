@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T12:02:18+00:00",
+ "fetched_utc": "2026-12-07T13:02:18+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,50 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "published_utc": "2026-12-07T12:49:10+00:00",
+   "description": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Ransomware",
+    "data breach",
+    "energy",
+    "NRG Energy"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "published_utc": "2026-12-07T12:21:42+00:00",
+   "description": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "published_utc": "2026-12-07T12:00:38+00:00",
+   "description": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Mixpanel"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "published_utc": "2026-12-07T11:39:40+00:00",
+   "description": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "NRG Energy discloses data breach exposing customer information",
@@ -341,17 +385,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "published_utc": "2026-12-04T18:09:49+00:00",
-   "description": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-   "categories": [
-    "Security",
-    "Google"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "November's Outages Are a Resilience Wake-up Call",
    "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
@@ -441,39 +474,12 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "link": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "published_utc": "2026-12-04T11:34:01+00:00",
-   "description": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Acquia",
-    "data breach"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
    "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
    "published_utc": "2026-12-04T11:01:47+00:00",
    "description": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
-   "published_utc": "2026-12-04T10:51:24+00:00",
-   "description": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "JetBrains",
-    "TeamCity",
-    "vulnerability"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -917,14 +923,6 @@
    "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
    "published_utc": "2026-11-30T19:15:23+00:00",
    "description": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "published_utc": "2026-11-30T17:53:41+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
    "categories": []
   },
   {
