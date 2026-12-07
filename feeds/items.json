@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T14:02:27+00:00",
+ "fetched_utc": "2026-12-07T15:02:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,40 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "published_utc": "2026-12-07T15:00:10+00:00",
+   "description": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "published_utc": "2026-12-07T14:51:42+00:00",
+   "description": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "published_utc": "2026-12-07T14:26:42+00:00",
+   "description": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
+   "categories": [
+    "Cybersecurity Funding",
+    "AI",
+    "funding",
+    "Method Security",
+    "valuation"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
@@ -354,32 +388,12 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "published_utc": "2026-12-04T21:56:42+00:00",
-   "description": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
    "published_utc": "2026-12-04T20:39:25+00:00",
    "description": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "published_utc": "2026-12-04T19:18:19+00:00",
-   "description": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -439,23 +453,6 @@
    "published_utc": "2026-12-04T14:14:58+00:00",
    "description": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
-   "link": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-   "published_utc": "2026-12-04T13:18:36+00:00",
-   "description": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Protection",
-    "Management & Strategy",
-    "AI",
-    "encryption",
-    "Featured",
-    "Feedback Friday",
-    "Quantum"
-   ]
   },
   {
    "source": "The Hacker News",

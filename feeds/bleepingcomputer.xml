@@ -11,11 +11,35 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 07 Dec 2026 14:01:54 GMT</pubDate>
+        <pubDate>Mon, 07 Dec 2026 15:01:43 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem</title>
+        <link>https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</link>
+        <pubDate>Mon, 07 Dec 2026 10:00:10 -0500</pubDate>
+        <dc:creator>Sponsored by Flare</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</guid>
+        <description><![CDATA[Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]]]></description>
+ </item>
+
+ <item>
+        <title>DoorDash hack allegedly exposed 274 million email addresses</title>
+        <link>https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/</link>
+        <pubDate>Mon, 07 Dec 2026 09:51:42 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/</guid>
+        <description><![CDATA[Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]]]></description>
+ </item>
+
  <item>
         <title>TeamViewer urges customers to patch max severity RCE chain</title>
         <link>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/</link>
@@ -178,30 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</guid>
         <description><![CDATA[ [...]]]></description>
- </item>
-
- <item>
-        <title>G.SKILL website hacked to distribute malware in software downloads</title>
-        <link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
-        <pubDate>Fri, 04 Dec 2026 16:56:42 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
-        <description><![CDATA[The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]]]></description>
- </item>
-
- <item>
-        <title>Critical JetBrains TeamCity flaw exploited to hijack build agents</title>
-        <link>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</link>
-        <pubDate>Fri, 04 Dec 2026 14:18:19 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/</guid>
-        <description><![CDATA[Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]]]></description>
  </item>
 
 </channel>
