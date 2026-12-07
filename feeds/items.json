@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-07T13:02:18+00:00",
+ "fetched_utc": "2026-12-07T14:02:27+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "published_utc": "2026-12-07T13:25:47+00:00",
+   "description": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "AI",
+    "DOJ",
+    "guidance"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "US Power Giant NRG Reveals Customer Data Theft",
@@ -424,7 +437,7 @@
    "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
    "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
    "published_utc": "2026-12-04T14:14:58+00:00",
-   "description": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "description": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
    "categories": []
   },
   {
@@ -451,19 +464,6 @@
    "published_utc": "2026-12-04T12:02:04+00:00",
    "description": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "published_utc": "2026-12-04T11:50:11+00:00",
-   "description": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "DoorDash",
-    "Featured"
-   ]
   },
   {
    "source": "The Hacker News",
