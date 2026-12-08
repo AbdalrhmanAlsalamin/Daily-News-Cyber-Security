@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T20:01:44+00:00",
+ "fetched_utc": "2026-12-08T21:01:42+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "published_utc": "2026-12-08T20:55:48+00:00",
+   "description": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
@@ -401,16 +411,6 @@
    "published_utc": "2026-12-07T21:35:47+00:00",
    "description": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "published_utc": "2026-12-07T20:30:40+00:00",
-   "description": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
