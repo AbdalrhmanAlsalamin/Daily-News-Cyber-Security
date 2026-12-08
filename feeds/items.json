@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T21:01:42+00:00",
+ "fetched_utc": "2026-12-08T22:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,32 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "published_utc": "2026-12-08T21:55:55+00:00",
+   "description": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "published_utc": "2026-12-08T21:38:32+00:00",
+   "description": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "published_utc": "2026-12-08T21:19:05+00:00",
+   "description": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
@@ -391,17 +417,6 @@
    "description": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-   "published_utc": "2026-12-07T22:15:18+00:00",
-   "description": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-   "categories": [
-    "Security",
-    "Cloud"
    ]
   },
   {
@@ -1113,14 +1128,6 @@
    "categories": []
   },
   {
-   "source": "Dark Reading",
-   "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
-   "link": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
-   "published_utc": "2026-11-21T01:31:23+00:00",
-   "description": "Identity, runtime, and development controls are converging as enterprises look for ways to keep agents within their assigned jobs. But vendors' approaches vary, so CISOs face a choice.",
-   "categories": []
-  },
-  {
    "source": "Krebs on Security",
    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
    "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
@@ -1137,14 +1144,6 @@
     "ransomwarehelp.com",
     "Soteria"
    ]
-  },
-  {
-   "source": "Dark Reading",
-   "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
-   "published_utc": "2026-11-20T21:03:27+00:00",
-   "description": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
-   "categories": []
   },
   {
    "source": "Krebs on Security",
