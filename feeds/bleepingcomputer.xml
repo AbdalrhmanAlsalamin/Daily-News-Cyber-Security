@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 08 Dec 2026 10:55:54 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 11:55:22 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>CISA orders feds to mitigate exploited Exchange flaw by Thursday</title>
+        <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
+        <pubDate>Tue, 08 Dec 2026 06:35:20 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
+        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]]]></description>
+ </item>
+
  <item>
         <title>Australia Post discloses data breach affecting 5 million customers</title>
         <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
@@ -188,20 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/</guid>
         <description><![CDATA[On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]]]></description>
- </item>
-
- <item>
-        <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
-        <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
-        <pubDate>Sun, 06 Dec 2026 16:27:55 -0500</pubDate>
-        <dc:creator>Ionut Ilascu</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Software]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
-        <description><![CDATA[An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]]]></description>
  </item>
 
 </channel>

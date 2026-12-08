@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T11:01:50+00:00",
+ "fetched_utc": "2026-12-08T12:01:42+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "published_utc": "2026-12-08T11:35:20+00:00",
+   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
@@ -423,17 +433,6 @@
    "published_utc": "2026-12-07T05:42:14+00:00",
    "description": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "published_utc": "2026-12-06T21:27:55+00:00",
-   "description": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "categories": [
-    "Security",
-    "Software"
-   ]
   },
   {
    "source": "The Hacker News",
