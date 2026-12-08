@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T09:01:45+00:00",
+ "fetched_utc": "2026-12-08T10:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,16 @@
  },
  "items": [
   {
+   "source": "BleepingComputer",
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "published_utc": "2026-12-08T09:57:06+00:00",
+   "description": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
    "source": "SecurityWeek",
    "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
    "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
@@ -35,6 +45,14 @@
     "DoorDash",
     "Featured"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "published_utc": "2026-12-08T08:48:17+00:00",
+   "description": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -403,16 +421,6 @@
    "categories": [
     "Security",
     "Software"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "published_utc": "2026-12-06T21:01:30+00:00",
-   "description": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
@@ -907,14 +915,6 @@
    "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
    "published_utc": "2026-12-01T10:23:27+00:00",
    "description": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-   "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-   "published_utc": "2026-12-01T09:37:01+00:00",
-   "description": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
    "categories": []
   },
   {
