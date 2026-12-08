@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 08 Dec 2026 16:29:44 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 19:00:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</title>
+		<link>https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 18:58:50 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Microsoft]]></category>
+		<category><![CDATA[Patch Tuesday]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51318</guid>
+
+					<description><![CDATA[<p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p>
+<p>The post <a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/">Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
 		<link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
 		
@@ -193,25 +212,6 @@
 
 					<description><![CDATA[<p>Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.</p>
 <p>The post <a href="https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/">Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>274 Million Emails Potentially Impacted by DoorDash Data Breach</title>
-		<link>https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 08:57:35 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[DoorDash]]></category>
-		<category><![CDATA[Featured]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51263</guid>
-
-					<description><![CDATA[<p>A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.</p>
-<p>The post <a href="https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/">274 Million Emails Potentially Impacted by DoorDash Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
