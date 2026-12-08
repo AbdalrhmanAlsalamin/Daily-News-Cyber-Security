@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T06:01:41+00:00",
+ "fetched_utc": "2026-12-08T08:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "published_utc": "2026-12-08T07:36:09+00:00",
+   "description": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "AARP takes systems offline over AI-related security concerns",
@@ -372,16 +382,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
    "published_utc": "2026-12-06T18:36:49+00:00",
    "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "published_utc": "2026-12-06T17:23:14+00:00",
-   "description": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
    "categories": [
     "Security"
    ]
