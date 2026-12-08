@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T22:01:41+00:00",
+ "fetched_utc": "2026-12-08T23:01:42+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,36 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "published_utc": "2026-12-08T22:56:57+00:00",
+   "description": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "published_utc": "2026-12-08T22:35:06+00:00",
+   "description": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "published_utc": "2026-12-08T22:26:09+00:00",
+   "description": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
@@ -392,32 +422,12 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "AARP takes systems offline over AI-related security concerns",
-   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "published_utc": "2026-12-08T01:25:53+00:00",
-   "description": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
    "published_utc": "2026-12-07T22:53:21+00:00",
    "description": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "published_utc": "2026-12-07T22:32:02+00:00",
-   "description": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1117,14 +1127,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
    "published_utc": "2026-11-23T17:45:52+00:00",
    "description": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-   "published_utc": "2026-11-23T16:17:21+00:00",
-   "description": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
    "categories": []
   },
   {
