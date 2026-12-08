@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast]]></link>
+                        <description><![CDATA[Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.]]></description>
+                                                        <pubDate>Tue, 08 Dec 2026 18:37:33 GMT</pubDate>
+                                                                <dc:creator>Becky Bracken, Arielle Waldman</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">GettyImages-2302605313.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps]]></title>
             <link><![CDATA[https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps]]></link>
                         <description><![CDATA[The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt911ff7b35a2a2c1d/6b009babdd63b308b3111bc2/Chinese_fortress-Lukas_Bischoff-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt911ff7b35a2a2c1d/6b009babdd63b308b3111bc2/Chinese_fortress-Lukas_Bischoff-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Chinese_fortress-Lukas_Bischoff-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian]]></link>
-                        <description><![CDATA[Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.]]></description>
-                                                        <pubDate>Fri, 20 Nov 2026 20:43:45 GMT</pubDate>
-                                                                <dc:creator>Nate Nelson</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte4910babc7878a94/6aff5ad57ab982a4c314744c/Equinor-makasana-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte4910babc7878a94/6aff5ad57ab982a4c314744c/Equinor-makasana-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Equinor-makasana-Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

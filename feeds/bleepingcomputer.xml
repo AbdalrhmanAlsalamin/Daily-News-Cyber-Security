@@ -11,11 +11,39 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 08 Dec 2026 17:56:26 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 18:55:04 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>New macOS malware hides remote access behind virtual display</title>
+        <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
+        <pubDate>Tue, 08 Dec 2026 13:55:03 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Apple]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
+        <description><![CDATA[A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</link>
+        <pubDate>Tue, 08 Dec 2026 13:41:02 -0500</pubDate>
+        <dc:creator>Mayank Parmar</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <category><![CDATA[Software]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</guid>
+        <description><![CDATA[Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]]]></description>
+ </item>
+
  <item>
         <title>Nestlé investigates cyberattack claimed by two hacking groups</title>
         <link>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</link>
@@ -172,30 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/</guid>
         <description><![CDATA[Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]]]></description>
- </item>
-
- <item>
-        <title>TeamViewer urges customers to patch max severity RCE chain</title>
-        <link>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/</link>
-        <pubDate>Mon, 07 Dec 2026 07:21:42 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/</guid>
-        <description><![CDATA[Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]]]></description>
- </item>
-
- <item>
-        <title>NRG Energy discloses data breach exposing customer information</title>
-        <link>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/</link>
-        <pubDate>Mon, 07 Dec 2026 06:18:27 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/</guid>
-        <description><![CDATA[Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]]]></description>
  </item>
 
 </channel>

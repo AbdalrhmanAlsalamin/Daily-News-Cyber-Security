@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T17:01:44+00:00",
+ "fetched_utc": "2026-12-08T19:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,36 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "New macOS malware hides remote access behind virtual display",
+   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "published_utc": "2026-12-08T18:55:03+00:00",
+   "description": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+   "categories": [
+    "Security",
+    "Apple"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+   "published_utc": "2026-12-08T18:41:02+00:00",
+   "description": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+   "categories": [
+    "Microsoft",
+    "Software"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+   "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+   "published_utc": "2026-12-08T18:37:33+00:00",
+   "description": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
    "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
    "published_utc": "2026-12-08T16:41:24+00:00",
@@ -32,6 +62,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "published_utc": "2026-12-08T16:41:03+00:00",
+   "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -92,6 +130,14 @@
    ]
   },
   {
+   "source": "The Hacker News",
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "published_utc": "2026-12-08T13:31:48+00:00",
+   "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+   "categories": []
+  },
+  {
    "source": "SecurityWeek",
    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
    "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
@@ -102,6 +148,14 @@
     "data breach",
     "HashiCorp"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published_utc": "2026-12-08T12:50:20+00:00",
+   "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -405,32 +459,12 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "published_utc": "2026-12-07T12:21:42+00:00",
-   "description": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
    "published_utc": "2026-12-07T11:39:40+00:00",
    "description": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "published_utc": "2026-12-07T11:18:27+00:00",
-   "description": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -885,35 +919,11 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "published_utc": "2026-12-01T16:50:26+00:00",
-   "description": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-   "published_utc": "2026-12-01T16:31:45+00:00",
-   "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
    "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
    "published_utc": "2026-12-01T15:42:30+00:00",
    "description": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "published_utc": "2026-12-01T15:40:23+00:00",
-   "description": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
    "categories": []
   },
   {
@@ -1132,14 +1142,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
    "published_utc": "2026-11-20T21:03:27+00:00",
    "description": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Nok et norsk energiselskap har blitt utsatt for et datainnbrudd på to dager",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
-   "published_utc": "2026-11-20T20:43:45+00:00",
-   "description": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
    "categories": []
   },
   {
