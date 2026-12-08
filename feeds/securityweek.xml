@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 08 Dec 2026 11:53:47 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 13:29:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>HashiCorp Restricts Software Releases Following Cyberattack</title>
+		<link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 13:29:32 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[HashiCorp]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51296</guid>
+
+					<description><![CDATA[<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>
+<p>The post <a href="https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Cybersecurity M&#038;A Roundup: 31 Deals Announced in November 2026</title>
 		<link>https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/</link>
 		
@@ -198,26 +216,6 @@
 
 					<description><![CDATA[<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p>
 <p>The post <a href="https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>CISA Adds Exploited Azure API Management Vulnerability to KEV</title>
-		<link>https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 11:03:36 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Azure]]></category>
-		<category><![CDATA[CISA KEV]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Microsoft]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51251</guid>
-
-					<description><![CDATA[<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p>
-<p>The post <a href="https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
