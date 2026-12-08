@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T14:01:45+00:00",
+ "fetched_utc": "2026-12-08T16:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,38 @@
  },
  "items": [
   {
+   "source": "Dark Reading",
+   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "published_utc": "2026-12-08T15:35:21+00:00",
+   "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "published_utc": "2026-12-08T15:02:56+00:00",
+   "description": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Patch",
+    "Patch Tuesday",
+    "SAP",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "published_utc": "2026-12-08T15:01:11+00:00",
+   "description": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
    "source": "SecurityWeek",
    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
    "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
@@ -33,6 +65,16 @@
     "Data Breaches",
     "data breach",
     "HashiCorp"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
+   "published_utc": "2026-12-08T12:00:00+00:00",
+   "description": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "Incident Response"
    ]
   },
   {
@@ -354,21 +396,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "published_utc": "2026-12-07T12:49:10+00:00",
-   "description": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Ransomware",
-    "data breach",
-    "energy",
-    "Featured",
-    "NRG Energy"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "TeamViewer urges customers to patch max severity RCE chain",
    "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
@@ -376,18 +403,6 @@
    "description": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-   "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-   "published_utc": "2026-12-07T12:00:38+00:00",
-   "description": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Mixpanel"
    ]
   },
   {
@@ -414,17 +429,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "published_utc": "2026-12-07T09:34:17+00:00",
    "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "categories": [
-    "Security",
-    "Microsoft"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "published_utc": "2026-12-07T08:30:41+00:00",
-   "description": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
    "categories": [
     "Security",
     "Microsoft"
@@ -1138,14 +1142,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached-norwegian",
    "published_utc": "2026-11-20T20:43:45+00:00",
    "description": "Det er ikke påvist noen konkret sammenheng mellom de to hendelsene, selv om de helt klart har mange likhetstrekk.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "In Security, Words Matter as Much as Tools — Maybe More",
-   "link": "https://www.darkreading.com/cybersecurity-operations/security-words-matter",
-   "published_utc": "2026-11-20T18:35:40+00:00",
-   "description": "From talking cloud security to using AI, cyber leaders are finding that clear, disciplined communication is now a front-line defense capability across the enterprise.",
    "categories": []
   },
   {

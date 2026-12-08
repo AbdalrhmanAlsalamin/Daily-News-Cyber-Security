@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 08 Dec 2026 13:29:36 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 15:49:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
+		<link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 15:02:56 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Patch]]></category>
+		<category><![CDATA[Patch Tuesday]]></category>
+		<category><![CDATA[SAP]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51300</guid>
+
+					<description><![CDATA[<p>The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.</p>
+<p>The post <a href="https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/">SAP Patches Critical Flaws on December 2026 Patch Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>HashiCorp Restricts Software Releases Following Cyberattack</title>
 		<link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
 		
@@ -40,6 +60,22 @@
 
 					<description><![CDATA[<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>
 <p>The post <a href="https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
+		<link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Incident Response]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51307</guid>
+
+					<description><![CDATA[<p>Transnet Port Terminals said a key operating system was taken offline after the attack.</p>
+<p>The post <a href="https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/">South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
@@ -177,45 +213,6 @@
 
 					<description><![CDATA[<p>Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.</p>
 <p>The post <a href="https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/">DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>US Power Giant NRG Reveals Customer Data Theft</title>
-		<link>https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[energy]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[NRG Energy]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51255</guid>
-
-					<description><![CDATA[<p>The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.</p>
-<p>The post <a href="https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/">US Power Giant NRG Reveals Customer Data Theft</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Mixpanel Resets Credentials in Response to Cyberattack</title>
-		<link>https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 12:00:38 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Mixpanel]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51253</guid>
-
-					<description><![CDATA[<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p>
-<p>The post <a href="https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
