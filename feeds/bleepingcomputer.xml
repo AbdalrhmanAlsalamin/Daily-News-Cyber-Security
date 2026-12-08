@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 08 Dec 2026 00:52:06 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 01:55:55 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>AARP takes systems offline over AI-related security concerns</title>
+        <link>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</link>
+        <pubDate>Mon, 07 Dec 2026 20:25:53 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/</guid>
+        <description><![CDATA[AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]]]></description>
+ </item>
+
  <item>
         <title>Hackers flood GitHub with fake Windows apps to spread infostealers</title>
         <link>https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</link>
@@ -190,20 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</guid>
         <description><![CDATA[The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]]]></description>
- </item>
-
- <item>
-        <title>Monash IVF data breach exposes fertility, patient data</title>
-        <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
-        <pubDate>Sun, 06 Dec 2026 10:13:25 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Healthcare]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</guid>
-        <description><![CDATA[Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]]]></description>
  </item>
 
 </channel>
