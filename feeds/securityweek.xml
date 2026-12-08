@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 08 Dec 2026 15:49:24 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 16:29:44 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,44 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
+		<link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 16:29:40 +0000</pubDate>
+				<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[emerge from stealth]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[Kora Security]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51316</guid>
+
+					<description><![CDATA[<p>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.</p>
+<p>The post <a href="https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/">Kora Security Emerges From Stealth Mode With $20 Million in Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &#038; Agricultural Cybersecurity</title>
+		<link>https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</link>
+		
+		<dc:creator><![CDATA[Brian Schleifer]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[ICS/OT]]></category>
+		<category><![CDATA[ICS]]></category>
+		<category><![CDATA[OT]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51309</guid>
+
+					<description><![CDATA[<p>As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.</p>
+<p>The post <a href="https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/">Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
 		<link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
 		
@@ -174,45 +212,6 @@
 
 					<description><![CDATA[<p>A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.</p>
 <p>The post <a href="https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/">274 Million Emails Potentially Impacted by DoorDash Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Method Security Hits $1.4 Billion Valuation With $140 Million Series B</title>
-		<link>https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 14:26:42 +0000</pubDate>
-				<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[Method Security]]></category>
-		<category><![CDATA[valuation]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51260</guid>
-
-					<description><![CDATA[<p>The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US.</p>
-<p>The post <a href="https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/">Method Security Hits $1.4 Billion Valuation With $140 Million Series B</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards</title>
-		<link>https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 13:25:47 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[DOJ]]></category>
-		<category><![CDATA[guidance]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51258</guid>
-
-					<description><![CDATA[<p>Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs.</p>
-<p>The post <a href="https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/">DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 08 Dec 2026 15:55:56 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 16:53:28 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Nestlé investigates cyberattack claimed by two hacking groups</title>
+        <link>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</link>
+        <pubDate>Tue, 08 Dec 2026 11:41:24 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</guid>
+        <description><![CDATA[Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]]]></description>
+ </item>
+
  <item>
         <title>When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</title>
         <link>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</link>
@@ -184,20 +196,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/</guid>
         <description><![CDATA[Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]]]></description>
- </item>
-
- <item>
-        <title>CISA warns of Microsoft Azure vulnerability exploited in attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/</link>
-        <pubDate>Mon, 07 Dec 2026 04:34:17 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Microsoft]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/</guid>
-        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]]]></description>
  </item>
 
 </channel>

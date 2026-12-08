@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T16:01:44+00:00",
+ "fetched_utc": "2026-12-08T17:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,42 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "published_utc": "2026-12-08T16:41:24+00:00",
+   "description": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "published_utc": "2026-12-08T16:29:40+00:00",
+   "description": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+   "categories": [
+    "Cybersecurity Funding",
+    "emerge from stealth",
+    "funding",
+    "Kora Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "published_utc": "2026-12-08T16:00:00+00:00",
+   "description": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+   "categories": [
+    "ICS/OT",
+    "ICS",
+    "OT",
+    "Podcast"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
@@ -353,39 +389,12 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-   "link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-   "published_utc": "2026-12-07T14:26:42+00:00",
-   "description": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared first on SecurityWeek .",
-   "categories": [
-    "Cybersecurity Funding",
-    "AI",
-    "funding",
-    "Method Security",
-    "valuation"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
    "published_utc": "2026-12-07T13:44:30+00:00",
    "description": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
-   "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
-   "published_utc": "2026-12-07T13:25:47+00:00",
-   "description": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "AI",
-    "DOJ",
-    "guidance"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -421,17 +430,6 @@
    "description": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "published_utc": "2026-12-07T09:34:17+00:00",
-   "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "categories": [
-    "Security",
-    "Microsoft"
    ]
   },
   {
