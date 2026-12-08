@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 08 Dec 2026 08:37:02 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2026 08:58:42 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Woolworths shuts down website, online shopping after new breach</title>
+        <link>https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</link>
+        <pubDate>Tue, 08 Dec 2026 03:38:40 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/</guid>
+        <description><![CDATA[Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]]]></description>
+ </item>
+
  <item>
         <title>Fortra revokes all Cobalt Strike license keys after cyberattack</title>
         <link>https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</guid>
         <description><![CDATA[Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]]]></description>
- </item>
-
- <item>
-        <title>Principal Financial Group hit by cyberattack, takes systems offline</title>
-        <link>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</link>
-        <pubDate>Sun, 06 Dec 2026 13:36:49 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</guid>
-        <description><![CDATA[Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]]]></description>
  </item>
 
 </channel>

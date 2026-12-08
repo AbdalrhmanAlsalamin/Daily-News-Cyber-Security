@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T08:37:37+00:00",
+ "fetched_utc": "2026-12-08T09:01:45+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,29 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "published_utc": "2026-12-08T08:57:35+00:00",
+   "description": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "DoorDash",
+    "Featured"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "published_utc": "2026-12-08T08:38:40+00:00",
+   "description": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
@@ -393,16 +416,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "published_utc": "2026-12-06T18:36:49+00:00",
-   "description": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "SecurityWeek",
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
    "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
@@ -507,17 +520,6 @@
    "published_utc": "2026-12-04T16:16:11+00:00",
    "description": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "link": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "published_utc": "2026-12-04T15:13:53+00:00",
-   "description": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "In Other News"
-   ]
   },
   {
    "source": "Dark Reading",
