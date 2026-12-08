@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T12:01:42+00:00",
+ "fetched_utc": "2026-12-08T13:01:36+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,27 @@
  },
  "items": [
   {
+   "source": "SecurityWeek",
+   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+   "published_utc": "2026-12-08T11:53:13+00:00",
+   "description": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
+   "categories": [
+    "Funding/M&A",
+    "M&A Tracker",
+    "Acquisitions",
+    "M&A"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "published_utc": "2026-12-08T11:39:46+00:00",
+   "description": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+   "categories": []
+  },
+  {
    "source": "BleepingComputer",
    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -32,6 +53,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "published_utc": "2026-12-08T11:20:18+00:00",
+   "description": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -45,6 +74,14 @@
     "disruption",
     "LG Energy Solution"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "published_utc": "2026-12-08T10:49:13+00:00",
+   "description": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -371,21 +408,6 @@
     "CISA KEV",
     "exploited",
     "Microsoft"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-   "published_utc": "2026-12-07T10:49:47+00:00",
-   "description": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "CISA KEV",
-    "exploited",
-    "Ping Identity",
-    "PingIDM",
-    "vulnerability"
    ]
   },
   {
@@ -892,30 +914,6 @@
    "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
    "published_utc": "2026-12-01T15:40:23+00:00",
    "description": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "published_utc": "2026-12-01T12:36:27+00:00",
-   "description": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-   "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-   "published_utc": "2026-12-01T11:33:30+00:00",
-   "description": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "published_utc": "2026-12-01T10:23:27+00:00",
-   "description": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
    "categories": []
   },
   {
