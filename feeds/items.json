@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T02:01:50+00:00",
+ "fetched_utc": "2026-12-08T06:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -196,6 +196,7 @@
     "Ransomware",
     "data breach",
     "energy",
+    "Featured",
     "NRG Energy"
    ]
   },
