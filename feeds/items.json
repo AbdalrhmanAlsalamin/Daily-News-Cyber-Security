@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T10:01:47+00:00",
+ "fetched_utc": "2026-12-08T11:01:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,48 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "published_utc": "2026-12-08T10:50:20+00:00",
+   "description": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "Cybercrime",
+    "cyberattack",
+    "disruption",
+    "LG Energy Solution"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "link": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "published_utc": "2026-12-08T10:40:24+00:00",
+   "description": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "bug bounty program",
+    "google",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "published_utc": "2026-12-08T10:30:19+00:00",
+   "description": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Ransomware",
+    "data breach",
+    "Emperador",
+    "Featured",
+    "Nestle",
+    "The Cabal"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Australia Post discloses data breach affecting 5 million customers",
@@ -337,21 +379,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "link": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "published_utc": "2026-12-07T09:35:00+00:00",
-   "description": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Protection",
-    "AI",
-    "cryptography",
-    "Featured",
-    "PQC"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
@@ -382,21 +409,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-   "link": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-   "published_utc": "2026-12-07T07:48:45+00:00",
-   "description": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Exchange",
-    "exploited",
-    "Featured",
-    "vulnerability",
-    "Zero-Day"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
@@ -421,16 +433,6 @@
    "categories": [
     "Security",
     "Software"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-   "published_utc": "2026-12-05T18:48:22+00:00",
-   "description": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence"
    ]
   },
   {
