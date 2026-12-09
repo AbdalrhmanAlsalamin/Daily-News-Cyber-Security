@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 09 Dec 2026 11:41:54 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 12:41:17 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
+		<link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 12:41:11 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Cobalt Strike]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Fortra]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51335</guid>
+
+					<description><![CDATA[<p>The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.</p>
+<p>The post <a href="https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/">Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure</title>
 		<link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
 		
@@ -198,22 +217,6 @@
 
 					<description><![CDATA[<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>
 <p>The post <a href="https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</title>
-		<link>https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Incident Response]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51307</guid>
-
-					<description><![CDATA[<p>Transnet Port Terminals said a key operating system was taken offline after the attack.</p>
-<p>The post <a href="https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/">South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

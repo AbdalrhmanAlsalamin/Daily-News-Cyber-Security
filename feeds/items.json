@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T12:01:51+00:00",
+ "fetched_utc": "2026-12-09T13:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,37 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+   "link": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
+   "published_utc": "2026-12-09T12:41:11+00:00",
+   "description": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Cobalt Strike",
+    "data breach",
+    "Fortra"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "published_utc": "2026-12-09T12:40:00+00:00",
+   "description": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "published_utc": "2026-12-09T11:56:28+00:00",
+   "description": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
@@ -368,16 +399,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "published_utc": "2026-12-08T16:41:24+00:00",
-   "description": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
@@ -460,16 +481,6 @@
    "published_utc": "2026-12-08T12:50:20+00:00",
    "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-   "link": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-   "published_utc": "2026-12-08T12:00:00+00:00",
-   "description": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Incident Response"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -901,14 +912,6 @@
    "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
    "published_utc": "2026-12-03T08:56:46+00:00",
    "description": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-   "published_utc": "2026-12-03T07:03:36+00:00",
-   "description": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
    "categories": []
   },
   {
