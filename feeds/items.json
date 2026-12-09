@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T19:01:43+00:00",
+ "fetched_utc": "2026-12-09T20:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -376,7 +376,7 @@
    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
    "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
    "published_utc": "2026-12-08T22:35:06+00:00",
-   "description": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "description": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
    "categories": []
   },
   {
