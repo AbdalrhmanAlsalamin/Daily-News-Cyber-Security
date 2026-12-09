@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T05:01:44+00:00",
+ "fetched_utc": "2026-12-09T08:01:56+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,38 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "published_utc": "2026-12-09T07:04:21+00:00",
+   "description": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "published_utc": "2026-12-09T06:42:54+00:00",
+   "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "published_utc": "2026-12-09T06:22:36+00:00",
+   "description": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "published_utc": "2026-12-09T06:22:09+00:00",
+   "description": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
@@ -341,7 +373,7 @@
   },
   {
    "source": "BleepingComputer",
-   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
    "published_utc": "2026-12-08T11:35:20+00:00",
    "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
@@ -914,43 +946,11 @@
    ]
   },
   {
-   "source": "The Hacker News",
-   "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-   "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-   "published_utc": "2026-12-02T14:57:04+00:00",
-   "description": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "published_utc": "2026-12-02T14:46:10+00:00",
    "description": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-   "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "published_utc": "2026-12-02T13:30:23+00:00",
-   "description": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-   "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-   "published_utc": "2026-12-02T11:30:00+00:00",
-   "description": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-   "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-   "published_utc": "2026-12-02T09:26:17+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and the beginning of October 2026, according to Slovak cybersecurity",
    "categories": []
   },
   {
