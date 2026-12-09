@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 09 Dec 2026 10:55:01 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 11:55:02 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Emperador ransomware uses new SystemKiller tool to disable security</title>
+        <link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
+        <pubDate>Wed, 09 Dec 2026 06:00:00 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
+        <description><![CDATA[A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]]]></description>
+ </item>
+
  <item>
         <title>Ivanti warns of max-severity ITSM remote code execution flaw</title>
         <link>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</link>
@@ -194,18 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/</guid>
         <description><![CDATA[Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]]]></description>
- </item>
-
- <item>
-        <title>When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</link>
-        <pubDate>Tue, 08 Dec 2026 10:01:11 -0500</pubDate>
-        <dc:creator>Sponsored by Acronis</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</guid>
-        <description><![CDATA[Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]]]></description>
  </item>
 
 </channel>

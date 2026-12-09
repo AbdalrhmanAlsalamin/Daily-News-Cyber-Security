@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T11:01:54+00:00",
+ "fetched_utc": "2026-12-09T12:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,69 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+   "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+   "published_utc": "2026-12-09T11:41:47+00:00",
+   "description": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    ".NET",
+    "exploited",
+    "Microsoft",
+    "NemesIIS",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "link": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "published_utc": "2026-12-09T11:30:21+00:00",
+   "description": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Chrome",
+    "Firefox",
+    "patches",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "published_utc": "2026-12-09T11:30:00+00:00",
+   "description": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "published_utc": "2026-12-09T11:26:24+00:00",
+   "description": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "published_utc": "2026-12-09T11:07:42+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "published_utc": "2026-12-09T11:00:00+00:00",
+   "description": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Cyberattacks Hit Several Munich Re Group Companies",
@@ -371,16 +434,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "published_utc": "2026-12-08T15:01:11+00:00",
-   "description": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
    "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
@@ -419,19 +472,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-   "link": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-   "published_utc": "2026-12-08T11:53:13+00:00",
-   "description": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
-   "categories": [
-    "Funding/M&A",
-    "M&A Tracker",
-    "Acquisitions",
-    "M&A"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
@@ -446,19 +486,6 @@
    "published_utc": "2026-12-08T11:20:18+00:00",
    "description": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-   "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-   "published_utc": "2026-12-08T10:50:20+00:00",
-   "description": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Cybercrime",
-    "cyberattack",
-    "disruption",
-    "LG Energy Solution"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -885,22 +912,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "published_utc": "2026-12-03T06:44:42+00:00",
-   "description": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "published_utc": "2026-12-03T05:44:47+00:00",
-   "description": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
    "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
@@ -914,14 +925,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
    "published_utc": "2026-12-02T20:53:15+00:00",
    "description": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-   "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-   "published_utc": "2026-12-02T15:30:43+00:00",
-   "description": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later. Two of them could be",
    "categories": []
   },
   {
