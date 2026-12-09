@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T03:01:46+00:00",
+ "fetched_utc": "2026-12-09T05:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "published_utc": "2026-12-09T04:52:38+00:00",
+   "description": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
@@ -951,14 +959,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
    "published_utc": "2026-12-02T07:00:00+00:00",
    "description": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "published_utc": "2026-12-02T06:22:12+00:00",
-   "description": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
    "categories": []
   },
   {
