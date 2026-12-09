@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T14:01:43+00:00",
+ "fetched_utc": "2026-12-09T15:01:56+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,33 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+   "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+   "published_utc": "2026-12-09T14:23:45+00:00",
+   "description": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Featured",
+    "Ivanti",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Australia Post Data Breach Impacts 5.3 Million People",
+   "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+   "published_utc": "2026-12-09T13:59:31+00:00",
+   "description": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Australia",
+    "Australia Post",
+    "data breach"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
@@ -436,39 +463,12 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-   "published_utc": "2026-12-08T16:00:00+00:00",
-   "description": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
-   "categories": [
-    "ICS/OT",
-    "ICS",
-    "OT",
-    "Podcast"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
    "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
    "published_utc": "2026-12-08T15:35:21+00:00",
    "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-   "published_utc": "2026-12-08T15:02:56+00:00",
-   "description": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Patch",
-    "Patch Tuesday",
-    "SAP",
-    "vulnerability"
-   ]
   },
   {
    "source": "The Hacker News",

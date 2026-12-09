@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 09 Dec 2026 13:41:35 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 14:23:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,45 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
+		<link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 14:23:45 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Ivanti]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51347</guid>
+
+					<description><![CDATA[<p>A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.</p>
+<p>The post <a href="https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/">Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Australia Post Data Breach Impacts 5.3 Million People</title>
+		<link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Australia]]></category>
+		<category><![CDATA[Australia Post]]></category>
+		<category><![CDATA[data breach]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51345</guid>
+
+					<description><![CDATA[<p>The hackers accessed personal, contact, and employment information, but no banking or credit card details.</p>
+<p>The post <a href="https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/">Australia Post Data Breach Impacts 5.3 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
 		<link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
 		
@@ -182,45 +221,6 @@
 
 					<description><![CDATA[<p>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.</p>
 <p>The post <a href="https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/">Kora Security Emerges From Stealth Mode With $20 Million in Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &#038; Agricultural Cybersecurity</title>
-		<link>https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/</link>
-		
-		<dc:creator><![CDATA[Brian Schleifer]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
-				<category><![CDATA[ICS/OT]]></category>
-		<category><![CDATA[ICS]]></category>
-		<category><![CDATA[OT]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51309</guid>
-
-					<description><![CDATA[<p>As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.</p>
-<p>The post <a href="https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/">Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>SAP Patches Critical Flaws on December 2026 Patch Day</title>
-		<link>https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 15:02:56 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Patch]]></category>
-		<category><![CDATA[Patch Tuesday]]></category>
-		<category><![CDATA[SAP]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51300</guid>
-
-					<description><![CDATA[<p>The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.</p>
-<p>The post <a href="https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/">SAP Patches Critical Flaws on December 2026 Patch Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
