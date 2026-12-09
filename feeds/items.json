@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T08:01:56+00:00",
+ "fetched_utc": "2026-12-09T09:01:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,26 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "published_utc": "2026-12-09T09:00:37+00:00",
+   "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "published_utc": "2026-12-09T08:25:38+00:00",
+   "description": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
@@ -458,32 +478,12 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Woolworths shuts down website, online shopping after new breach",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-   "published_utc": "2026-12-08T08:38:40+00:00",
-   "description": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
    "published_utc": "2026-12-08T07:44:42+00:00",
    "description": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-   "published_utc": "2026-12-08T07:36:09+00:00",
-   "description": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
