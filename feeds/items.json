@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T13:01:48+00:00",
+ "fetched_utc": "2026-12-09T14:01:43+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,21 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+   "link": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+   "published_utc": "2026-12-09T13:39:14+00:00",
+   "description": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek .",
+   "categories": [
+    "ICS/OT",
+    "ICS",
+    "ICS Patch Tuesday",
+    "Patch Tuesday",
+    "Schneider Electric",
+    "Siemens"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
@@ -64,6 +79,7 @@
     "Vulnerabilities",
     ".NET",
     "exploited",
+    "Featured",
     "Microsoft",
     "NemesIIS",
     "vulnerability"
@@ -461,18 +477,6 @@
    "published_utc": "2026-12-08T13:31:48+00:00",
    "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-   "link": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-   "published_utc": "2026-12-08T13:29:32+00:00",
-   "description": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "HashiCorp"
-   ]
   },
   {
    "source": "The Hacker News",

@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 09 Dec 2026 12:41:17 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 13:41:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
+		<link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 13:39:14 +0000</pubDate>
+				<category><![CDATA[ICS/OT]]></category>
+		<category><![CDATA[ICS]]></category>
+		<category><![CDATA[ICS Patch Tuesday]]></category>
+		<category><![CDATA[Patch Tuesday]]></category>
+		<category><![CDATA[Schneider Electric]]></category>
+		<category><![CDATA[Siemens]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51340</guid>
+
+					<description><![CDATA[<p>Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.</p>
+<p>The post <a href="https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/">ICS Patch Tuesday: Siemens, Schneider Close Out the Year</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
 		<link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
 		
@@ -55,6 +76,7 @@
 				<category><![CDATA[Vulnerabilities]]></category>
 		<category><![CDATA[.NET]]></category>
 		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Microsoft]]></category>
 		<category><![CDATA[NemesIIS]]></category>
 		<category><![CDATA[vulnerability]]></category>
@@ -199,24 +221,6 @@
 
 					<description><![CDATA[<p>The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.</p>
 <p>The post <a href="https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/">SAP Patches Critical Flaws on December 2026 Patch Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>HashiCorp Restricts Software Releases Following Cyberattack</title>
-		<link>https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 13:29:32 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[HashiCorp]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51296</guid>
-
-					<description><![CDATA[<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p>
-<p>The post <a href="https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
