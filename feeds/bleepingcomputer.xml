@@ -11,11 +11,35 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 09 Dec 2026 14:55:04 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 15:56:43 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
+        <link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</link>
+        <pubDate>Wed, 09 Dec 2026 10:52:58 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/</guid>
+        <description><![CDATA[A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]]]></description>
+ </item>
+
+ <item>
+        <title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
+        <link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</link>
+        <pubDate>Wed, 09 Dec 2026 10:01:11 -0500</pubDate>
+        <dc:creator>Sponsored by Specops Software</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/</guid>
+        <description><![CDATA[Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft resolves SQL Server issues caused by Windows updates</title>
         <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/</link>
@@ -178,34 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/</guid>
         <description><![CDATA[Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]]]></description>
- </item>
-
- <item>
-        <title>New macOS malware hides remote access behind virtual display</title>
-        <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
-        <pubDate>Tue, 08 Dec 2026 13:55:03 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Apple]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
-        <description><![CDATA[A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]]]></description>
- </item>
-
- <item>
-        <title>Windows 11 KB5135566 &amp; KB5131087 cumulative updates released</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</link>
-        <pubDate>Tue, 08 Dec 2026 13:41:02 -0500</pubDate>
-        <dc:creator>Mayank Parmar</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <category><![CDATA[Software]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/</guid>
-        <description><![CDATA[Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]]]></description>
  </item>
 
 </channel>

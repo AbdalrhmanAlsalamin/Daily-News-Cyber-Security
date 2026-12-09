@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T15:01:56+00:00",
+ "fetched_utc": "2026-12-09T16:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,34 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "published_utc": "2026-12-09T15:52:58+00:00",
+   "description": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "published_utc": "2026-12-09T15:41:45+00:00",
+   "description": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "published_utc": "2026-12-09T15:01:11+00:00",
+   "description": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
@@ -409,28 +437,6 @@
     "Featured",
     "Microsoft",
     "Patch Tuesday"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New macOS malware hides remote access behind virtual display",
-   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "published_utc": "2026-12-08T18:55:03+00:00",
-   "description": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "categories": [
-    "Security",
-    "Apple"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "published_utc": "2026-12-08T18:41:02+00:00",
-   "description": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "categories": [
-    "Microsoft",
-    "Software"
    ]
   },
   {
@@ -1152,14 +1158,6 @@
    "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
    "published_utc": "2026-11-23T21:21:42+00:00",
    "description": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "US Cyber Director Pick Signals Shift Toward Expertise",
-   "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
-   "published_utc": "2026-11-23T20:13:48+00:00",
-   "description": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
    "categories": []
   },
   {
