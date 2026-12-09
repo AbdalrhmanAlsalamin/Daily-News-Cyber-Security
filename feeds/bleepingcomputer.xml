@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 09 Dec 2026 09:55:01 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 10:55:01 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Ivanti warns of max-severity ITSM remote code execution flaw</title>
+        <link>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</link>
+        <pubDate>Wed, 09 Dec 2026 05:50:25 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/</guid>
+        <description><![CDATA[​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft fixes boot issues caused by recent Windows updates</title>
         <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</link>
@@ -194,18 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/</guid>
         <description><![CDATA[Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]]]></description>
- </item>
-
- <item>
-        <title>CISA orders feds to mitigate exploited Exchange zero-day by Thursday</title>
-        <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
-        <pubDate>Tue, 08 Dec 2026 06:35:20 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
-        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]]]></description>
  </item>
 
 </channel>

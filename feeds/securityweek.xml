@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 09 Dec 2026 09:21:46 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 10:54:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Cyberattacks Hit Several Munich Re Group Companies</title>
+		<link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 10:54:02 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[insurance]]></category>
+		<category><![CDATA[Munich Re]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51328</guid>
+
+					<description><![CDATA[<p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p>
+<p>The post <a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">Cyberattacks Hit Several Munich Re Group Companies</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
 		<link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
 		
@@ -191,25 +211,6 @@
 
 					<description><![CDATA[<p>LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.</p>
 <p>The post <a href="https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/">South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Researcher Earns $75,000 for Google.com Vulnerability</title>
-		<link>https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 10:40:24 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[bug bounty program]]></category>
-		<category><![CDATA[google]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51272</guid>
-
-					<description><![CDATA[<p>A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.</p>
-<p>The post <a href="https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/">Researcher Earns $75,000 for Google.com Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
