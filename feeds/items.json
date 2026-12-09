@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T17:01:46+00:00",
+ "fetched_utc": "2026-12-09T18:01:55+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "published_utc": "2026-12-09T16:58:35+00:00",
+   "description": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
@@ -1150,14 +1158,6 @@
    "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
    "published_utc": "2026-11-23T22:02:46+00:00",
    "description": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-   "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-   "published_utc": "2026-11-23T21:21:42+00:00",
-   "description": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents.",
    "categories": []
   },
   {
