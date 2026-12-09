@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[South Korea, Singapore, Hong Kong Scramble Following Financial Breaches]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches]]></link>
+                        <description><![CDATA[Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.]]></description>
+                                                        <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
+                                                                <dc:creator>Robert Lemos</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">asia-night-lights-kmls-shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes]]></title>
             <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes]]></link>
                         <description><![CDATA[December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a0966356bb6bbf4/6b048a6e805d232dd3e79e51/white_house-uschools-GettyImages-160196566.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a0966356bb6bbf4/6b048a6e805d232dd3e79e51/white_house-uschools-GettyImages-160196566.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">white_house-uschools-GettyImages-160196566.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors]]></title>
-            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors]]></link>
-                        <description><![CDATA[Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.]]></description>
-                                                        <pubDate>Mon, 23 Nov 2026 17:45:52 GMT</pubDate>
-                                                                <dc:creator>Arielle Waldman</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt525c0b544f1eeec1/6afe238519e68185a02d38c2/GettyImages-1428094247.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt525c0b544f1eeec1/6afe238519e68185a02d38c2/GettyImages-1428094247.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">GettyImages-1428094247.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

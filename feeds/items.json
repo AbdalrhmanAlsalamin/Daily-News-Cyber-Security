@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T01:01:47+00:00",
+ "fetched_utc": "2026-12-09T03:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "published_utc": "2026-12-09T02:00:00+00:00",
+   "description": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "categories": []
+  },
   {
    "source": "Krebs on Security",
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
@@ -1143,14 +1151,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise",
    "published_utc": "2026-11-23T20:13:48+00:00",
    "description": "Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Behind the Alias: How One Researcher Unmasked a Decade of Ransomware Actors",
-   "link": "https://www.darkreading.com/cybersecurity-operations/alias-researcher-unmasked-ransomware-actors",
-   "published_utc": "2026-11-23T17:45:52+00:00",
-   "description": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
    "categories": []
   },
   {
