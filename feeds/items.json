@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T09:01:54+00:00",
+ "fetched_utc": "2026-12-09T10:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,30 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "published_utc": "2026-12-09T09:44:22+00:00",
+   "description": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "published_utc": "2026-12-09T09:11:10+00:00",
+   "description": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Enterprise Patch Tuesday",
+    "Featured",
+    "Patch Tuesday",
+    "vulnerability"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
@@ -56,7 +80,7 @@
    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
    "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
    "published_utc": "2026-12-09T06:42:54+00:00",
-   "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
+   "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
    "categories": []
   },
   {
@@ -441,32 +465,6 @@
     "bug bounty program",
     "google",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-   "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-   "published_utc": "2026-12-08T10:30:19+00:00",
-   "description": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Ransomware",
-    "data breach",
-    "Emperador",
-    "Featured",
-    "Nestle",
-    "The Cabal"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Australia Post discloses data breach affecting 5 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "published_utc": "2026-12-08T09:57:06+00:00",
-   "description": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {

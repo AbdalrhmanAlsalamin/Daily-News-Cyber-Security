@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 09 Dec 2026 09:00:43 GMT</pubDate>
+        <pubDate>Wed, 09 Dec 2026 09:55:01 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Microsoft fixes boot issues caused by recent Windows updates</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</link>
+        <pubDate>Wed, 09 Dec 2026 04:44:22 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/</guid>
+        <description><![CDATA[Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]]]></description>
+ </item>
+
  <item>
         <title>NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</title>
         <link>https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/</link>
@@ -194,18 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
         <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]]]></description>
- </item>
-
- <item>
-        <title>Australia Post discloses data breach affecting 5 million customers</title>
-        <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
-        <pubDate>Tue, 08 Dec 2026 04:57:06 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</guid>
-        <description><![CDATA[Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]]]></description>
  </item>
 
 </channel>

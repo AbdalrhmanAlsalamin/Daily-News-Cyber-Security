@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 08 Dec 2026 19:00:34 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 09:21:46 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
+		<link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 09:11:10 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Enterprise Patch Tuesday]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Patch Tuesday]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51323</guid>
+
+					<description><![CDATA[<p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p>
+<p>The post <a href="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</title>
 		<link>https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</link>
 		
@@ -190,28 +210,6 @@
 
 					<description><![CDATA[<p>A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.</p>
 <p>The post <a href="https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/">Researcher Earns $75,000 for Google.com Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</title>
-		<link>https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 10:30:19 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Emperador]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Nestle]]></category>
-		<category><![CDATA[The Cabal]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51266</guid>
-
-					<description><![CDATA[<p>Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company.</p>
-<p>The post <a href="https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/">Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
