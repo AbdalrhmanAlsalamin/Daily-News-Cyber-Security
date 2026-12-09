@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-08T23:01:42+00:00",
+ "fetched_utc": "2026-12-09T01:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,30 @@
   }
  },
  "items": [
+  {
+   "source": "Krebs on Security",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "published_utc": "2026-12-09T00:42:14+00:00",
+   "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+   "categories": [
+    "Latest Warnings",
+    "The Coming Storm",
+    "Time to Patch",
+    "Chris Goettl",
+    "CVE-2026-139934",
+    "CVE-2026-145693",
+    "CVE-2026-145705",
+    "CVE-2026-42897",
+    "iisbleed",
+    "Ivanti",
+    "microsoft",
+    "Patch Tuesday December 2026",
+    "sans internet storm center",
+    "Satnam Narang",
+    "Tenable"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
@@ -1337,30 +1361,6 @@
     "The Globe and Mail",
     "Unit 221B",
     "Zohar Pinhasi"
-   ]
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-   "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-   "published_utc": "2026-10-14T14:22:49+00:00",
-   "description": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
-   "categories": [
-    "A Little Sunshine",
-    "Ne'er-Do-Well News",
-    "Russia's War on Ukraine",
-    "Web Fraud 2.0",
-    "Certa Payments",
-    "Chainalysis",
-    "Cryptomus",
-    "Heleket",
-    "Richard Sanders",
-    "TokenSpot",
-    "TRM Labs",
-    "Tsunami Payments",
-    "VexPay",
-    "WS Management and Advisory Corporation",
-    "Xeltox Enterprises"
    ]
   }
  ]
