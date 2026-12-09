@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Fortra Confirms Cobalt Strike Disruption Was a Cyberattack]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack]]></link>
+                        <description><![CDATA[The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.]]></description>
+                                                        <pubDate>Wed, 09 Dec 2026 21:14:07 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA['Dolos' AI Attack Hides Malicious Instructions Inside Images]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images]]></link>
                         <description><![CDATA[The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt25e178de5cb0409d/6b00d028efff7c214dcd404d/data_Pingingz_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt25e178de5cb0409d/6b00d028efff7c214dcd404d/data_Pingingz_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">data_Pingingz_shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Industrial Serial Gateways Broadcast That They're Insecure]]></title>
-            <link><![CDATA[https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure]]></link>
-                        <description><![CDATA[Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.]]></description>
-                                                        <pubDate>Mon, 23 Nov 2026 22:02:46 GMT</pubDate>
-                                                                <dc:creator>Nate Nelson</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt301a7a187c53b85f/6b04a5d4187d8b84c6ba02e4/Serial_to_IP-Gri-spb-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt301a7a187c53b85f/6b04a5d4187d8b84c6ba02e4/Serial_to_IP-Gri-spb-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Serial_to_IP-Gri-spb-Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

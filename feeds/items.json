@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T21:01:41+00:00",
+ "fetched_utc": "2026-12-09T21:46:12+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "published_utc": "2026-12-09T21:14:07+00:00",
+   "description": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
@@ -1151,14 +1159,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
    "published_utc": "2026-11-24T15:46:46+00:00",
    "description": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Industrial Serial Gateways Broadcast That They're Insecure",
-   "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-   "published_utc": "2026-11-23T22:02:46+00:00",
-   "description": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
    "categories": []
   },
   {
