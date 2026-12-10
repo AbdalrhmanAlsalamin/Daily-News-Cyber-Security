@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T20:01:40+00:00",
+ "fetched_utc": "2026-12-10T21:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "published_utc": "2026-12-10T20:18:19+00:00",
+   "description": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "categories": [
+    "Security",
+    "Microsoft"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
@@ -464,16 +475,6 @@
    "published_utc": "2026-12-09T15:41:45+00:00",
    "description": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "published_utc": "2026-12-09T15:01:11+00:00",
-   "description": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
