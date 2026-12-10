@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T17:01:49+00:00",
+ "fetched_utc": "2026-12-10T18:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,11 +24,39 @@
  },
  "items": [
   {
+   "source": "BleepingComputer",
+   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "published_utc": "2026-12-10T17:28:06+00:00",
+   "description": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "published_utc": "2026-12-10T17:14:11+00:00",
+   "description": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
    "source": "Dark Reading",
    "title": "Emperador Ransomware Attack Spills From One Company to Another",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
    "published_utc": "2026-12-10T16:33:02+00:00",
    "description": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "published_utc": "2026-12-10T16:23:21+00:00",
+   "description": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
    "categories": []
   },
   {
@@ -454,26 +482,6 @@
    "published_utc": "2026-12-09T11:07:42+00:00",
    "description": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "published_utc": "2026-12-09T11:00:00+00:00",
-   "description": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-   "published_utc": "2026-12-09T10:50:25+00:00",
-   "description": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -905,14 +913,6 @@
    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
    "published_utc": "2026-12-04T07:08:57+00:00",
    "description": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "published_utc": "2026-12-04T04:19:14+00:00",
-   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
    "categories": []
   },
   {
