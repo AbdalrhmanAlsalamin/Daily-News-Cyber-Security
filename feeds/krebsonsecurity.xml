@@ -59,7 +59,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 			</item>
@@ -593,5 +593,5 @@ Object Caching 21/23 objects using Memcached
 Page Caching using Memcached 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-10 13:59:02 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-10 14:59:28 by W3 Total Cache
 -->
