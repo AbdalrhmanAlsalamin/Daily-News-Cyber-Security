@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 14:28:11 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 15:31:43 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Exploitation of NemesIIS .NET Framework Flaw Surges</title>
+		<link>https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 15:31:31 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[.NET]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[NemesIIS]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51379</guid>
+
+					<description><![CDATA[<p>More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.</p>
+<p>The post <a href="https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/">Exploitation of NemesIIS .NET Framework Flaw Surges</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</title>
 		<link>https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/</link>
 		
@@ -200,22 +220,6 @@
 
 					<description><![CDATA[<p>The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.</p>
 <p>The post <a href="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/">Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>The Hidden Cost of Bias in Cybersecurity</title>
-		<link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
-		
-		<dc:creator><![CDATA[Joshua Goldfarb]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
-				<category><![CDATA[Management & Strategy]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51349</guid>
-
-					<description><![CDATA[<p>Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.</p>
-<p>The post <a href="https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/">The Hidden Cost of Bias in Cybersecurity</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T15:01:38+00:00",
+ "fetched_utc": "2026-12-10T16:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,20 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "published_utc": "2026-12-10T15:31:31+00:00",
+   "description": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    ".NET",
+    "exploited",
+    "NemesIIS",
+    "vulnerability"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
@@ -291,16 +305,6 @@
    "description": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "published_utc": "2026-12-09T23:00:00+00:00",
-   "description": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
-   "categories": [
-    "Management & Strategy"
    ]
   },
   {
