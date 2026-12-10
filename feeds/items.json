@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T09:01:44+00:00",
+ "fetched_utc": "2026-12-10T10:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "published_utc": "2026-12-10T09:44:22+00:00",
+   "description": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
@@ -494,17 +504,6 @@
     "sans internet storm center",
     "Satnam Narang",
     "Tenable"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "published_utc": "2026-12-08T22:56:57+00:00",
-   "description": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
    ]
   },
   {
