@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T14:01:47+00:00",
+ "fetched_utc": "2026-12-10T15:01:38+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,40 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+   "published_utc": "2026-12-10T14:28:05+00:00",
+   "description": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Linux",
+    "Linux kernel",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "published_utc": "2026-12-10T14:04:41+00:00",
+   "description": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "published_utc": "2026-12-10T14:00:57+00:00",
+   "description": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
@@ -368,20 +402,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-   "link": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-   "published_utc": "2026-12-09T14:23:45+00:00",
-   "description": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "Ivanti",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
@@ -441,16 +461,6 @@
    "description": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "published_utc": "2026-12-09T09:44:22+00:00",
-   "description": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-   "categories": [
-    "Microsoft"
    ]
   },
   {
@@ -931,14 +941,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
    "published_utc": "2026-12-03T20:50:06+00:00",
    "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "published_utc": "2026-12-03T18:23:43+00:00",
-   "description": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
    "categories": []
   },
   {
