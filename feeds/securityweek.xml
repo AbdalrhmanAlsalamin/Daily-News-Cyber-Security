@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 10:54:48 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 11:32:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Fortinet Warns of Exploited FortiManager Vulnerability</title>
+		<link>https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 11:32:54 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Fortinet]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51365</guid>
+
+					<description><![CDATA[<p>Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.</p>
+<p>The post <a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/">Fortinet Warns of Exploited FortiManager Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
 		<link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
 		
@@ -194,28 +213,6 @@
 
 					<description><![CDATA[<p>The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.</p>
 <p>The post <a href="https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/">Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure</title>
-		<link>https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 11:41:47 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[.NET]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Microsoft]]></category>
-		<category><![CDATA[NemesIIS]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51333</guid>
-
-					<description><![CDATA[<p>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.</p>
-<p>The post <a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

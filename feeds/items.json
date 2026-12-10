@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T11:01:49+00:00",
+ "fetched_utc": "2026-12-10T12:01:45+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,35 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "published_utc": "2026-12-10T11:32:54+00:00",
+   "description": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Fortinet",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+   "published_utc": "2026-12-10T11:20:00+00:00",
+   "description": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "published_utc": "2026-12-10T11:19:29+00:00",
+   "description": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
@@ -58,6 +87,14 @@
     "F5",
     "vulnerability"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "published_utc": "2026-12-10T10:45:54+00:00",
+   "description": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -348,22 +385,6 @@
    "description": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
    "categories": [
     "Microsoft"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-   "link": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-   "published_utc": "2026-12-09T11:41:47+00:00",
-   "description": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    ".NET",
-    "exploited",
-    "Featured",
-    "Microsoft",
-    "NemesIIS",
-    "vulnerability"
    ]
   },
   {
@@ -919,22 +940,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "published_utc": "2026-12-03T17:45:35+00:00",
-   "description": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "published_utc": "2026-12-03T17:43:10+00:00",
-   "description": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
@@ -1144,14 +1149,6 @@
    "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
    "published_utc": "2026-11-24T21:48:06+00:00",
    "description": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "published_utc": "2026-11-24T21:36:11+00:00",
-   "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
    "categories": []
   },
   {

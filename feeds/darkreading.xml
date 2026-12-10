@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Glucose Monitor Bugs Could Open Door to Fatal Overdoses]]></title>
+            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses]]></link>
+                        <description><![CDATA[Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.]]></description>
+                                                        <pubDate>Thu, 10 Dec 2026 11:20:00 GMT</pubDate>
+                                                                <dc:creator>Nate Nelson</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">CGM-miodrag_ignjatovic-Getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation]]></title>
             <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation]]></link>
                         <description><![CDATA[CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt90d6b1405473fe5b/6b05fadd5bf26ea3ca9d2638/snake_computer-the-lightwriter-GettyImages-530757188.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt90d6b1405473fe5b/6b05fadd5bf26ea3ca9d2638/snake_computer-the-lightwriter-GettyImages-530757188.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">snake_computer-the-lightwriter-GettyImages-530757188.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA['God Mode' Flaws Could Wreak Border-Control Havoc]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc]]></link>
-                        <description><![CDATA[Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.]]></description>
-                                                        <pubDate>Tue, 24 Nov 2026 21:36:11 GMT</pubDate>
-                                                                <dc:creator>Elizabeth Montalbano</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf04ed1ecab1b2c42/66cc9d45781c434a1b20ebb3/airport1800_RoadPix_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf04ed1ecab1b2c42/66cc9d45781c434a1b20ebb3/airport1800_RoadPix_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">airport1800_RoadPix_alamy.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
