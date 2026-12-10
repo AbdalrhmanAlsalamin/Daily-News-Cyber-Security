@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 11:32:58 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 12:31:51 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,47 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says</title>
+		<link>https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 12:29:25 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51370</guid>
+
+					<description><![CDATA[<p>The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.</p>
+<p>The post <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/">AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs</title>
+		<link>https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 12:14:25 +0000</pubDate>
+				<category><![CDATA[ICS/OT]]></category>
+		<category><![CDATA[Malware & Threats]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[ICS]]></category>
+		<category><![CDATA[ICS malware]]></category>
+		<category><![CDATA[malware]]></category>
+		<category><![CDATA[OT]]></category>
+		<category><![CDATA[Turntag]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51367</guid>
+
+					<description><![CDATA[<p>The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.</p>
+<p>The post <a href="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Fortinet Warns of Exploited FortiManager Vulnerability</title>
 		<link>https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/</link>
 		
@@ -173,46 +214,6 @@
 
 					<description><![CDATA[<p>The hackers accessed personal, contact, and employment information, but no banking or credit card details.</p>
 <p>The post <a href="https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/">Australia Post Data Breach Impacts 5.3 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>ICS Patch Tuesday: Siemens, Schneider Close Out the Year</title>
-		<link>https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 13:39:14 +0000</pubDate>
-				<category><![CDATA[ICS/OT]]></category>
-		<category><![CDATA[ICS]]></category>
-		<category><![CDATA[ICS Patch Tuesday]]></category>
-		<category><![CDATA[Patch Tuesday]]></category>
-		<category><![CDATA[Schneider Electric]]></category>
-		<category><![CDATA[Siemens]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51340</guid>
-
-					<description><![CDATA[<p>Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.</p>
-<p>The post <a href="https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/">ICS Patch Tuesday: Siemens, Schneider Close Out the Year</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</title>
-		<link>https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 12:41:11 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Cobalt Strike]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Fortra]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51335</guid>
-
-					<description><![CDATA[<p>The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.</p>
-<p>The post <a href="https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/">Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
