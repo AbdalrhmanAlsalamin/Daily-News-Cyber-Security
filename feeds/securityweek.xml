@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 07:41:53 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 10:47:40 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</title>
+		<link>https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 10:47:11 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[F5]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51359</guid>
+
+					<description><![CDATA[<p>The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.</p>
+<p>The post <a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</title>
 		<link>https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</link>
 		
@@ -200,26 +219,6 @@
 
 					<description><![CDATA[<p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p>
 <p>The post <a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">Cyberattacks Hit Several Munich Re Group Companies</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</title>
-		<link>https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 09:11:10 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Enterprise Patch Tuesday]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Patch Tuesday]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51323</guid>
-
-					<description><![CDATA[<p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p>
-<p>The post <a href="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

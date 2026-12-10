@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T10:01:46+00:00",
+ "fetched_utc": "2026-12-10T10:51:25+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "published_utc": "2026-12-10T10:47:11+00:00",
+   "description": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "F5",
+    "vulnerability"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
@@ -398,20 +411,6 @@
    "description": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
    "categories": [
     "Microsoft"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-   "link": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "published_utc": "2026-12-09T09:11:10+00:00",
-   "description": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Enterprise Patch Tuesday",
-    "Featured",
-    "Patch Tuesday",
-    "vulnerability"
    ]
   },
   {
