@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-09T21:46:12+00:00",
+ "fetched_utc": "2026-12-10T00:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,34 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "published_utc": "2026-12-09T23:05:10+00:00",
+   "description": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "The Hidden Cost of Bias in Cybersecurity",
+   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+   "published_utc": "2026-12-09T23:00:00+00:00",
+   "description": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
+   "categories": [
+    "Management & Strategy"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "published_utc": "2026-12-09T22:52:05+00:00",
+   "description": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -457,17 +485,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-   "published_utc": "2026-12-08T19:55:16+00:00",
-   "description": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-   "categories": [
-    "Microsoft",
-    "Security"
-   ]
-  },
-  {
    "source": "SecurityWeek",
    "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
    "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
@@ -495,19 +512,6 @@
    "published_utc": "2026-12-08T16:41:03+00:00",
    "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-   "published_utc": "2026-12-08T16:29:40+00:00",
-   "description": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
-   "categories": [
-    "Cybersecurity Funding",
-    "emerge from stealth",
-    "funding",
-    "Kora Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1151,14 +1155,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
    "published_utc": "2026-11-24T21:36:11+00:00",
    "description": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "How Southeastern University Got a Handle on Its Data",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
-   "published_utc": "2026-11-24T15:46:46+00:00",
-   "description": "Data security posture management (DSPM) allowed the university to uncover sensitive information, tighten access controls, and lay the groundwork for safer AI adoption.",
    "categories": []
   },
   {

@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 09 Dec 2026 14:23:50 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 23:54:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,22 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>The Hidden Cost of Bias in Cybersecurity</title>
+		<link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
+		
+		<dc:creator><![CDATA[Joshua Goldfarb]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+				<category><![CDATA[Management & Strategy]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51349</guid>
+
+					<description><![CDATA[<p>Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.</p>
+<p>The post <a href="https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/">The Hidden Cost of Bias in Cybersecurity</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</title>
 		<link>https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/</link>
 		
@@ -202,25 +218,6 @@
 
 					<description><![CDATA[<p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p>
 <p>The post <a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/">Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Kora Security Emerges From Stealth Mode With $20 Million in Funding</title>
-		<link>https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 16:29:40 +0000</pubDate>
-				<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[emerge from stealth]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[Kora Security]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51316</guid>
-
-					<description><![CDATA[<p>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.</p>
-<p>The post <a href="https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/">Kora Security Emerges From Stealth Mode With $20 Million in Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
