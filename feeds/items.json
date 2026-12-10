@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T22:01:38+00:00",
+ "fetched_utc": "2026-12-10T23:01:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+   "published_utc": "2026-12-10T22:37:40+00:00",
+   "description": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -455,17 +465,6 @@
    "categories": [
     "Security",
     "Cloud"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "published_utc": "2026-12-09T20:11:08+00:00",
-   "description": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
    ]
   },
   {
