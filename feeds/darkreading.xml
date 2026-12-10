@@ -37,7 +37,7 @@
                                     </item>        <item>
             <title><![CDATA[Fortra Confirms Cobalt Strike Disruption Was a Cyberattack]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack]]></link>
-                        <description><![CDATA[The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.]]></description>
+                        <description><![CDATA[The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.]]></description>
                                                         <pubDate>Wed, 09 Dec 2026 21:14:07 GMT</pubDate>
                                                                 <dc:creator>Alexander Culafi</dc:creator>
                                     <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack]]></guid>
@@ -61,7 +61,7 @@
                                     </item>        <item>
             <title><![CDATA[Linux Bug Enables Sandbox Escape in Claude Cowork]]></title>
             <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork]]></link>
-                        <description><![CDATA[Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.]]></description>
+                        <description><![CDATA[Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.]]></description>
                                                         <pubDate>Wed, 09 Dec 2026 15:41:45 GMT</pubDate>
                                                                 <dc:creator>Nate Nelson</dc:creator>
                                     <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork]]></guid>

@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 12:31:51 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 13:25:20 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Nestle Confirms Hackers Accessed Employee and Consumer Data</title>
+		<link>https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Nestle]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51373</guid>
+
+					<description><![CDATA[<p>The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.</p>
+<p>The post <a href="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/">Nestle Confirms Hackers Accessed Employee and Consumer Data</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says</title>
 		<link>https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</link>
 		
@@ -195,25 +214,6 @@
 
 					<description><![CDATA[<p>A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.</p>
 <p>The post <a href="https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/">Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Australia Post Data Breach Impacts 5.3 Million People</title>
-		<link>https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 13:59:31 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Australia]]></category>
-		<category><![CDATA[Australia Post]]></category>
-		<category><![CDATA[data breach]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51345</guid>
-
-					<description><![CDATA[<p>The hackers accessed personal, contact, and employment information, but no banking or credit card details.</p>
-<p>The post <a href="https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/">Australia Post Data Breach Impacts 5.3 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

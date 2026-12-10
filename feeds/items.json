@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-10T13:01:46+00:00",
+ "fetched_utc": "2026-12-10T14:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "published_utc": "2026-12-10T13:25:16+00:00",
+   "description": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Nestle",
+    "Ransomware"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
@@ -269,7 +282,7 @@
    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
    "published_utc": "2026-12-09T21:14:07+00:00",
-   "description": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "description": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
    "categories": []
   },
   {
@@ -325,7 +338,7 @@
    "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
    "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
    "published_utc": "2026-12-09T15:41:45+00:00",
-   "description": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "description": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
    "categories": []
   },
   {
@@ -366,19 +379,6 @@
     "Featured",
     "Ivanti",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Australia Post Data Breach Impacts 5.3 Million People",
-   "link": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-   "published_utc": "2026-12-09T13:59:31+00:00",
-   "description": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Australia",
-    "Australia Post",
-    "data breach"
    ]
   },
   {
