@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 10:47:40 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 10:54:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
+		<link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
+		
+		<dc:creator><![CDATA[Torsten George]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Identity & Access]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[identity]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51353</guid>
+
+					<description><![CDATA[<p>Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. </p>
+<p>The post <a href="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</title>
 		<link>https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/</link>
 		
@@ -41,6 +60,24 @@
 
 					<description><![CDATA[<p>The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.</p>
 <p>The post <a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Xage Security Raises $65 Million to Expand Zero Trust Platform</title>
+		<link>https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[Funding/M&A]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[Zero Trust]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51361</guid>
+
+					<description><![CDATA[<p>The critical infrastructure security company extends its access controls to enterprise AI agents.</p>
+<p>The post <a href="https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/">Xage Security Raises $65 Million to Expand Zero Trust Platform</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
@@ -179,46 +216,6 @@
 
 					<description><![CDATA[<p>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.</p>
 <p>The post <a href="https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/">Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Chrome, Firefox Updates Patch 387 Vulnerabilities</title>
-		<link>https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 11:30:21 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Chrome]]></category>
-		<category><![CDATA[Firefox]]></category>
-		<category><![CDATA[patches]]></category>
-		<category><![CDATA[vulnerabilities]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51331</guid>
-
-					<description><![CDATA[<p>The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.</p>
-<p>The post <a href="https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/">Chrome, Firefox Updates Patch 387 Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cyberattacks Hit Several Munich Re Group Companies</title>
-		<link>https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 10:54:02 +0000</pubDate>
-				<category><![CDATA[Uncategorized]]></category>
-		<category><![CDATA[cyberattack]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[insurance]]></category>
-		<category><![CDATA[Munich Re]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51328</guid>
-
-					<description><![CDATA[<p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p>
-<p>The post <a href="https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/">Cyberattacks Hit Several Munich Re Group Companies</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
