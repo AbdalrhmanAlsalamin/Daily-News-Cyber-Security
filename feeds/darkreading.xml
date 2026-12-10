@@ -11,6 +11,30 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Researchers Trick Offensive AI Agents Into Playing Video Games]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games]]></link>
+                        <description><![CDATA[The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.]]></description>
+                                                        <pubDate>Thu, 10 Dec 2026 21:43:49 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">block_logic_game-akinbostanci-GettyImages-1340101219.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[Who Knew DNA Could Secure Data Storage?]]></title>
+            <link><![CDATA[https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage]]></link>
+                        <description><![CDATA[New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.]]></description>
+                                                        <pubDate>Thu, 10 Dec 2026 20:38:29 GMT</pubDate>
+                                                                <dc:creator>Arielle Waldman</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">DNA_Alexey_Kotelnikov_Alamy.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Sharing Isn't Caring: Break One System, Chill a Whole Industry]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk]]></link>
                         <description><![CDATA[Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.]]></description>
@@ -585,30 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">conference1800_sebastien_bonaime_alamy.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing]]></link>
-                        <description><![CDATA[From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.]]></description>
-                                                        <pubDate>Wed, 25 Nov 2026 14:00:00 GMT</pubDate>
-                                                                <dc:creator>Robert Lemos</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt436e3cfa4b9fe8b4/6b05fbef3e73ec0ee2851fe9/port-santos-brazil-ByDroneVideos-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt436e3cfa4b9fe8b4/6b05fbef3e73ec0ee2851fe9/port-santos-brazil-ByDroneVideos-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">port-santos-brazil-ByDroneVideos-shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[What Chasing the Holy Grail of Hacking Was Like]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking]]></link>
-                        <description><![CDATA[Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.]]></description>
-                                                        <pubDate>Tue, 24 Nov 2026 23:30:19 GMT</pubDate>
-                                                                <dc:creator>Brian Pak</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64c5b91d356b8f36/695dcdfe65f0530fe8307f73/2WE59B9.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64c5b91d356b8f36/695dcdfe65f0530fe8307f73/2WE59B9.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">2WE59B9.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
