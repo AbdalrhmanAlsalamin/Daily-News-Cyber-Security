@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 05:24:50 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 07:41:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</title>
+		<link>https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 07:40:54 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Cisco]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51357</guid>
+
+					<description><![CDATA[<p>The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.</p>
+<p>The post <a href="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/">Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>The Hidden Cost of Bias in Cybersecurity</title>
 		<link>https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/</link>
 		
@@ -199,25 +220,6 @@
 
 					<description><![CDATA[<p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p>
 <p>The post <a href="https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</title>
-		<link>https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 18:58:50 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Microsoft]]></category>
-		<category><![CDATA[Patch Tuesday]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51318</guid>
-
-					<description><![CDATA[<p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p>
-<p>The post <a href="https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/">Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
