@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 10 Dec 2026 15:31:43 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 08:56:47 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,44 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</title>
+		<link>https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 08:56:38 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[IIS]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51388</guid>
+
+					<description><![CDATA[<p>There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.</p>
+<p>The post <a href="https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/">Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
+		<link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[FBI]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51386</guid>
+
+					<description><![CDATA[<p>The information of White House personnel, federal judges and congressional staff was compromised.</p>
+<p>The post <a href="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/">Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Exploitation of NemesIIS .NET Framework Flaw Surges</title>
 		<link>https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/</link>
 		
@@ -57,6 +95,7 @@
 		<category><![CDATA[Vulnerabilities]]></category>
 		<category><![CDATA[CISA KEV]]></category>
 		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Linux]]></category>
 		<category><![CDATA[Linux kernel]]></category>
 		<category><![CDATA[vulnerability]]></category>
@@ -181,45 +220,6 @@
 
 					<description><![CDATA[<p>The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.</p>
 <p>The post <a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Xage Security Raises $65 Million to Expand Zero Trust Platform</title>
-		<link>https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-				<category><![CDATA[Funding/M&A]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[Zero Trust]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51361</guid>
-
-					<description><![CDATA[<p>The critical infrastructure security company extends its access controls to enterprise AI agents.</p>
-<p>The post <a href="https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/">Xage Security Raises $65 Million to Expand Zero Trust Platform</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</title>
-		<link>https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 07:40:54 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Cisco]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51357</guid>
-
-					<description><![CDATA[<p>The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.</p>
-<p>The post <a href="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/">Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

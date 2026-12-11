@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T08:01:53+00:00",
+ "fetched_utc": "2026-12-11T09:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,50 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+   "published_utc": "2026-12-11T08:56:38+00:00",
+   "description": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "IIS",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "published_utc": "2026-12-11T08:23:15+00:00",
+   "description": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "published_utc": "2026-12-11T08:15:39+00:00",
+   "description": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "FBI"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "published_utc": "2026-12-11T08:13:21+00:00",
+   "description": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
@@ -233,6 +277,7 @@
     "Vulnerabilities",
     "CISA KEV",
     "exploited",
+    "Featured",
     "Linux",
     "Linux kernel",
     "vulnerability"
@@ -383,18 +428,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-   "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "published_utc": "2026-12-10T10:00:00+00:00",
-   "description": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-   "categories": [
-    "Funding/M&A",
-    "funding",
-    "Zero Trust"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
@@ -422,32 +455,6 @@
    "description": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "published_utc": "2026-12-10T07:40:54+00:00",
-   "description": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Cisco",
-    "exploited",
-    "Featured",
-    "vulnerability",
-    "Zero-Day"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "published_utc": "2026-12-10T07:35:31+00:00",
-   "description": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "categories": [
-    "Security",
-    "Microsoft"
    ]
   },
   {
@@ -880,14 +887,6 @@
    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
    "published_utc": "2026-12-05T11:16:48+00:00",
    "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "published_utc": "2026-12-05T11:04:59+00:00",
-   "description": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
    "categories": []
   },
   {
