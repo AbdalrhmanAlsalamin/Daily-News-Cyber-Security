@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T20:01:44+00:00",
+ "fetched_utc": "2026-12-11T21:01:39+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "published_utc": "2026-12-11T20:16:48+00:00",
+   "description": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
@@ -435,16 +445,6 @@
    "categories": [
     "Security",
     "Microsoft"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "published_utc": "2026-12-10T19:39:59+00:00",
-   "description": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
