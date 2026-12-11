@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 11 Dec 2026 09:33:18 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 10:42:18 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability</title>
+		<link>https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 10:42:05 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Palo Alto Networks]]></category>
+		<category><![CDATA[PAN-OS]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51392</guid>
+
+					<description><![CDATA[<p>CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).</p>
+<p>The post <a href="https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/">Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route</title>
 		<link>https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/</link>
 		
@@ -205,25 +225,6 @@
 
 					<description><![CDATA[<p>Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.</p>
 <p>The post <a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/">Fortinet Warns of Exploited FortiManager Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
-		<link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
-		
-		<dc:creator><![CDATA[Torsten George]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Identity & Access]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[identity]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51353</guid>
-
-					<description><![CDATA[<p>Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. </p>
-<p>The post <a href="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T10:01:40+00:00",
+ "fetched_utc": "2026-12-11T11:01:56+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,30 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "published_utc": "2026-12-11T10:58:58+00:00",
+   "description": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+   "published_utc": "2026-12-11T10:42:05+00:00",
+   "description": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Palo Alto Networks",
+    "PAN-OS",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
    "published_utc": "2026-12-11T09:34:17+00:00",
@@ -48,6 +72,14 @@
     "VM",
     "VM escape"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "published_utc": "2026-12-11T09:19:37+00:00",
+   "description": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -411,19 +443,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-   "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-   "published_utc": "2026-12-10T11:00:00+00:00",
-   "description": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Identity & Access",
-    "AI",
-    "identity"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft fixes printing issues triggered by security updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
@@ -449,16 +468,6 @@
    "description": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "published_utc": "2026-12-10T08:40:20+00:00",
-   "description": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "categories": [
-    "Microsoft"
    ]
   },
   {
@@ -883,14 +892,6 @@
    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
    "published_utc": "2026-12-05T11:17:01+00:00",
    "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "The State of Cybersecurity in the Age of AI",
-   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-   "published_utc": "2026-12-05T11:16:48+00:00",
-   "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
    "categories": []
   },
   {
