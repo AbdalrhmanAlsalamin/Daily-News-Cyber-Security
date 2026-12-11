@@ -11,11 +11,47 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 11 Dec 2026 17:01:13 GMT</pubDate>
+        <pubDate>Fri, 11 Dec 2026 17:58:36 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Unpatched critical orjson Python library flaws allow code execution</title>
+        <link>https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/</link>
+        <pubDate>Fri, 11 Dec 2026 12:48:35 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/</guid>
+        <description><![CDATA[Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]]]></description>
+ </item>
+
+ <item>
+        <title>FL Studio tells users 'please update' to fix code execution flaw</title>
+        <link>https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/</link>
+        <pubDate>Fri, 11 Dec 2026 12:30:58 -0500</pubDate>
+        <dc:creator>Ax Sharma</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/</guid>
+        <description><![CDATA[Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Police seize Chaos ransomware sites, confirm link to BlackSuit</title>
+        <link>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</link>
+        <pubDate>Fri, 11 Dec 2026 12:09:20 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</guid>
+        <description><![CDATA[In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]]]></description>
+ </item>
+
  <item>
         <title>Telecom is a Production System: Closing the Enterprise Security Blind Spot</title>
         <link>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</link>
@@ -160,44 +196,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/</guid>
         <description><![CDATA[Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]]]></description>
- </item>
-
- <item>
-        <title>Nestlé confirms cyberattack impacting customer, partner data</title>
-        <link>https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</link>
-        <pubDate>Thu, 10 Dec 2026 09:04:41 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/</guid>
-        <description><![CDATA[Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]]]></description>
- </item>
-
- <item>
-        <title>ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
-        <link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
-        <pubDate>Thu, 10 Dec 2026 07:15:11 -0500</pubDate>
-        <dc:creator>Mayank Parmar</dc:creator>
-        
-        <category><![CDATA[Artificial Intelligence]]></category>
-
-        <category><![CDATA[Software]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</guid>
-        <description><![CDATA[ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]]]></description>
- </item>
-
- <item>
-        <title>Microsoft fixes printing issues triggered by security updates</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</link>
-        <pubDate>Thu, 10 Dec 2026 05:52:26 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</guid>
-        <description><![CDATA[Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]]]></description>
  </item>
 
 </channel>

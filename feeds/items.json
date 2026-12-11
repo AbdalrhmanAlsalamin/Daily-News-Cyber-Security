@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T16:01:51+00:00",
+ "fetched_utc": "2026-12-11T18:01:34+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,44 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "published_utc": "2026-12-11T17:48:35+00:00",
+   "description": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published_utc": "2026-12-11T17:30:58+00:00",
+   "description": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "published_utc": "2026-12-11T17:09:20+00:00",
+   "description": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published_utc": "2026-12-11T16:41:37+00:00",
+   "description": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
@@ -448,33 +486,12 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Nestlé confirms cyberattack impacting customer, partner data",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "published_utc": "2026-12-10T14:04:41+00:00",
-   "description": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
    "published_utc": "2026-12-10T14:00:57+00:00",
    "description": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-   "published_utc": "2026-12-10T12:15:11+00:00",
-   "description": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-   "categories": [
-    "Artificial Intelligence",
-    "Software"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -491,16 +508,6 @@
    "published_utc": "2026-12-10T11:19:29+00:00",
    "description": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "published_utc": "2026-12-10T10:52:26+00:00",
-   "description": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-   "categories": [
-    "Microsoft"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -900,14 +907,6 @@
    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
    "published_utc": "2026-12-07T06:16:21+00:00",
    "description": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "published_utc": "2026-12-07T05:42:14+00:00",
-   "description": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
    "categories": []
   },
   {
