@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T21:01:39+00:00",
+ "fetched_utc": "2026-12-11T22:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "published_utc": "2026-12-11T21:13:30+00:00",
+   "description": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
@@ -1169,14 +1177,6 @@
    "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
    "published_utc": "2026-11-25T15:48:04+00:00",
    "description": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "It's a Bot World. We're Just Living in It",
-   "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-   "published_utc": "2026-11-25T15:20:27+00:00",
-   "description": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
    "categories": []
   },
   {

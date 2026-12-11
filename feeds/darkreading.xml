@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[International Police Take Down Chaos Ransomware, Arrest 4]]></title>
+            <link><![CDATA[https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4]]></link>
+                        <description><![CDATA[It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.]]></description>
+                                                        <pubDate>Fri, 11 Dec 2026 21:13:30 GMT</pubDate>
+                                                                <dc:creator>Nate Nelson</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Handcuffs-Devonyu-Getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys]]></title>
             <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys]]></link>
                         <description><![CDATA[The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Gorodenkoff-developer-coding-shutterstock.png</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[It's a Bot World. We're Just Living in It]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/bot-world-just-living]]></link>
-                        <description><![CDATA[Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.]]></description>
-                                                        <pubDate>Wed, 25 Nov 2026 15:20:27 GMT</pubDate>
-                                                                <dc:creator>Arielle Waldman</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/bot-world-just-living]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Bots-MASTER-Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
