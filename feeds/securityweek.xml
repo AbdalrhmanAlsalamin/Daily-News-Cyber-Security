@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 11 Dec 2026 12:15:34 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 13:32:54 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>GitHub Confirms Customer Data Stolen in May Cyberattack</title>
+		<link>https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 13:32:50 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[GitHub]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51403</guid>
+
+					<description><![CDATA[<p>A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.</p>
+<p>The post <a href="https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/">GitHub Confirms Customer Data Stolen in May Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Authorities Dismantle Chaos Ransomware Infrastructure</title>
 		<link>https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/</link>
 		
@@ -97,6 +115,7 @@
 		<category><![CDATA[Vulnerabilities]]></category>
 		<category><![CDATA[cloud security]]></category>
 		<category><![CDATA[Etherscape]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Intel]]></category>
 		<category><![CDATA[VM]]></category>
 		<category><![CDATA[VM escape]]></category>
@@ -205,24 +224,6 @@
 
 					<description><![CDATA[<p>The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.</p>
 <p>The post <a href="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/">Nestle Confirms Hackers Accessed Employee and Consumer Data</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says</title>
-		<link>https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 12:29:25 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[cyberattack]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51370</guid>
-
-					<description><![CDATA[<p>The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.</p>
-<p>The post <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/">AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

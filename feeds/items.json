@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T13:01:42+00:00",
+ "fetched_utc": "2026-12-11T14:01:45+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,60 @@
  },
  "items": [
   {
+   "source": "The Hacker News",
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "published_utc": "2026-12-11T13:37:18+00:00",
+   "description": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+   "published_utc": "2026-12-11T13:32:50+00:00",
+   "description": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "GitHub"
+   ]
+  },
+  {
+   "source": "Krebs on Security",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "published_utc": "2026-12-11T13:07:34+00:00",
+   "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
+   "categories": [
+    "A Little Sunshine",
+    "Breadcrumbs",
+    "Latest Warnings",
+    "Ne'er-Do-Well News",
+    "Russia's War on Ukraine",
+    "Web Fraud 2.0",
+    "Certa Payments",
+    "Cryptomus",
+    "DomainTools.com",
+    "Enigmoss",
+    "Eranet International Ltd",
+    "Global Domain Group LLC",
+    "Heleket",
+    "Richard Sanders",
+    "Tavrion",
+    "TRM Labs",
+    "Xeltox Enterprises"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+   "published_utc": "2026-12-11T12:40:00+00:00",
+   "description": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera",
+   "categories": []
+  },
+  {
    "source": "SecurityWeek",
    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
    "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
@@ -38,6 +92,14 @@
     "Germany",
     "law enforcement"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "published_utc": "2026-12-11T12:00:03+00:00",
+   "description": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -96,6 +158,7 @@
     "Vulnerabilities",
     "cloud security",
     "Etherscape",
+    "Featured",
     "Intel",
     "VM",
     "VM escape"
@@ -399,18 +462,6 @@
     "data breach",
     "Nestle",
     "Ransomware"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-   "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-   "published_utc": "2026-12-10T12:29:25+00:00",
-   "description": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .",
-   "categories": [
-    "Government",
-    "AI",
-    "cyberattack"
    ]
   },
   {
@@ -869,30 +920,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "published_utc": "2026-12-05T18:12:30+00:00",
-   "description": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "published_utc": "2026-12-05T17:28:53+00:00",
-   "description": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "published_utc": "2026-12-05T11:17:01+00:00",
-   "description": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
    "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
@@ -1328,46 +1355,6 @@
     "PHP vulnerability",
     "Wiz",
     "wordpress"
-   ]
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-   "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-   "published_utc": "2026-10-19T13:48:56+00:00",
-   "description": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources close to the investigation say one of the executives in the United States even helped ShinyHunters operate a website that pressured victims into paying a ransom.",
-   "categories": [
-    "A Little Sunshine",
-    "Breadcrumbs",
-    "Data Breaches",
-    "Ne'er-Do-Well News",
-    "Ransomware",
-    "The Coming Storm",
-    "Angelo Martino",
-    "Aon Cyber Solutions Group",
-    "Apros Group",
-    "Bill Siegel",
-    "Coveware",
-    "CyberAcuView",
-    "CyberSteward",
-    "Cypfer",
-    "Cytelligence",
-    "Daniel Tobok",
-    "Dharma ransomware",
-    "Edward Dubrovsky",
-    "fbi",
-    "ghostbyte",
-    "Intuitive Surgical",
-    "Mark Camillo",
-    "Matthew Lane",
-    "MonsterCloud",
-    "Pepijn van der Stap",
-    "PowerSchool",
-    "ShinyHunters",
-    "Shinywire",
-    "The Globe and Mail",
-    "Unit 221B",
-    "Zohar Pinhasi"
    ]
   }
  ]
