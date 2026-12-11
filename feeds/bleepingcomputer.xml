@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 11 Dec 2026 15:01:09 GMT</pubDate>
+        <pubDate>Fri, 11 Dec 2026 16:01:11 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Telecom is a Production System: Closing the Enterprise Security Blind Spot</title>
+        <link>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</link>
+        <pubDate>Fri, 11 Dec 2026 10:01:11 -0500</pubDate>
+        <dc:creator>Sponsored by Cape</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</guid>
+        <description><![CDATA[Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]]]></description>
+ </item>
+
  <item>
         <title>GitHub says hackers breached 4,300 internal repos in May incident</title>
         <link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
@@ -186,18 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</guid>
         <description><![CDATA[Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]]]></description>
- </item>
-
- <item>
-        <title>Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</link>
-        <pubDate>Thu, 10 Dec 2026 04:44:22 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</guid>
-        <description><![CDATA[Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]]]></description>
  </item>
 
 </channel>

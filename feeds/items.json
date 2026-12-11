@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T15:01:52+00:00",
+ "fetched_utc": "2026-12-11T16:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,27 @@
  "items": [
   {
    "source": "SecurityWeek",
+   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "published_utc": "2026-12-11T15:25:18+00:00",
+   "description": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "In Other News"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "published_utc": "2026-12-11T15:01:11+00:00",
+   "description": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
    "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
    "published_utc": "2026-12-11T14:15:00+00:00",
@@ -43,6 +64,7 @@
    "description": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
    "categories": [
     "Data Protection",
+    "IBM",
     "Quantum"
    ]
   },
@@ -426,20 +448,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-   "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-   "published_utc": "2026-12-10T15:31:31+00:00",
-   "description": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    ".NET",
-    "exploited",
-    "NemesIIS",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Nestlé confirms cyberattack impacting customer, partner data",
    "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
@@ -501,16 +509,6 @@
    "published_utc": "2026-12-10T10:45:54+00:00",
    "description": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "published_utc": "2026-12-10T09:44:22+00:00",
-   "description": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
