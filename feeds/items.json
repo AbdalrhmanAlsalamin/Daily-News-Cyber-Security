@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T12:01:48+00:00",
+ "fetched_utc": "2026-12-11T13:01:42+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+   "published_utc": "2026-12-11T12:15:28+00:00",
+   "description": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+   "categories": [
+    "Cybercrime",
+    "Ransomware",
+    "Tracking & Law Enforcement",
+    "Chaos",
+    "disrupted",
+    "Germany",
+    "law enforcement"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Avant Data Breach Impacts Close to 11 Million People",
@@ -406,23 +422,6 @@
    "categories": [
     "Artificial Intelligence",
     "Software"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-   "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-   "published_utc": "2026-12-10T12:14:25+00:00",
-   "description": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
-   "categories": [
-    "ICS/OT",
-    "Malware & Threats",
-    "Featured",
-    "ICS",
-    "ICS malware",
-    "malware",
-    "OT",
-    "Turntag"
    ]
   },
   {

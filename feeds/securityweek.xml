@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 11 Dec 2026 11:58:05 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 12:15:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Authorities Dismantle Chaos Ransomware Infrastructure</title>
+		<link>https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 12:15:28 +0000</pubDate>
+				<category><![CDATA[Cybercrime]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<category><![CDATA[Tracking & Law Enforcement]]></category>
+		<category><![CDATA[Chaos]]></category>
+		<category><![CDATA[disrupted]]></category>
+		<category><![CDATA[Germany]]></category>
+		<category><![CDATA[law enforcement]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51400</guid>
+
+					<description><![CDATA[<p>Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine.</p>
+<p>The post <a href="https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/">Authorities Dismantle Chaos Ransomware Infrastructure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Avant Data Breach Impacts Close to 11 Million People</title>
 		<link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
 		
@@ -201,29 +223,6 @@
 
 					<description><![CDATA[<p>The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.</p>
 <p>The post <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/">AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs</title>
-		<link>https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 12:14:25 +0000</pubDate>
-				<category><![CDATA[ICS/OT]]></category>
-		<category><![CDATA[Malware & Threats]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[ICS]]></category>
-		<category><![CDATA[ICS malware]]></category>
-		<category><![CDATA[malware]]></category>
-		<category><![CDATA[OT]]></category>
-		<category><![CDATA[Turntag]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51367</guid>
-
-					<description><![CDATA[<p>The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.</p>
-<p>The post <a href="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
