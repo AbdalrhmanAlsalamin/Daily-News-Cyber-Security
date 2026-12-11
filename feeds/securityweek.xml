@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 11 Dec 2026 10:42:18 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 11:58:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Avant Data Breach Impacts Close to 11 Million People</title>
+		<link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 11:54:55 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Avant]]></category>
+		<category><![CDATA[data breach]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51394</guid>
+
+					<description><![CDATA[<p>With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.</p>
+<p>The post <a href="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/">Avant Data Breach Impacts Close to 11 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability</title>
 		<link>https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/</link>
 		
@@ -206,25 +224,6 @@
 
 					<description><![CDATA[<p>The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.</p>
 <p>The post <a href="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Fortinet Warns of Exploited FortiManager Vulnerability</title>
-		<link>https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 11:32:54 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Fortinet]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51365</guid>
-
-					<description><![CDATA[<p>Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.</p>
-<p>The post <a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/">Fortinet Warns of Exploited FortiManager Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

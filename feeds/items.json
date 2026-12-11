@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T11:01:56+00:00",
+ "fetched_utc": "2026-12-11T12:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,18 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "published_utc": "2026-12-11T11:54:55+00:00",
+   "description": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Avant",
+    "data breach"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -411,19 +423,6 @@
     "malware",
     "OT",
     "Turntag"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-   "published_utc": "2026-12-10T11:32:54+00:00",
-   "description": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Fortinet",
-    "vulnerability"
    ]
   },
   {
