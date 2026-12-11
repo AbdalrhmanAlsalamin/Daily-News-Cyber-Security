@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T19:01:38+00:00",
+ "fetched_utc": "2026-12-11T20:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,11 +24,30 @@
  },
  "items": [
   {
+   "source": "BleepingComputer",
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "published_utc": "2026-12-11T19:28:28+00:00",
+   "description": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+   "categories": [
+    "Technology",
+    "Security"
+   ]
+  },
+  {
    "source": "Dark Reading",
    "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
    "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
    "published_utc": "2026-12-11T18:26:41+00:00",
    "description": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+   "published_utc": "2026-12-11T18:24:17+00:00",
+   "description": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
    "categories": []
   },
   {
@@ -467,16 +486,6 @@
    "published_utc": "2026-12-10T17:43:18+00:00",
    "description": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-   "published_utc": "2026-12-10T17:28:06+00:00",
-   "description": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1168,14 +1177,6 @@
    "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
    "published_utc": "2026-11-25T15:20:27+00:00",
    "description": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots'",
-   "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-   "published_utc": "2026-11-25T15:00:00+00:00",
-   "description": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
    "categories": []
   },
   {

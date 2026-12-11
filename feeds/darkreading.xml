@@ -23,6 +23,18 @@
                     <media:title type="html">keys-Cavan_Images-Getty-1202277730.jpg</media:title>
                 </media:content>
                                     </item>        <item>
+            <title><![CDATA[GitHub Tightens Security For Development Workflows, But Threats Persist]]></title>
+            <link><![CDATA[https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist]]></link>
+                        <description><![CDATA[Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.]]></description>
+                                                        <pubDate>Fri, 11 Dec 2026 18:24:17 GMT</pubDate>
+                                                                <dc:creator>Robert Lemos</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">software-workflow-dark-Chaosamran_Studio-shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Researchers Trick Offensive AI Agents Into Playing Video Games]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games]]></link>
                         <description><![CDATA[The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Bots-MASTER-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots']]></title>
-            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide]]></link>
-                        <description><![CDATA[Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.]]></description>
-                                                        <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
-                                                                <dc:creator>Dark Reading Editorial Team</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">dark-reading-confidential-logo-sq.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
