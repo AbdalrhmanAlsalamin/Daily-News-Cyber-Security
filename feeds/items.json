@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-11T18:01:34+00:00",
+ "fetched_utc": "2026-12-11T19:01:38+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,25 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+   "published_utc": "2026-12-11T18:26:41+00:00",
+   "description": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "published_utc": "2026-12-11T18:20:25+00:00",
+   "description": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "categories": [
+    "Security",
+    "Government"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Unpatched critical orjson Python library flaws allow code execution",
@@ -455,16 +474,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
    "published_utc": "2026-12-10T17:28:06+00:00",
    "description": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "published_utc": "2026-12-10T17:14:11+00:00",
-   "description": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
    "categories": [
     "Security"
    ]
@@ -1167,14 +1176,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
    "published_utc": "2026-11-25T15:00:00+00:00",
    "description": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "AI Is Exposing Problems Security Has Lived With for Years",
-   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "published_utc": "2026-11-25T14:06:06+00:00",
-   "description": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
    "categories": []
   },
   {

@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys]]></title>
+            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys]]></link>
+                        <description><![CDATA[The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.]]></description>
+                                                        <pubDate>Fri, 11 Dec 2026 18:26:41 GMT</pubDate>
+                                                                <dc:creator>Rob Wright</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1552860f23981290/6b1c340a5d1fbe8010634876/keys-Cavan_Images-Getty-1202277730.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1552860f23981290/6b1c340a5d1fbe8010634876/keys-Cavan_Images-Getty-1202277730.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">keys-Cavan_Images-Getty-1202277730.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Researchers Trick Offensive AI Agents Into Playing Video Games]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games]]></link>
                         <description><![CDATA[The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">dark-reading-confidential-logo-sq.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[AI Is Exposing Problems Security Has Lived With for Years]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years]]></link>
-                        <description><![CDATA[At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.]]></description>
-                                                        <pubDate>Wed, 25 Nov 2026 14:06:06 GMT</pubDate>
-                                                                <dc:creator>Tom Findling</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7c4a998794182807/69cdf0ad19dc583a4e26ec0f/conference1800_sebastien_bonaime_alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">conference1800_sebastien_bonaime_alamy.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
