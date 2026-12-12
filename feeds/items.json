@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-12T11:59:37+00:00",
+ "fetched_utc": "2026-12-12T14:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published_utc": "2026-12-12T11:48:35+00:00",
+   "description": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -929,14 +937,6 @@
    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
    "published_utc": "2026-12-07T13:44:30+00:00",
    "description": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "published_utc": "2026-12-07T12:56:26+00:00",
-   "description": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
    "categories": []
   },
   {
