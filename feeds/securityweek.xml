@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 11 Dec 2026 15:53:01 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 10:08:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
+		<link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 10:06:50 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[bug bounty program]]></category>
+		<category><![CDATA[GitHub]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51421</guid>
+
+					<description><![CDATA[<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p>
+<p>The post <a href="https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</title>
 		<link>https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/</link>
 		
@@ -88,6 +108,7 @@
 		<pubDate>Fri, 11 Dec 2026 13:32:50 +0000</pubDate>
 				<category><![CDATA[Data Breaches]]></category>
 		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[GitHub]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51403</guid>
 
@@ -146,6 +167,7 @@
 		<pubDate>Fri, 11 Dec 2026 10:42:05 +0000</pubDate>
 				<category><![CDATA[Vulnerabilities]]></category>
 		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Palo Alto Networks]]></category>
 		<category><![CDATA[PAN-OS]]></category>
 		<category><![CDATA[vulnerability]]></category>
@@ -197,24 +219,6 @@
 
 					<description><![CDATA[<p>There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.</p>
 <p>The post <a href="https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/">Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</title>
-		<link>https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 08:15:39 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[FBI]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51386</guid>
-
-					<description><![CDATA[<p>The information of White House personnel, federal judges and congressional staff was compromised.</p>
-<p>The post <a href="https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/">Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
