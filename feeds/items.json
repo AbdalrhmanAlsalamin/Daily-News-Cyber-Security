@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-12T15:01:52+00:00",
+ "fetched_utc": "2026-12-12T16:01:38+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "published_utc": "2026-12-12T15:16:54+00:00",
+   "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence",
+    "Cloud",
+    "Gaming"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
@@ -471,16 +484,6 @@
    "published_utc": "2026-12-10T21:43:49+00:00",
    "description": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "published_utc": "2026-12-10T21:38:10+00:00",
-   "description": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
