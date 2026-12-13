@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-13T16:01:37+00:00",
+ "fetched_utc": "2026-12-13T17:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -964,7 +964,7 @@
    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
    "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
    "published_utc": "2026-12-04T18:15:04+00:00",
-   "description": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "description": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
    "categories": []
   },
   {
