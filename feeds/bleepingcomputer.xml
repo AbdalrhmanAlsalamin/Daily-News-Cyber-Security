@@ -11,11 +11,27 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Sun, 13 Dec 2026 14:54:58 GMT</pubDate>
+        <pubDate>Sun, 13 Dec 2026 15:55:00 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2</title>
+        <link>https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/</link>
+        <pubDate>Sun, 13 Dec 2026 10:26:13 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Legal]]></category>
+
+        <category><![CDATA[Technology]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/</guid>
+        <description><![CDATA[Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]]]></description>
+ </item>
+
  <item>
         <title>EVE Online data breach exposes players' real-world identities</title>
         <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
@@ -192,18 +208,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/</guid>
         <description><![CDATA[Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]]]></description>
- </item>
-
- <item>
-        <title>Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
-        <link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</link>
-        <pubDate>Thu, 10 Dec 2026 18:15:51 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</guid>
-        <description><![CDATA[An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]]]></description>
  </item>
 
 </channel>

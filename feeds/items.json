@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-13T07:02:07+00:00",
+ "fetched_utc": "2026-12-13T16:01:37+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,18 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "published_utc": "2026-12-13T15:26:13+00:00",
+   "description": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "categories": [
+    "Security",
+    "Legal",
+    "Technology"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -474,16 +486,6 @@
    "published_utc": "2026-12-11T05:03:54+00:00",
    "description": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "published_utc": "2026-12-10T23:15:51+00:00",
-   "description": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
