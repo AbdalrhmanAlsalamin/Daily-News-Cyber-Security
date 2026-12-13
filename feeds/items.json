@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-13T17:01:41+00:00",
+ "fetched_utc": "2026-12-13T18:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -164,7 +164,7 @@
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "published_utc": "2026-12-11T18:24:17+00:00",
-   "description": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "description": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "categories": []
   },
   {
