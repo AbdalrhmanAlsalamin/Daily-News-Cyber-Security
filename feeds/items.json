@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-13T18:01:44+00:00",
+ "fetched_utc": "2026-12-13T19:01:40+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -1101,10 +1101,10 @@
   },
   {
    "source": "Dark Reading",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
    "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
    "published_utc": "2026-12-01T21:09:18+00:00",
-   "description": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "description": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "categories": []
   },
   {
