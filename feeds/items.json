@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T16:01:48+00:00",
+ "fetched_utc": "2026-12-14T17:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "published_utc": "2026-12-14T16:36:17+00:00",
+   "description": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
@@ -187,6 +197,18 @@
     "Featured",
     "NemesIIS",
     "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+   "published_utc": "2026-12-14T11:00:00+00:00",
+   "description": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
+   "categories": [
+    "Nation-State",
+    "Russia",
+    "UK"
    ]
   },
   {
@@ -359,20 +381,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-   "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-   "published_utc": "2026-12-12T10:06:50+00:00",
-   "description": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Vulnerabilities",
-    "AI",
-    "bug bounty program",
-    "GitHub"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
@@ -442,16 +450,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
    "published_utc": "2026-12-11T17:48:35+00:00",
    "description": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "published_utc": "2026-12-11T17:30:58+00:00",
-   "description": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
    "categories": [
     "Security"
    ]

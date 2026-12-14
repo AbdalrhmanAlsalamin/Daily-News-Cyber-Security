@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 14 Dec 2026 14:27:15 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 16:04:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -164,6 +164,24 @@
 		
 			</item>
 		<item>
+		<title>British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</title>
+		<link>https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Nation-State]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51469</guid>
+
+					<description><![CDATA[<p>The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.</p>
+<p>The post <a href="https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/">British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
 		<link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
 		
@@ -202,26 +220,6 @@
 
 					<description><![CDATA[<p>A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines.</p>
 <p>The post <a href="https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/">Five European Airlines Disclose Customer Data Breaches</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
-		<link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Sat, 12 Dec 2026 10:06:50 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[bug bounty program]]></category>
-		<category><![CDATA[GitHub]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51421</guid>
-
-					<description><![CDATA[<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p>
-<p>The post <a href="https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
