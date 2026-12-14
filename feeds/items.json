@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T14:01:59+00:00",
+ "fetched_utc": "2026-12-14T15:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,45 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "published_utc": "2026-12-14T14:27:10+00:00",
+   "description": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+   "categories": [
+    "Cybercrime",
+    "Tracking & Law Enforcement",
+    "arrested",
+    "cybercrime",
+    "law enfrocement",
+    "Morocco",
+    "Ransomware"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "published_utc": "2026-12-14T14:20:20+00:00",
+   "description": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "healthcare",
+    "RadNet"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "published_utc": "2026-12-14T14:04:56+00:00",
+   "description": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
@@ -416,39 +455,6 @@
    "published_utc": "2026-12-11T16:41:37+00:00",
    "description": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-   "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-   "published_utc": "2026-12-11T15:25:18+00:00",
-   "description": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "In Other News"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "published_utc": "2026-12-11T15:01:11+00:00",
-   "description": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-   "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-   "published_utc": "2026-12-11T14:15:00+00:00",
-   "description": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
-   "categories": [
-    "CISO Strategy",
-    "Risk Management",
-    "risk management"
-   ]
   },
   {
    "source": "The Hacker News",
