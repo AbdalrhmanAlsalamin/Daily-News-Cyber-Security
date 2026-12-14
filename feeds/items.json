@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T09:11:29+00:00",
+ "fetched_utc": "2026-12-14T10:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,20 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "published_utc": "2026-12-14T09:26:25+00:00",
+   "description": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Government",
+    "AI",
+    "Donald Trump",
+    "Government Policy"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Five European Airlines Disclose Customer Data Breaches",
@@ -429,23 +443,6 @@
    "description": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "published_utc": "2026-12-11T09:33:14+00:00",
-   "description": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
-   "categories": [
-    "Cloud Security",
-    "Vulnerabilities",
-    "cloud security",
-    "Etherscape",
-    "Featured",
-    "Intel",
-    "VM",
-    "VM escape"
    ]
   },
   {
