@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 14 Dec 2026 11:00:09 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 11:53:24 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Microsoft says December security updates may fail on some PCs</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</link>
+        <pubDate>Mon, 14 Dec 2026 06:46:23 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</guid>
+        <description><![CDATA[Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]]]></description>
+ </item>
+
  <item>
         <title>Deloitte discloses data breach affecting employee payroll info</title>
         <link>https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/</link>
@@ -196,18 +208,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</guid>
         <description><![CDATA[In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]]]></description>
- </item>
-
- <item>
-        <title>F5 warns of BIG-IP APM, AI security zero-days exploited in attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
-        <pubDate>Fri, 11 Dec 2026 04:34:17 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</guid>
-        <description><![CDATA[F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]]]></description>
  </item>
 
 </channel>

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T11:02:07+00:00",
+ "fetched_utc": "2026-12-14T12:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,38 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "published_utc": "2026-12-14T11:46:23+00:00",
+   "description": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "published_utc": "2026-12-14T11:03:06+00:00",
+   "description": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Featured",
+    "NemesIIS",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "published_utc": "2026-12-14T10:59:08+00:00",
+   "description": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Deloitte discloses data breach affecting employee payroll info",
@@ -248,7 +280,7 @@
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "published_utc": "2026-12-11T18:24:17+00:00",
-   "description": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+   "description": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
    "categories": []
   },
   {
@@ -442,31 +474,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
    "published_utc": "2026-12-11T10:58:58+00:00",
    "description": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-   "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-   "published_utc": "2026-12-11T10:42:05+00:00",
-   "description": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "Palo Alto Networks",
-    "PAN-OS",
-    "vulnerability"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "published_utc": "2026-12-11T09:34:17+00:00",
-   "description": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
    "categories": [
     "Security"
    ]
@@ -901,14 +908,6 @@
    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
    "published_utc": "2026-12-08T10:49:13+00:00",
    "description": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-   "published_utc": "2026-12-08T08:48:17+00:00",
-   "description": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
    "categories": []
   },
   {
