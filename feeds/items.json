@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T18:01:47+00:00",
+ "fetched_utc": "2026-12-14T19:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -36,7 +36,7 @@
    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
    "published_utc": "2026-12-14T16:52:05+00:00",
-   "description": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of an individual in Romania in connection with operating a bulletproof hosting provider for",
+   "description": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
    "categories": []
   },
   {
@@ -454,7 +454,7 @@
    "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "published_utc": "2026-12-11T18:24:17+00:00",
-   "description": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "description": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "categories": []
   },
   {
