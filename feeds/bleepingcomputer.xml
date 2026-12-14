@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 14 Dec 2026 19:52:24 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 20:59:51 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Official Windows Mailbird installer compromised to push malware</title>
+        <link>https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/</link>
+        <pubDate>Mon, 14 Dec 2026 15:59:49 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/</guid>
+        <description><![CDATA[An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]]]></description>
+ </item>
+
  <item>
         <title>Critical Python fastcore flaw unpatched 5 months after disclosure</title>
         <link>https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/</link>
@@ -194,20 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</guid>
         <description><![CDATA[Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]]]></description>
- </item>
-
- <item>
-        <title>Czech government shuts down IT systems to contain cyberattack</title>
-        <link>https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</link>
-        <pubDate>Fri, 11 Dec 2026 13:20:25 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Government]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</guid>
-        <description><![CDATA[The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]]]></description>
  </item>
 
 </channel>

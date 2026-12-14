@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T20:01:39+00:00",
+ "fetched_utc": "2026-12-14T21:01:39+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "published_utc": "2026-12-14T20:59:49+00:00",
+   "description": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
@@ -466,17 +476,6 @@
    "published_utc": "2026-12-11T18:24:17+00:00",
    "description": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "published_utc": "2026-12-11T18:20:25+00:00",
-   "description": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-   "categories": [
-    "Security",
-    "Government"
-   ]
   },
   {
    "source": "The Hacker News",
