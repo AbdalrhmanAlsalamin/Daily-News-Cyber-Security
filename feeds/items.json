@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T09:01:58+00:00",
+ "fetched_utc": "2026-12-14T09:11:29+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "published_utc": "2026-12-14T09:02:47+00:00",
+   "description": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "airline",
+    "data breach",
+    "Featured",
+    "Jet2",
+    "LOT",
+    "Ryanair",
+    "Virgin Atlantic",
+    "Wizz Air"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
@@ -437,21 +455,6 @@
    "published_utc": "2026-12-11T09:19:37+00:00",
    "description": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "published_utc": "2026-12-11T08:56:38+00:00",
-   "description": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "IIS",
-    "vulnerability",
-    "Zero-Day"
-   ]
   },
   {
    "source": "BleepingComputer",
