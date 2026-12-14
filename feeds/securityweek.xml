@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 14 Dec 2026 12:53:50 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 13:31:46 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Critical Vite Vulnerability Exploited Before CVE Publication</title>
+		<link>https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 13:30:05 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Vite]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51462</guid>
+
+					<description><![CDATA[<p>Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.</p>
+<p>The post <a href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/">Critical Vite Vulnerability Exploited Before CVE Publication</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks</title>
 		<link>https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</link>
 		
@@ -73,6 +92,7 @@
 				<category><![CDATA[Data Breaches]]></category>
 		<category><![CDATA[data breach]]></category>
 		<category><![CDATA[Deloitte]]></category>
+		<category><![CDATA[Featured]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51455</guid>
 
 					<description><![CDATA[<p>In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.</p>
@@ -196,24 +216,6 @@
 
 					<description><![CDATA[<p>Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover.</p>
 <p>The post <a href="https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/">Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption</title>
-		<link>https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
-				<category><![CDATA[Data Protection]]></category>
-		<category><![CDATA[IBM]]></category>
-		<category><![CDATA[Quantum]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51405</guid>
-
-					<description><![CDATA[<p>Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure.</p>
-<p>The post <a href="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/">IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
