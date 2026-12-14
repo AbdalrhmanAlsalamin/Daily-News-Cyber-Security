@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T17:01:51+00:00",
+ "fetched_utc": "2026-12-14T18:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,22 @@
  },
  "items": [
   {
+   "source": "The Hacker News",
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "published_utc": "2026-12-14T17:01:55+00:00",
+   "description": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "published_utc": "2026-12-14T16:52:05+00:00",
+   "description": "An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of an individual in Romania in connection with operating a bulletproof hosting provider for",
+   "categories": []
+  },
+  {
    "source": "BleepingComputer",
    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
@@ -32,6 +48,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "published_utc": "2026-12-14T15:37:39+00:00",
+   "description": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+   "categories": []
   },
   {
    "source": "Dark Reading",
@@ -427,7 +451,7 @@
   },
   {
    "source": "Dark Reading",
-   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "published_utc": "2026-12-11T18:24:17+00:00",
    "description": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
@@ -889,35 +913,11 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "published_utc": "2026-12-08T16:41:03+00:00",
-   "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
    "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
    "published_utc": "2026-12-08T15:35:21+00:00",
    "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "published_utc": "2026-12-08T13:31:48+00:00",
-   "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "published_utc": "2026-12-08T12:50:20+00:00",
-   "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
    "categories": []
   },
   {
