@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T10:01:48+00:00",
+ "fetched_utc": "2026-12-14T11:02:07+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,32 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "published_utc": "2026-12-14T10:40:07+00:00",
+   "description": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "published_utc": "2026-12-14T10:03:00+00:00",
+   "description": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "published_utc": "2026-12-14T09:28:23+00:00",
+   "description": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
@@ -70,7 +96,7 @@
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
    "published_utc": "2026-12-14T07:57:25+00:00",
-   "description": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+   "description": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
    "categories": []
   },
   {
@@ -452,16 +478,6 @@
    "published_utc": "2026-12-11T09:19:37+00:00",
    "description": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "published_utc": "2026-12-11T08:23:15+00:00",
-   "description": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-   "categories": [
-    "Microsoft"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -893,22 +909,6 @@
    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
    "published_utc": "2026-12-08T08:48:17+00:00",
    "description": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-   "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-   "published_utc": "2026-12-08T07:44:42+00:00",
-   "description": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "published_utc": "2026-12-08T06:10:57+00:00",
-   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
    "categories": []
   },
   {
