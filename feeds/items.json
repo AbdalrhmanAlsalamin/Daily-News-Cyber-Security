@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T12:01:47+00:00",
+ "fetched_utc": "2026-12-14T13:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,43 @@
  },
  "items": [
   {
+   "source": "SecurityWeek",
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "published_utc": "2026-12-14T12:53:15+00:00",
+   "description": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
+   "categories": [
+    "Government",
+    "cyberattack",
+    "Social Security Administration"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "published_utc": "2026-12-14T12:19:01+00:00",
+   "description": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "healthcare",
+    "MedCom"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "published_utc": "2026-12-14T12:06:52+00:00",
+   "description": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Deloitte"
+   ]
+  },
+  {
    "source": "BleepingComputer",
    "title": "Microsoft says December security updates may fail on some PCs",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
@@ -32,6 +69,14 @@
    "categories": [
     "Microsoft"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "published_utc": "2026-12-14T11:40:03+00:00",
+   "description": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -243,7 +288,7 @@
    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
    "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
    "published_utc": "2026-12-11T21:13:30+00:00",
-   "description": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "description": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
    "categories": []
   },
   {
@@ -280,7 +325,7 @@
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "published_utc": "2026-12-11T18:24:17+00:00",
-   "description": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "description": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
    "categories": []
   },
   {
@@ -386,19 +431,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-   "published_utc": "2026-12-11T13:32:50+00:00",
-   "description": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Featured",
-    "GitHub"
-   ]
-  },
-  {
    "source": "Krebs on Security",
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -433,40 +465,12 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-   "published_utc": "2026-12-11T12:15:28+00:00",
-   "description": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
-   "categories": [
-    "Cybercrime",
-    "Ransomware",
-    "Tracking & Law Enforcement",
-    "Chaos",
-    "disrupted",
-    "Germany",
-    "law enforcement"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
    "published_utc": "2026-12-11T12:00:03+00:00",
    "description": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "published_utc": "2026-12-11T11:54:55+00:00",
-   "description": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Avant",
-    "data breach"
-   ]
   },
   {
    "source": "BleepingComputer",
@@ -900,14 +904,6 @@
    "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
    "published_utc": "2026-12-08T11:20:18+00:00",
    "description": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "published_utc": "2026-12-08T10:49:13+00:00",
-   "description": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
    "categories": []
   },
   {
