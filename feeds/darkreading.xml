@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Shai-Hulud Returns, This Time Targeting AI Agents]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents]]></link>
+                        <description><![CDATA[A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.]]></description>
+                                                        <pubDate>Mon, 14 Dec 2026 15:33:19 GMT</pubDate>
+                                                                <dc:creator>Elizabeth Montalbano</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt14f65fa6bf048101/6b1fdf0923e0eaa4f2047740/AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt14f65fa6bf048101/6b1fdf0923e0eaa4f2047740/AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[International Police Take Down Chaos Ransomware, Arrest 4]]></title>
             <link><![CDATA[https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4]]></link>
                         <description><![CDATA[It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt08316e419aab95b8/6b071dfb870042f8e04904af/cyprus-tunart-GettyImages-961759390.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">cyprus-tunart-GettyImages-961759390.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Attackers Target .NET Developers With Poisoned Job Assessments]]></title>
-            <link><![CDATA[https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments]]></link>
-                        <description><![CDATA[Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.]]></description>
-                                                        <pubDate>Wed, 25 Nov 2026 15:48:04 GMT</pubDate>
-                                                                <dc:creator>Elizabeth Montalbano</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Gorodenkoff-developer-coding-shutterstock.png</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
