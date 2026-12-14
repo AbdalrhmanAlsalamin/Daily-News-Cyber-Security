@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 14 Dec 2026 20:59:51 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 21:56:56 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Hackers poison Popup Maker plugin feed to backdoor WordPress websites</title>
+        <link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
+        <pubDate>Mon, 14 Dec 2026 16:56:54 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</guid>
+        <description><![CDATA[Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]]]></description>
+ </item>
+
  <item>
         <title>Official Windows Mailbird installer compromised to push malware</title>
         <link>https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/</link>
@@ -192,20 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/</guid>
         <description><![CDATA[Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]]]></description>
- </item>
-
- <item>
-        <title>Logitech Harmony cloud outage leaves TV remotes unusable for days</title>
-        <link>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</link>
-        <pubDate>Fri, 11 Dec 2026 14:28:28 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Technology]]></category>
-
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</guid>
-        <description><![CDATA[Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]]]></description>
  </item>
 
 </channel>

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-14T21:01:39+00:00",
+ "fetched_utc": "2026-12-14T22:04:07+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,16 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "published_utc": "2026-12-14T21:56:54+00:00",
+   "description": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
    "title": "Official Windows Mailbird installer compromised to push malware",
    "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
    "published_utc": "2026-12-14T20:59:49+00:00",
@@ -32,6 +42,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+   "published_utc": "2026-12-14T20:49:59+00:00",
+   "description": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -447,17 +465,6 @@
    "published_utc": "2026-12-11T20:16:48+00:00",
    "description": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
    "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "published_utc": "2026-12-11T19:28:28+00:00",
-   "description": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-   "categories": [
-    "Technology",
     "Security"
    ]
   },
@@ -1177,14 +1184,6 @@
    "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "published_utc": "2026-11-27T15:27:20+00:00",
    "description": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-   "published_utc": "2026-11-26T08:00:00+00:00",
-   "description": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
    "categories": []
   },
   {
