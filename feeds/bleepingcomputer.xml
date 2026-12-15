@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 15 Dec 2026 08:55:32 GMT</pubDate>
+        <pubDate>Tue, 15 Dec 2026 09:55:32 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Microsoft warns of freezes, performance issues on PCs without TPM</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
+        <pubDate>Tue, 15 Dec 2026 04:54:27 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</guid>
+        <description><![CDATA[Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]]]></description>
+ </item>
+
  <item>
         <title>Hackers automate NemesIIS exploitation with self-spreading malware</title>
         <link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link>
@@ -188,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/</guid>
         <description><![CDATA[Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]]]></description>
- </item>
-
- <item>
-        <title>EVE Online data breach exposes players' real-world identities</title>
-        <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
-        <pubDate>Sat, 12 Dec 2026 12:50:56 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</guid>
-        <description><![CDATA[Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]]]></description>
  </item>
 
 </channel>
