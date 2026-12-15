@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 15 Dec 2026 12:55:27 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 13:24:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,43 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
+		<link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 13:24:51 +0000</pubDate>
+				<category><![CDATA[Incident Response]]></category>
+		<category><![CDATA[Australia]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51501</guid>
+
+					<description><![CDATA[<p>The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.</p>
+<p>The post <a href="https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/">Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</title>
+		<link>https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[EU]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[refrigeration]]></category>
+		<category><![CDATA[sanctions]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51502</guid>
+
+					<description><![CDATA[<p>The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.</p>
+<p>The post <a href="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</title>
 		<link>https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</link>
 		
@@ -187,43 +224,6 @@
 
 					<description><![CDATA[<p>The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI.</p>
 <p>The post <a href="https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/">Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Critical Vite Vulnerability Exploited Before CVE Publication</title>
-		<link>https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 13:30:05 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[CISA KEV]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Vite]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51462</guid>
-
-					<description><![CDATA[<p>Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.</p>
-<p>The post <a href="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/">Critical Vite Vulnerability Exploited Before CVE Publication</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks</title>
-		<link>https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 12:53:15 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[cyberattack]]></category>
-		<category><![CDATA[Social Security Administration]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51459</guid>
-
-					<description><![CDATA[<p>The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. </p>
-<p>The post <a href="https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/">Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
