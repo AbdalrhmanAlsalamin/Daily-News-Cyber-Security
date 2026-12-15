@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[US Government Agencies Hit by AI-Driven NemesIIS Attacks]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks]]></link>
+                        <description><![CDATA[The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.]]></description>
+                                                        <pubDate>Mon, 14 Dec 2026 22:32:08 GMT</pubDate>
+                                                                <dc:creator>Jai Vijayan</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">digitalkey_vectorfusionart_shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[StormBamboo Uses Nepali Disaster to Phish Tibetans]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans]]></link>
                         <description><![CDATA[The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5083cbdf91113329/6b0d884f7e97577494260159/ponies-Chris_Griffiths-Getty-1455046592.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5083cbdf91113329/6b0d884f7e97577494260159/ponies-Chris_Griffiths-Getty-1455046592.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">ponies-Chris_Griffiths-Getty-1455046592.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Matters.AI Lands India's Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks]]></link>
-                        <description><![CDATA[The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.]]></description>
-                                                        <pubDate>Fri, 27 Nov 2026 15:27:20 GMT</pubDate>
-                                                                <dc:creator></dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte7893676670a76d5/6aa13f3e0a3bef09c363535c/Data_security(1800)_ber1a_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte7893676670a76d5/6aa13f3e0a3bef09c363535c/Data_security(1800)_ber1a_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Data_security(1800)_ber1a_Alamy.png</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
