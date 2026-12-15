@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 15 Dec 2026 16:33:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 17:32:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
+		<link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[funding]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51509</guid>
+
+					<description><![CDATA[<p>Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.</p>
+<p>The post <a href="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/">Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Aurascape Raises $55 Million in Series B Funding</title>
 		<link>https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</link>
 		
@@ -202,28 +220,6 @@
 
 					<description><![CDATA[<p>Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.</p>
 <p>The post <a href="https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/">Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Suspected Kazu Ransomware Operator Arrested in Morocco</title>
-		<link>https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 14:27:10 +0000</pubDate>
-				<category><![CDATA[Cybercrime]]></category>
-		<category><![CDATA[Tracking & Law Enforcement]]></category>
-		<category><![CDATA[arrested]]></category>
-		<category><![CDATA[cybercrime]]></category>
-		<category><![CDATA[law enfrocement]]></category>
-		<category><![CDATA[Morocco]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51467</guid>
-
-					<description><![CDATA[<p>Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.</p>
-<p>The post <a href="https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/">Suspected Kazu Ransomware Operator Arrested in Morocco</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
