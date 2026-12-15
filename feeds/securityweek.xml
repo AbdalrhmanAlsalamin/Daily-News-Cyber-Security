@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 15 Dec 2026 07:56:44 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 11:38:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,52 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</title>
+		<link>https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 11:37:57 +0000</pubDate>
+				<category><![CDATA[Malware & Threats]]></category>
+		<category><![CDATA[Android]]></category>
+		<category><![CDATA[exploits]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[intellexa]]></category>
+		<category><![CDATA[iOS]]></category>
+		<category><![CDATA[Kryptos Logic]]></category>
+		<category><![CDATA[Predator]]></category>
+		<category><![CDATA[spyware]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51494</guid>
+
+					<description><![CDATA[<p>Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.</p>
+<p>The post <a href="https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/">US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</title>
+		<link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 11:29:22 +0000</pubDate>
+				<category><![CDATA[Cybercrime]]></category>
+		<category><![CDATA[Tracking & Law Enforcement]]></category>
+		<category><![CDATA[Akira]]></category>
+		<category><![CDATA[disrupted]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[law enforcement]]></category>
+		<category><![CDATA[Ransomware]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51492</guid>
+
+					<description><![CDATA[<p>Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.</p>
+<p>The post <a href="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</title>
 		<link>https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</link>
 		
@@ -176,44 +222,6 @@
 
 					<description><![CDATA[<p>A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.</p>
 <p>The post <a href="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</title>
-		<link>https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-				<category><![CDATA[Nation-State]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[UK]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51469</guid>
-
-					<description><![CDATA[<p>The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.</p>
-<p>The post <a href="https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/">British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</title>
-		<link>https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 09:26:25 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Government]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Donald Trump]]></category>
-		<category><![CDATA[Government Policy]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51443</guid>
-
-					<description><![CDATA[<p>Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity.</p>
-<p>The post <a href="https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/">Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

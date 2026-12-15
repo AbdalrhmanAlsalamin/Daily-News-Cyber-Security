@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T10:01:55+00:00",
+ "fetched_utc": "2026-12-15T12:01:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,50 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+   "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+   "published_utc": "2026-12-15T11:37:57+00:00",
+   "description": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+   "categories": [
+    "Malware & Threats",
+    "Android",
+    "exploits",
+    "Featured",
+    "intellexa",
+    "iOS",
+    "Kryptos Logic",
+    "Predator",
+    "spyware"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+   "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+   "published_utc": "2026-12-15T11:29:22+00:00",
+   "description": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+   "categories": [
+    "Cybercrime",
+    "Tracking & Law Enforcement",
+    "Akira",
+    "disrupted",
+    "Featured",
+    "law enforcement",
+    "Ransomware"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "published_utc": "2026-12-15T11:14:19+00:00",
+   "description": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
@@ -339,18 +383,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-   "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-   "published_utc": "2026-12-14T11:00:00+00:00",
-   "description": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
-   "categories": [
-    "Nation-State",
-    "Russia",
-    "UK"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
    "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
@@ -385,20 +417,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
-   "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
-   "published_utc": "2026-12-14T09:26:25+00:00",
-   "description": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Government",
-    "AI",
-    "Donald Trump",
-    "Government Policy"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
@@ -423,18 +441,6 @@
    "published_utc": "2026-12-14T07:48:35+00:00",
    "description": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "published_utc": "2026-12-13T15:26:13+00:00",
-   "description": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "categories": [
-    "Security",
-    "Legal",
-    "Technology"
-   ]
   },
   {
    "source": "The Hacker News",
