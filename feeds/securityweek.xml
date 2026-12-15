@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 15 Dec 2026 06:14:36 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 07:56:44 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</title>
+		<link>https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</link>
+		
+		<dc:creator><![CDATA[Kevin Townsend]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 07:56:38 +0000</pubDate>
+				<category><![CDATA[Hacker Conversations]]></category>
+		<category><![CDATA[hacker]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51489</guid>
+
+					<description><![CDATA[<p>Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.</p>
+<p>The post <a href="https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/">Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Suspected Kazu Ransomware Operator Arrested in Morocco</title>
 		<link>https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/</link>
 		
@@ -196,30 +214,6 @@
 
 					<description><![CDATA[<p>Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity.</p>
 <p>The post <a href="https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/">Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Five European Airlines Disclose Customer Data Breaches</title>
-		<link>https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 09:02:47 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[airline]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Jet2]]></category>
-		<category><![CDATA[LOT]]></category>
-		<category><![CDATA[Ryanair]]></category>
-		<category><![CDATA[Virgin Atlantic]]></category>
-		<category><![CDATA[Wizz Air]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51440</guid>
-
-					<description><![CDATA[<p>A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines.</p>
-<p>The post <a href="https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/">Five European Airlines Disclose Customer Data Breaches</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

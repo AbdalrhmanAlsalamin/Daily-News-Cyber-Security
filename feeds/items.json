@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T07:01:44+00:00",
+ "fetched_utc": "2026-12-15T08:01:40+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,28 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+   "published_utc": "2026-12-15T07:56:38+00:00",
+   "description": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+   "categories": [
+    "Hacker Conversations",
+    "hacker",
+    "Israel"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "published_utc": "2026-12-15T07:29:12+00:00",
+   "description": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
@@ -330,24 +352,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Five European Airlines Disclose Customer Data Breaches",
-   "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-   "published_utc": "2026-12-14T09:02:47+00:00",
-   "description": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "airline",
-    "data breach",
-    "Featured",
-    "Jet2",
-    "LOT",
-    "Ryanair",
-    "Virgin Atlantic",
-    "Wizz Air"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
@@ -465,16 +469,6 @@
    "published_utc": "2026-12-11T21:13:30+00:00",
    "description": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "published_utc": "2026-12-11T20:16:48+00:00",
-   "description": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
