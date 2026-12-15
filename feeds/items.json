@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T15:01:48+00:00",
+ "fetched_utc": "2026-12-15T16:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,26 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "published_utc": "2026-12-15T16:00:30+00:00",
+   "description": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "published_utc": "2026-12-15T15:01:11+00:00",
+   "description": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
@@ -111,7 +131,8 @@
    "published_utc": "2026-12-15T12:00:00+00:00",
    "description": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
    "categories": [
-    "Uncategorized"
+    "Artificial Intelligence",
+    "Compliance"
    ]
   },
   {
@@ -425,16 +446,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "published_utc": "2026-12-14T10:40:07+00:00",
-   "description": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
@@ -449,16 +460,6 @@
    "published_utc": "2026-12-14T09:28:23+00:00",
    "description": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "published_utc": "2026-12-14T08:44:29+00:00",
-   "description": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-   "categories": [
-    "Microsoft"
-   ]
   },
   {
    "source": "The Hacker News",
