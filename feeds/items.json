@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T12:01:50+00:00",
+ "fetched_utc": "2026-12-15T13:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,48 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "published_utc": "2026-12-15T12:54:33+00:00",
+   "description": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
+   "categories": [
+    "Malware & Threats",
+    "Supply Chain Security",
+    "Deutz",
+    "Featured",
+    "malware",
+    "supply chain attack"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "published_utc": "2026-12-15T12:28:46+00:00",
+   "description": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
+   "categories": [
+    "Mobile & Wireless",
+    "Vulnerabilities",
+    "Apple",
+    "exploited",
+    "iOS",
+    "macOS",
+    "patches",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Webinar Today: Testing and Verifying AI Agents",
+   "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+   "published_utc": "2026-12-15T12:00:00+00:00",
+   "description": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+   "categories": [
+    "Uncategorized"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
@@ -66,6 +108,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "published_utc": "2026-12-15T11:00:00+00:00",
+   "description": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -325,32 +375,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-   "published_utc": "2026-12-14T12:19:01+00:00",
-   "description": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "healthcare",
-    "MedCom"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-   "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-   "published_utc": "2026-12-14T12:06:52+00:00",
-   "description": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Deloitte",
-    "Featured"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft says December security updates may fail on some PCs",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
@@ -367,20 +391,6 @@
    "published_utc": "2026-12-14T11:40:03+00:00",
    "description": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-   "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-   "published_utc": "2026-12-14T11:03:06+00:00",
-   "description": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "NemesIIS",
-    "vulnerability"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -850,14 +860,6 @@
    "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
    "published_utc": "2026-12-09T06:42:54+00:00",
    "description": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "published_utc": "2026-12-09T06:22:36+00:00",
-   "description": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
    "categories": []
   },
   {
