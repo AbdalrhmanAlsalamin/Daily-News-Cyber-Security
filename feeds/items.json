@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T08:01:40+00:00",
+ "fetched_utc": "2026-12-15T09:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,27 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "published_utc": "2026-12-15T08:55:30+00:00",
+   "description": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+   "categories": [
+    "Security",
+    "Microsoft"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "published_utc": "2026-12-15T08:47:51+00:00",
+   "description": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
@@ -403,29 +424,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
    "published_utc": "2026-12-12T17:50:56+00:00",
    "description": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "published_utc": "2026-12-12T15:16:54+00:00",
-   "description": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence",
-    "Cloud",
-    "Gaming"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "published_utc": "2026-12-12T14:10:19+00:00",
-   "description": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
    "categories": [
     "Security"
    ]
