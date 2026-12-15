@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 15 Dec 2026 16:00:31 GMT</pubDate>
+        <pubDate>Tue, 15 Dec 2026 16:58:28 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
+        <link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
+        <pubDate>Tue, 15 Dec 2026 11:18:25 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</guid>
+        <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]]]></description>
+ </item>
+
  <item>
         <title>Trend Micro discloses data breach after NemesIIS attacks</title>
         <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
@@ -184,18 +196,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</guid>
         <description><![CDATA[Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]]]></description>
- </item>
-
- <item>
-        <title>Microsoft says December security updates may fail on some PCs</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</link>
-        <pubDate>Mon, 14 Dec 2026 06:46:23 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/</guid>
-        <description><![CDATA[Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]]]></description>
  </item>
 
 </channel>

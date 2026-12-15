@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T16:01:46+00:00",
+ "fetched_utc": "2026-12-15T17:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,28 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+   "published_utc": "2026-12-15T16:32:56+00:00",
+   "description": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
+   "categories": [
+    "Cybersecurity Funding",
+    "Aurascape",
+    "funding"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "published_utc": "2026-12-15T16:18:25+00:00",
+   "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
@@ -371,19 +393,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-   "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-   "published_utc": "2026-12-14T14:20:20+00:00",
-   "description": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "healthcare",
-    "RadNet"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
    "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
@@ -415,16 +424,6 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
    "published_utc": "2026-12-14T12:53:26+00:00",
    "description": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-   "categories": [
-    "Microsoft"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft says December security updates may fail on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-   "published_utc": "2026-12-14T11:46:23+00:00",
-   "description": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
    "categories": [
     "Microsoft"
    ]

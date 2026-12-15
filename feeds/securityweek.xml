@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 15 Dec 2026 15:22:45 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 16:33:00 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Aurascape Raises $55 Million in Series B Funding</title>
+		<link>https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 16:32:56 +0000</pubDate>
+				<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[Aurascape]]></category>
+		<category><![CDATA[funding]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51507</guid>
+
+					<description><![CDATA[<p>The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.</p>
+<p>The post <a href="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/">Aurascape Raises $55 Million in Series B Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
 		<link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
 		
@@ -206,25 +224,6 @@
 
 					<description><![CDATA[<p>Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.</p>
 <p>The post <a href="https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/">Suspected Kazu Ransomware Operator Arrested in Morocco</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents</title>
-		<link>https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 14:20:20 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[healthcare]]></category>
-		<category><![CDATA[RadNet]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51465</guid>
-
-					<description><![CDATA[<p>The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI.</p>
-<p>The post <a href="https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/">Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
