@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T21:01:45+00:00",
+ "fetched_utc": "2026-12-15T22:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "published_utc": "2026-12-15T21:06:58+00:00",
+   "description": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
@@ -1173,14 +1181,6 @@
    "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
    "published_utc": "2026-11-30T19:36:32+00:00",
    "description": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-   "published_utc": "2026-11-30T19:15:23+00:00",
-   "description": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
    "categories": []
   },
   {
