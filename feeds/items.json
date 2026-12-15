@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T18:01:45+00:00",
+ "fetched_utc": "2026-12-15T20:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "published_utc": "2026-12-15T20:00:03+00:00",
+   "description": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
@@ -437,16 +448,6 @@
    "published_utc": "2026-12-14T13:16:08+00:00",
    "description": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "published_utc": "2026-12-14T12:53:26+00:00",
-   "description": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-   "categories": [
-    "Microsoft"
-   ]
   },
   {
    "source": "The Hacker News",
