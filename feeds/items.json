@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T16:01:49+00:00",
+ "fetched_utc": "2026-12-16T17:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,24 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "published_utc": "2026-12-16T16:46:07+00:00",
+   "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+   "published_utc": "2026-12-16T15:48:55+00:00",
+   "description": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
    "published_utc": "2026-12-16T15:28:51+00:00",
@@ -32,6 +50,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "published_utc": "2026-12-16T15:16:11+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -505,17 +531,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "published_utc": "2026-12-15T08:55:30+00:00",
-   "description": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-   "categories": [
-    "Security",
-    "Microsoft"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
    "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
@@ -910,14 +925,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "published_utc": "2026-12-10T07:27:01+00:00",
-   "description": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
    "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
@@ -1207,14 +1214,6 @@
    "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
    "published_utc": "2026-12-01T21:33:10+00:00",
    "description": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
-   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "published_utc": "2026-12-01T21:09:18+00:00",
-   "description": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "categories": []
   },
   {

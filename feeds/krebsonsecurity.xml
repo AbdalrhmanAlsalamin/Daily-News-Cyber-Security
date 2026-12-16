@@ -86,7 +86,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>13</slash:comments>
 		
 		
 			</item>
@@ -581,5 +581,5 @@ Object Caching 21/23 objects using Memcached
 Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-16 10:58:16 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-16 11:52:08 by W3 Total Cache
 -->
