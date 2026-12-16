@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T10:01:49+00:00",
+ "fetched_utc": "2026-12-16T11:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "published_utc": "2026-12-16T10:54:04+00:00",
+   "description": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Allstate blames service disruptions on AI-driven cyberattacks",
@@ -467,16 +477,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
    "published_utc": "2026-12-14T21:56:54+00:00",
    "description": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "published_utc": "2026-12-14T20:59:49+00:00",
-   "description": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
    "categories": [
     "Security"
    ]
