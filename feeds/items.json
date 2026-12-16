@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T04:01:57+00:00",
+ "fetched_utc": "2026-12-16T06:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -141,7 +141,7 @@
   {
    "source": "BleepingComputer",
    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
    "published_utc": "2026-12-15T16:18:25+00:00",
    "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
    "categories": [

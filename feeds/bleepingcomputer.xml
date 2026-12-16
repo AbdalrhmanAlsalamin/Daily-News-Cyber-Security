@@ -11,7 +11,7 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 16 Dec 2026 05:01:07 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 05:53:28 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
@@ -44,13 +44,13 @@
 
  <item>
         <title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
+        <link>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</link>
         <pubDate>Tue, 15 Dec 2026 11:18:25 -0500</pubDate>
         <dc:creator>Bill Toulas</dc:creator>
         
         <category><![CDATA[Security]]></category>
 
-        <guid>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</guid>
+        <guid>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</guid>
         <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]]]></description>
  </item>
 
