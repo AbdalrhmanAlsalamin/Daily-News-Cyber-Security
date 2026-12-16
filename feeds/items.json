@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T17:01:53+00:00",
+ "fetched_utc": "2026-12-16T18:01:43+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "published_utc": "2026-12-16T17:00:55+00:00",
+   "description": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "published_utc": "2026-12-16T16:56:17+00:00",
+   "description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
@@ -906,22 +922,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
    "published_utc": "2026-12-10T11:20:00+00:00",
    "description": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "published_utc": "2026-12-10T11:19:29+00:00",
-   "description": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "published_utc": "2026-12-10T10:45:54+00:00",
-   "description": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box,\" the tech giant said. \"The command downloads an installer that adds a malicious PDF",
    "categories": []
   },
   {
