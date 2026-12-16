@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T14:54:50+00:00",
+ "fetched_utc": "2026-12-16T15:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "published_utc": "2026-12-16T15:00:10+00:00",
+   "description": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -512,16 +522,6 @@
    "published_utc": "2026-12-15T08:46:42+00:00",
    "description": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "published_utc": "2026-12-15T07:29:12+00:00",
-   "description": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
