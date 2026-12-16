@@ -12,7 +12,7 @@
 	<atom:link href="https://krebsonsecurity.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://krebsonsecurity.com</link>
 	<description>In-depth security news and investigation</description>
-	<lastBuildDate>Wed, 16 Dec 2026 03:00:29 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 03:59:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -22,7 +22,7 @@
 	<item>
 		<title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
 		<link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-					<comments>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/#respond</comments>
+					<comments>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/#comments</comments>
 		
 		<dc:creator><![CDATA[BrianKrebs]]></dc:creator>
 		<pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
@@ -59,7 +59,7 @@
 <p>Tech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks &#8212; vulnerability enumeration and exploitation &#8212; meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.</p>
 <p><strong>Patrick Gray</strong>, co-host of the <strong>Risky Business</strong> podcast, put it succinctly in <a href="https://risky.biz/RB859/" target="_blank" rel="noopener">a recent show</a> that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.</p>
 <p>&#8220;I think there&#8217;s a lot of chickens coming home to roost,&#8221; Gray said. &#8220;I think for too long people really have relied on the fact that there aren&#8217;t enough man hours in the underground to go and exploit everything, and AI changes that.&#8221;</p>
-<p>ARTEX and most similar attack frameworks lack basic authentication features and are generally wide open to anyone who wishes to abuse them. Security firms report that they are increasingly finding wildly different types of threat actors conducting attack campaigns at the same time from the same hosts, which can muddy the waters and make correctly attributing cyberattacks more challenging.</p>
+<p>Many of these attack frameworks lack basic authentication features and are wide open to anyone who wishes to abuse them. Security firms report that they are increasingly finding wildly different types of threat actors conducting attack campaigns at the same time from the same hosts, which can muddy the waters and make correctly attributing cyberattacks more challenging.</p>
 <p>&#8220;There are overlaps right now between the tools, the models, and the actors,&#8221; said <strong>Chris Krebs</strong>, former director of the Cybersecurity and Infrastructure Security Agency (CISA), in an interview with KrebsOnSecurty [no relation].</p>
 <p>&#8220;A Chinese criminal group might be using the exact same operational setup as an MSS actor [China&#8217;s Ministry of State Security], so that their workflow and everything about it are going to be substantially the same as a state actor,&#8221; Krebs said. &#8220;There are a lot of people doing these attacks that don&#8217;t have the operational security you&#8217;d typically associate with a successful cybercrime group. So they&#8217;re leaving things wide open, making notes sitting on an unsecured server, and you can see everything.&#8221;<span id="more-74668"></span></p>
 <p>In late October, KrebsOnSecurity spoke with <strong>Snorre Fagerland</strong>, founding researcher with the security firm <strong>NorForge</strong>, as he pointed out several web-based panels for the Cairn exploitation framework that were openly accessible (Fagerland&#8217;s research was <a href="https://www.reuters.com/legal/government/how-one-hacker-used-ai-agents-few-thousand-dollars-break-into-scores-sites-2026-10-19/" target="_blank" rel="noopener">first covered</a> by Reuters). The homepage of each attack tool featured multiple projects or prior tasks set by users of the platform, and each of these could be viewed to see the various steps and logic that the platform&#8217;s AI agents followed to accomplish the requested task or &#8220;goal.&#8221;</p>
@@ -71,7 +71,7 @@
 <p>These &#8220;agentic&#8221; attack platforms also increasingly are being used to exploit newly patched security vulnerabilities, and they are massively shortening the window of time that organizations have to apply critical security updates before those flaws are exploited widely. On December 11, the security firm <strong>Infrawatch</strong> <a href="https://infrawatch.com/blog/artex-us-government-servers-nemesiis" target="_blank" rel="noopener">described</a> how a Chinese-speaking threat actor using ARTEX planted working backdoor &#8220;web shells&#8221; on 81 U.S. government servers, granting the attackers remote control over these servers in under 13 hours by exploiting a vulnerability (<a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748" target="_blank" rel="noopener">CVE-2026-142748</a>) that Microsoft had <a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener">just patched</a> 24 hours earlier.</p>
 <p>The Internet infrastructure monitoring firm <strong>Censys</strong> <a href="https://censys.com/blog/nemesiis-cve-2026-142748-technical-analysis/" target="_blank" rel="noopener">reports</a> that it found nearly 1.5 million Internet-facing Microsoft servers vulnerable to this attack, and that only a low single-digit percentage of servers reporting identifiable build numbers showed a patched build the day after Microsoft released a security update for the flaw.</p>
 <p><strong>Chris Ueland </strong>is co-founder and CEO of <a href="https://hunt.io" target="_blank" rel="noopener">Hunt Intelligence</a>, a cybersecurity firm that has been ingesting the report logs and data from ARTEX attack platforms and others like it, and then tracking whether those attacks accomplished their assigned goal in the process.</p>
-<p>Ueland said somewhere between five and ten percent of ARTEX&#8217;s targets are getting breached, and that the number of these attacks and attack platforms continues to ramp up. Ueland said Hunt has tracked nearly 12,000 unique Internet addresses associated with active ARTEX agentic platforms active in the past 30 days, with a sizable increase in attack hosts just in the past week.</p>
+<p>Ueland said somewhere between five and ten percent of ARTEX&#8217;s targets are getting breached, and that the number of these attacks and attack platforms continues to ramp up. Ueland said Hunt has tracked nearly 12,000 unique Internet addresses associated with active ARTEX agentic platforms in the past 30 days, with a sizable increase in attack hosts just in the past week.</p>
 <div id="attachment_74829" style="width: 760px" class="wp-caption aligncenter"><img decoding="async" aria-describedby="caption-attachment-74829" class=" wp-image-74829" src="https://krebsonsecurity.com/wp-content/uploads/2026/12/hunt-artex.png" alt="" width="750" height="346" srcset="https://krebsonsecurity.com/wp-content/uploads/2026/12/hunt-artex.png 770w, https://krebsonsecurity.com/wp-content/uploads/2026/12/hunt-artex-768x354.png 768w" sizes="(max-width: 750px) 100vw, 750px" /><p id="caption-attachment-74829" class="wp-caption-text">Hunt.io says it is tracking thousands of hosts associated with active ARTEX attack platforms.</p></div>
 <p>Ueland said some of the more impactful breaches involving the use of tools like ARTEX have hit organizations that recently were acquired or that acquired the IT infrastructure of another company.</p>
 <p>&#8220;Seems like acquisitions are a great way for ARTEX [attackers] to get into companies,&#8221; he said. &#8220;A lot of it involves a bunch of things that need to be chained together. It&#8217;s mostly tech debt combined with improperly scoped API keys, and then combined with supply chain weaknesses.&#8221;</p>
@@ -86,7 +86,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 			</item>
@@ -577,9 +577,9 @@
 <!--
 Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/?utm_source=w3tc&utm_medium=footer_comment&utm_campaign=free_plugin
 
-Object Caching 21/34 objects using Memcached
+Object Caching 22/23 objects using Memcached
 Page Caching using Memcached (User agent is rejected) 
 Database Caching using Memcached
 
-Served from: krebsonsecurity.com @ 2026-12-15 22:11:02 by W3 Total Cache
+Served from: krebsonsecurity.com @ 2026-12-15 23:01:23 by W3 Total Cache
 -->
