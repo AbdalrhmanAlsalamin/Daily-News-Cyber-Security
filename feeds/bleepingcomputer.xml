@@ -11,11 +11,37 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 16 Dec 2026 19:54:38 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 20:56:05 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Resy dining reservation service taken offline after security incident</title>
+        <link>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</link>
+        <pubDate>Wed, 16 Dec 2026 15:46:03 -0500</pubDate>
+        <dc:creator>Mayank Parmar</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Business]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</guid>
+        <description><![CDATA[Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Hackers exploit critical FortiWeb flaw to create rogue admin accounts</title>
+        <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</link>
+        <pubDate>Wed, 16 Dec 2026 15:42:34 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</guid>
+        <description><![CDATA[Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]]]></description>
+ </item>
+
  <item>
         <title>Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
         <link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/</link>
@@ -172,30 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</guid>
         <description><![CDATA[A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]]]></description>
- </item>
-
- <item>
-        <title>Trend Micro discloses data breach after NemesIIS attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
-        <pubDate>Tue, 15 Dec 2026 11:00:30 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</guid>
-        <description><![CDATA[Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]]]></description>
- </item>
-
- <item>
-        <title>Cloud security: Credentials can be rotated, but trust can't</title>
-        <link>https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</link>
-        <pubDate>Tue, 15 Dec 2026 10:01:11 -0500</pubDate>
-        <dc:creator>Sponsored by Token Security</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</guid>
-        <description><![CDATA[The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]]]></description>
  </item>
 
 </channel>

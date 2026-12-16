@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[RandReaper UEFI Wiper Targets Israeli Security Ecosystem]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem]]></link>
+                        <description><![CDATA[An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.]]></description>
+                                                        <pubDate>Wed, 16 Dec 2026 20:38:20 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA['Operation Fake Badge' Targets Israelis for Remote System Takeover]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover]]></link>
                         <description><![CDATA[The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.]]></description>
@@ -61,7 +73,7 @@
                                     </item>        <item>
             <title><![CDATA[IBM Resets PQC Timeline, Moves Trust Roots Up]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots]]></link>
-                        <description><![CDATA[Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.]]></description>
+                        <description><![CDATA[Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.]]></description>
                                                         <pubDate>Tue, 15 Dec 2026 22:23:42 GMT</pubDate>
                                                                 <dc:creator>Jeffrey Schwartz</dc:creator>
                                     <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots]]></guid>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d146829bb4d70c6/6b0f447313600ce4074d3dcb/south-africa-currency-security-lock-Tetiana_Chernykova-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d146829bb4d70c6/6b0f447313600ce4074d3dcb/south-africa-currency-security-lock-Tetiana_Chernykova-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">south-africa-currency-security-lock-Tetiana_Chernykova-shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Canada Spots AI Threats to Government Networks]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks]]></link>
-                        <description><![CDATA[Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.]]></description>
-                                                        <pubDate>Tue, 01 Dec 2026 21:33:10 GMT</pubDate>
-                                                                <dc:creator>Jai Vijayan</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9abed01b4391201/6b0f31bc1c4dde58ed056596/canadacyber_ADragan_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9abed01b4391201/6b0f31bc1c4dde58ed056596/canadacyber_ADragan_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">canadacyber_ADragan_shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
