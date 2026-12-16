@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T11:01:49+00:00",
+ "fetched_utc": "2026-12-16T12:01:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,54 @@
  },
  "items": [
   {
+   "source": "SecurityWeek",
+   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "published_utc": "2026-12-16T11:31:30+00:00",
+   "description": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Allstate",
+    "Athene",
+    "data breach",
+    "Featured",
+    "insurance",
+    "MetLife"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "published_utc": "2026-12-16T11:24:34+00:00",
+   "description": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "published_utc": "2026-12-16T11:18:31+00:00",
+   "description": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "SAP",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+   "published_utc": "2026-12-16T11:08:31+00:00",
+   "description": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
+   "categories": [
+    "Government",
+    "US"
+   ]
+  },
+  {
    "source": "BleepingComputer",
    "title": "Microsoft fixes Windows Hello issues caused by December updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
@@ -32,6 +80,14 @@
    "categories": [
     "Microsoft"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "published_utc": "2026-12-16T10:24:02+00:00",
+   "description": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -341,52 +397,6 @@
    "published_utc": "2026-12-15T12:35:00+00:00",
    "description": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "published_utc": "2026-12-15T12:28:46+00:00",
-   "description": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-   "categories": [
-    "Mobile & Wireless",
-    "Vulnerabilities",
-    "Apple",
-    "exploited",
-    "iOS",
-    "macOS",
-    "patches",
-    "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Webinar Today: Testing and Verifying AI Agents",
-   "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-   "published_utc": "2026-12-15T12:00:00+00:00",
-   "description": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Compliance"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-   "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-   "published_utc": "2026-12-15T11:37:57+00:00",
-   "description": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
-   "categories": [
-    "Malware & Threats",
-    "Android",
-    "exploits",
-    "Featured",
-    "intellexa",
-    "iOS",
-    "Kryptos Logic",
-    "Predator",
-    "spyware"
-   ]
   },
   {
    "source": "BleepingComputer",
@@ -884,14 +894,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "published_utc": "2026-12-10T06:20:08+00:00",
-   "description": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
    "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
@@ -905,14 +907,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
    "published_utc": "2026-12-09T21:14:07+00:00",
    "description": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "published_utc": "2026-12-09T17:28:54+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
    "categories": []
   },
   {

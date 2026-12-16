@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 09:30:48 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 11:33:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,64 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
+		<link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Allstate]]></category>
+		<category><![CDATA[Athene]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[insurance]]></category>
+		<category><![CDATA[MetLife]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51523</guid>
+
+					<description><![CDATA[<p>Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.</p>
+<p>The post <a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</title>
+		<link>https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[SAP]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51521</guid>
+
+					<description><![CDATA[<p>CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.</p>
+<p>The post <a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</title>
+		<link>https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[US]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51519</guid>
+
+					<description><![CDATA[<p>The cyberattacks across the country hit several states’ unemployment insurance portals. </p>
+<p>The post <a href="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
 		<link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
 		
@@ -158,70 +216,6 @@
 
 					<description><![CDATA[<p>Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates.</p>
 <p>The post <a href="https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/">Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Vulnerability Exploited in Chrome Among 347 Fixed by Apple</title>
-		<link>https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 12:28:46 +0000</pubDate>
-				<category><![CDATA[Mobile & Wireless]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Apple]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[iOS]]></category>
-		<category><![CDATA[macOS]]></category>
-		<category><![CDATA[patches]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51497</guid>
-
-					<description><![CDATA[<p>Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses.</p>
-<p>The post <a href="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/">Vulnerability Exploited in Chrome Among 347 Fixed by Apple</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Webinar Today: Testing and Verifying AI Agents</title>
-		<link>https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Compliance]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51482</guid>
-
-					<description><![CDATA[<p>From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination</p>
-<p>The post <a href="https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/">Webinar Today: Testing and Verifying AI Agents</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</title>
-		<link>https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 11:37:57 +0000</pubDate>
-				<category><![CDATA[Malware & Threats]]></category>
-		<category><![CDATA[Android]]></category>
-		<category><![CDATA[exploits]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[intellexa]]></category>
-		<category><![CDATA[iOS]]></category>
-		<category><![CDATA[Kryptos Logic]]></category>
-		<category><![CDATA[Predator]]></category>
-		<category><![CDATA[spyware]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51494</guid>
-
-					<description><![CDATA[<p>Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.</p>
-<p>The post <a href="https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/">US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
