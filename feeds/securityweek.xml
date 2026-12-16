@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 05:20:12 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 08:18:49 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
+		<link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 08:18:44 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[VMware]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51515</guid>
+
+					<description><![CDATA[<p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p>
+<p>The post <a href="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/">Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
 		<link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
 		
@@ -202,24 +223,6 @@
 
 					<description><![CDATA[<p>Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.</p>
 <p>The post <a href="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</title>
-		<link>https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</link>
-		
-		<dc:creator><![CDATA[Kevin Townsend]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 07:56:38 +0000</pubDate>
-				<category><![CDATA[Hacker Conversations]]></category>
-		<category><![CDATA[hacker]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51489</guid>
-
-					<description><![CDATA[<p>Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.</p>
-<p>The post <a href="https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/">Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
