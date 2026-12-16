@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 08:18:49 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 09:30:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
+		<link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 09:30:43 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[OnlyOffice]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51517</guid>
+
+					<description><![CDATA[<p>The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.</p>
+<p>The post <a href="https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/">CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
 		<link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
 		
@@ -201,28 +222,6 @@
 
 					<description><![CDATA[<p>Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.</p>
 <p>The post <a href="https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/">US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</title>
-		<link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 11:29:22 +0000</pubDate>
-				<category><![CDATA[Cybercrime]]></category>
-		<category><![CDATA[Tracking & Law Enforcement]]></category>
-		<category><![CDATA[Akira]]></category>
-		<category><![CDATA[disrupted]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[law enforcement]]></category>
-		<category><![CDATA[Ransomware]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51492</guid>
-
-					<description><![CDATA[<p>Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.</p>
-<p>The post <a href="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

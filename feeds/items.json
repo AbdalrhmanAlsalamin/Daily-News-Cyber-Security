@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T09:01:47+00:00",
+ "fetched_utc": "2026-12-16T10:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "published_utc": "2026-12-16T09:34:00+00:00",
+   "description": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "published_utc": "2026-12-16T09:30:43+00:00",
+   "description": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "OnlyOffice",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
@@ -354,22 +379,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-   "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-   "published_utc": "2026-12-15T11:29:22+00:00",
-   "description": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
-   "categories": [
-    "Cybercrime",
-    "Tracking & Law Enforcement",
-    "Akira",
-    "disrupted",
-    "Featured",
-    "law enforcement",
-    "Ransomware"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Woolworths reports $180 million sales loss after cyberattacks",
    "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
@@ -479,16 +488,6 @@
    "published_utc": "2026-12-14T20:49:59+00:00",
    "description": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "published_utc": "2026-12-14T19:32:22+00:00",
-   "description": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
