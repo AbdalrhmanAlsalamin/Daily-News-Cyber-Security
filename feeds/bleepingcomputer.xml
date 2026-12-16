@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 16 Dec 2026 17:56:41 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 18:56:28 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>24-year-old Oracle24Shell database flaw lets remote hackers run commands</title>
+        <link>https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/</link>
+        <pubDate>Wed, 16 Dec 2026 13:15:05 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/</guid>
+        <description><![CDATA[A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]]]></description>
+ </item>
+
  <item>
         <title>RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives</title>
         <link>https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/</link>
@@ -184,18 +196,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</guid>
         <description><![CDATA[Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]]]></description>
- </item>
-
- <item>
-        <title>Microsoft warns of freezes, performance issues on PCs without TPM</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
-        <pubDate>Tue, 15 Dec 2026 04:54:27 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</guid>
-        <description><![CDATA[Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]]]></description>
  </item>
 
 </channel>
