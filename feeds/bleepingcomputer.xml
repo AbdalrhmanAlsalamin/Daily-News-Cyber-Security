@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 16 Dec 2026 12:54:44 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 14:00:13 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Webinar: How browser-based attacks bypass traditional security defenses</title>
+        <link>https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/</link>
+        <pubDate>Wed, 16 Dec 2026 08:01:09 -0500</pubDate>
+        <dc:creator>BleepingComputer</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/</guid>
+        <description><![CDATA[Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft fixes Windows Hello issues caused by December updates</title>
         <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</link>
@@ -186,18 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</guid>
         <description><![CDATA[US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]]]></description>
- </item>
-
- <item>
-        <title>Hackers poison Popup Maker plugin feed to backdoor WordPress websites</title>
-        <link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
-        <pubDate>Mon, 14 Dec 2026 16:56:54 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</guid>
-        <description><![CDATA[Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]]]></description>
  </item>
 
 </channel>

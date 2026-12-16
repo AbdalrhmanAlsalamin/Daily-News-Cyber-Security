@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></link>
+                        <description><![CDATA[Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.]]></description>
+                                                        <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+                                                                <dc:creator>Robert Lemos</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">building-with-LG-logo-Kittyfly-shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem]]></title>
             <link><![CDATA[https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem]]></link>
                         <description><![CDATA[The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.]]></description>
@@ -21,6 +33,18 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[IBM Resets PQC Timeline, Moves Trust Roots Up]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots]]></link>
+                        <description><![CDATA[Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.]]></description>
+                                                        <pubDate>Tue, 15 Dec 2026 22:23:42 GMT</pubDate>
+                                                                <dc:creator>Jeffrey Schwartz</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Crisis-Planning-XiXinXing-Alamy.jpg</media:title>
                 </media:content>
                                     </item>        <item>
             <title><![CDATA[Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain]]></title>
@@ -57,18 +81,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte501832a54d78d89/6ad8ee8ba10b5733db901071/worms-Tatiana_Maksimova-Getty-2162542629.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte501832a54d78d89/6ad8ee8ba10b5733db901071/worms-Tatiana_Maksimova-Getty-2162542629.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">worms-Tatiana_Maksimova-Getty-2162542629.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></link>
-                        <description><![CDATA[Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.]]></description>
-                                                        <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
-                                                                <dc:creator>Robert Lemos</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">building-with-LG-logo-Kittyfly-shutterstock.jpg</media:title>
                 </media:content>
                                     </item>        <item>
             <title><![CDATA[US Government Agencies Hit by AI-Driven NemesIIS Attacks]]></title>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte29bce22d81d4bda/6b0ed5643e773292e5ce84b3/Water(1800)_roibu_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte29bce22d81d4bda/6b0ed5643e773292e5ce84b3/Water(1800)_roibu_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Water(1800)_roibu_Alamy.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Proofpoint's Varonis Bet Hinges on Taming AI Agents]]></title>
-            <link><![CDATA[https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents]]></link>
-                        <description><![CDATA[The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.]]></description>
-                                                        <pubDate>Mon, 30 Nov 2026 23:02:20 GMT</pubDate>
-                                                                <dc:creator>Jeffrey Schwartz</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt634b295db59f5c55/6ae0fd3853ec236cfd97d242/Email_flood-juststock-GettyImages-2156140935.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt634b295db59f5c55/6ae0fd3853ec236cfd97d242/Email_flood-juststock-GettyImages-2156140935.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Email_flood-juststock-GettyImages-2156140935.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

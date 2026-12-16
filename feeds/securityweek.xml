@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 12:32:01 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 13:06:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,47 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Oracle Patches 797 Vulnerabilities With December 2026 CSPU</title>
+		<link>https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 13:05:45 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Oracle]]></category>
+		<category><![CDATA[Oracle CSPU]]></category>
+		<category><![CDATA[patches]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51530</guid>
+
+					<description><![CDATA[<p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p>
+<p>The post <a href="https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/">Oracle Patches 797 Vulnerabilities With December 2026 CSPU</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</title>
+		<link>https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 13:00:23 +0000</pubDate>
+				<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[Data Protection]]></category>
+		<category><![CDATA[Cyera]]></category>
+		<category><![CDATA[Data Security]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[valuation]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51528</guid>
+
+					<description><![CDATA[<p>The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.</p>
+<p>The post <a href="https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/">$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Trend Micro Hacked via NemesIIS Vulnerability</title>
 		<link>https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/</link>
 		
@@ -180,43 +221,6 @@
 
 					<description><![CDATA[<p>The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.</p>
 <p>The post <a href="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/">Aurascape Raises $55 Million in Series B Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
-		<link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 13:24:51 +0000</pubDate>
-				<category><![CDATA[Incident Response]]></category>
-		<category><![CDATA[Australia]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51501</guid>
-
-					<description><![CDATA[<p>The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.</p>
-<p>The post <a href="https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/">Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</title>
-		<link>https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[EU]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[refrigeration]]></category>
-		<category><![CDATA[sanctions]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51502</guid>
-
-					<description><![CDATA[<p>The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.</p>
-<p>The post <a href="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

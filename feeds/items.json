@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T13:02:08+00:00",
+ "fetched_utc": "2026-12-16T14:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,45 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "published_utc": "2026-12-16T13:05:45+00:00",
+   "description": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Oracle",
+    "Oracle CSPU",
+    "patches",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "published_utc": "2026-12-16T13:01:09+00:00",
+   "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "published_utc": "2026-12-16T13:00:23+00:00",
+   "description": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
+   "categories": [
+    "Cybersecurity Funding",
+    "Data Protection",
+    "Cyera",
+    "Data Security",
+    "funding",
+    "valuation"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Trend Micro Hacked via NemesIIS Vulnerability",
@@ -229,10 +268,26 @@
   },
   {
    "source": "Dark Reading",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "published_utc": "2026-12-16T01:00:00+00:00",
+   "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
    "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
    "published_utc": "2026-12-15T22:27:20+00:00",
    "description": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+   "published_utc": "2026-12-15T22:23:42+00:00",
+   "description": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
    "categories": []
   },
   {
@@ -359,39 +414,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "published_utc": "2026-12-15T13:24:51+00:00",
-   "description": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .",
-   "categories": [
-    "Incident Response",
-    "Australia"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-   "published_utc": "2026-12-15T13:19:29+00:00",
-   "description": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Government",
-    "EU",
-    "Iran",
-    "refrigeration",
-    "sanctions"
-   ]
-  },
-  {
-   "source": "Dark Reading",
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "published_utc": "2026-12-15T13:00:00+00:00",
-   "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-   "categories": []
-  },
-  {
    "source": "The Hacker News",
    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
@@ -489,16 +511,6 @@
    "published_utc": "2026-12-14T22:32:08+00:00",
    "description": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "published_utc": "2026-12-14T21:56:54+00:00",
-   "description": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1200,14 +1212,6 @@
    "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
    "published_utc": "2026-12-01T15:42:30+00:00",
    "description": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-   "published_utc": "2026-11-30T23:02:20+00:00",
-   "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
    "categories": []
   },
   {
