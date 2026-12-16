@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T12:01:54+00:00",
+ "fetched_utc": "2026-12-16T13:02:08+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,30 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+   "published_utc": "2026-12-16T12:30:20+00:00",
+   "description": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "exploited",
+    "Featured",
+    "NemesIIS",
+    "Trend Micro",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Rebuild the planet",
+   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "published_utc": "2026-12-16T11:46:04+00:00",
+   "description": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
@@ -366,21 +390,6 @@
    "published_utc": "2026-12-15T13:00:00+00:00",
    "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-   "published_utc": "2026-12-15T12:54:33+00:00",
-   "description": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-   "categories": [
-    "Malware & Threats",
-    "Supply Chain Security",
-    "Deutz",
-    "Featured",
-    "malware",
-    "supply chain attack"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -883,14 +892,6 @@
    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
    "published_utc": "2026-12-10T06:41:22+00:00",
    "description": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "published_utc": "2026-12-10T06:25:53+00:00",
-   "description": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
    "categories": []
   },
   {
