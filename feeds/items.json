@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T22:01:55+00:00",
+ "fetched_utc": "2026-12-16T22:47:04+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "published_utc": "2026-12-16T22:32:21+00:00",
+   "description": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "published_utc": "2026-12-16T22:23:17+00:00",
+   "description": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Hostelworld data breach exposes guest bookings, contact details",
@@ -482,17 +500,6 @@
    "description": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "published_utc": "2026-12-15T20:00:03+00:00",
-   "description": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
    ]
   },
   {
@@ -1207,14 +1214,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
    "published_utc": "2026-12-02T14:46:10+00:00",
    "description": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "published_utc": "2026-12-02T07:00:00+00:00",
-   "description": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
    "categories": []
   },
   {
