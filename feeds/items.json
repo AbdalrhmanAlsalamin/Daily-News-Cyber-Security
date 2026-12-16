@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T01:01:48+00:00",
+ "fetched_utc": "2026-12-16T03:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,36 @@
   }
  },
  "items": [
+  {
+   "source": "Krebs on Security",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published_utc": "2026-12-16T03:00:29+00:00",
+   "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+   "categories": [
+    "A Little Sunshine",
+    "Latest Warnings",
+    "The Coming Storm",
+    "Time to Patch",
+    "Web Fraud 2.0",
+    "ARTEX",
+    "Cairn",
+    "Censys",
+    "Chris Krebs",
+    "Chris Ueland",
+    "CVE-2026-142748",
+    "Cybersecurity and Infrastructure Security Agency",
+    "CyberStrikeAI",
+    "fbi",
+    "Hunt Intelligence",
+    "Huntress",
+    "Infrawatch",
+    "NorForge",
+    "Patrick Gray",
+    "Risky Business",
+    "Snorre Fagerland"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
@@ -1329,28 +1359,6 @@
     "Synthient",
     "Traffmonetizer",
     "XCPE botnet"
-   ]
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-   "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-   "published_utc": "2026-10-21T15:26:07+00:00",
-   "description": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working exploits for the flaws, and that these critical bugs are already being exploited in the wild.",
-   "categories": [
-    "Latest Warnings",
-    "Security Tools",
-    "The Coming Storm",
-    "Time to Patch",
-    "CVE-2026-109618",
-    "CVE-2026-109619",
-    "Drupal",
-    "Joomla",
-    "Magento",
-    "OpenAI",
-    "PHP vulnerability",
-    "Wiz",
-    "wordpress"
    ]
   }
  ]
