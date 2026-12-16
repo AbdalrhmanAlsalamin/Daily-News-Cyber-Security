@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 13:06:24 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 14:22:47 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Recently Patched FortiWeb Vulnerability Comes Under Attack</title>
+		<link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 14:22:28 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Fortinet]]></category>
+		<category><![CDATA[FortiWeb]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51533</guid>
+
+					<description><![CDATA[<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>
+<p>The post <a href="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/">Recently Patched FortiWeb Vulnerability Comes Under Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Oracle Patches 797 Vulnerabilities With December 2026 CSPU</title>
 		<link>https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/</link>
 		
@@ -203,24 +224,6 @@
 
 					<description><![CDATA[<p>Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.</p>
 <p>The post <a href="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/">Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Aurascape Raises $55 Million in Series B Funding</title>
-		<link>https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 16:32:56 +0000</pubDate>
-				<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[Aurascape]]></category>
-		<category><![CDATA[funding]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51507</guid>
-
-					<description><![CDATA[<p>The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.</p>
-<p>The post <a href="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/">Aurascape Raises $55 Million in Series B Funding</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

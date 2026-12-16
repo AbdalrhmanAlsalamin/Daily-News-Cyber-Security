@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T14:01:58+00:00",
+ "fetched_utc": "2026-12-16T14:54:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,29 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+   "published_utc": "2026-12-16T14:46:24+00:00",
+   "description": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "published_utc": "2026-12-16T14:22:28+00:00",
+   "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Featured",
+    "Fortinet",
+    "FortiWeb",
+    "vulnerability"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
@@ -61,6 +84,14 @@
     "funding",
     "valuation"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "published_utc": "2026-12-16T12:54:08+00:00",
+   "description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -344,18 +375,6 @@
    "categories": [
     "Artificial Intelligence",
     "Cybersecurity Funding",
-    "funding"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-   "published_utc": "2026-12-15T16:32:56+00:00",
-   "description": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
-   "categories": [
-    "Cybersecurity Funding",
-    "Aurascape",
     "funding"
    ]
   },
@@ -899,14 +918,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "published_utc": "2026-12-10T06:41:22+00:00",
-   "description": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
    "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
@@ -1204,14 +1215,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
    "published_utc": "2026-12-01T21:09:18+00:00",
    "description": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-   "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-   "published_utc": "2026-12-01T15:42:30+00:00",
-   "description": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
    "categories": []
   },
   {
