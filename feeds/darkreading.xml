@@ -59,6 +59,18 @@
                     <media:title type="html">worms-Tatiana_Maksimova-Getty-2162542629.jpg</media:title>
                 </media:content>
                                     </item>        <item>
+            <title><![CDATA[LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></link>
+                        <description><![CDATA[Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.]]></description>
+                                                        <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+                                                                <dc:creator>Robert Lemos</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">building-with-LG-logo-Kittyfly-shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[US Government Agencies Hit by AI-Driven NemesIIS Attacks]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks]]></link>
                         <description><![CDATA[The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt634b295db59f5c55/6ae0fd3853ec236cfd97d242/Email_flood-juststock-GettyImages-2156140935.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt634b295db59f5c55/6ae0fd3853ec236cfd97d242/Email_flood-juststock-GettyImages-2156140935.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Email_flood-juststock-GettyImages-2156140935.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Android Fraud Toolkit Puts 182 Banks in Crosshairs]]></title>
-            <link><![CDATA[https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs]]></link>
-                        <description><![CDATA[Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.]]></description>
-                                                        <pubDate>Mon, 30 Nov 2026 22:09:52 GMT</pubDate>
-                                                                <dc:creator>Jai Vijayan</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1c7408624f105460/6b0deae55c0104092ad54fed/mobile_HappyEva_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1c7408624f105460/6b0deae55c0104092ad54fed/mobile_HappyEva_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">mobile_HappyEva_shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

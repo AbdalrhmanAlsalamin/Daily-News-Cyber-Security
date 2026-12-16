@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-15T23:01:47+00:00",
+ "fetched_utc": "2026-12-16T01:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -178,6 +178,14 @@
     "refrigeration",
     "sanctions"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "published_utc": "2026-12-15T13:00:00+00:00",
+   "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "categories": []
   },
   {
    "source": "SecurityWeek",
@@ -1173,14 +1181,6 @@
    "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
    "published_utc": "2026-11-30T23:02:20+00:00",
    "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "published_utc": "2026-11-30T22:09:52+00:00",
-   "description": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
    "categories": []
   },
   {
