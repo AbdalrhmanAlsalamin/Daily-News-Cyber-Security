@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-16T06:01:51+00:00",
+ "fetched_utc": "2026-12-16T08:01:43+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,32 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "published_utc": "2026-12-16T07:19:18+00:00",
+   "description": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "published_utc": "2026-12-16T06:26:32+00:00",
+   "description": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "published_utc": "2026-12-16T05:46:48+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+   "categories": []
+  },
   {
    "source": "Krebs on Security",
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -486,16 +512,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "published_utc": "2026-12-14T15:01:11+00:00",
-   "description": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
@@ -911,22 +927,6 @@
    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
    "published_utc": "2026-12-09T14:54:01+00:00",
    "description": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "published_utc": "2026-12-09T14:27:04+00:00",
-   "description": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "published_utc": "2026-12-09T12:40:00+00:00",
-   "description": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor",
    "categories": []
   },
   {
