@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T14:01:38+00:00",
+ "fetched_utc": "2026-12-17T15:01:45+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,28 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "published_utc": "2026-12-17T14:41:17+00:00",
+   "description": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Redis"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+   "published_utc": "2026-12-17T14:27:54+00:00",
+   "description": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "TikTok fined $2 bilion in Europe over addictive design",
@@ -420,16 +442,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "published_utc": "2026-12-16T13:01:09+00:00",
-   "description": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "SecurityWeek",
    "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
    "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
@@ -475,22 +487,6 @@
    "published_utc": "2026-12-16T11:46:04+00:00",
    "description": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "published_utc": "2026-12-16T11:31:30+00:00",
-   "description": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Allstate",
-    "Athene",
-    "data breach",
-    "Featured",
-    "insurance",
-    "MetLife"
-   ]
   },
   {
    "source": "The Hacker News",

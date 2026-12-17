@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 17 Dec 2026 12:34:56 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 14:41:43 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Redis Development Systems Hacked, Customer Data Exposed</title>
+		<link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Redis]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51568</guid>
+
+					<description><![CDATA[<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>
+<p>The post <a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/">Redis Development Systems Hacked, Customer Data Exposed</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
 		<link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
 		
@@ -208,28 +226,6 @@
 
 					<description><![CDATA[<p>Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.</p>
 <p>The post <a href="https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/">Trend Micro Hacked via NemesIIS Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
-		<link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Allstate]]></category>
-		<category><![CDATA[Athene]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[insurance]]></category>
-		<category><![CDATA[MetLife]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51523</guid>
-
-					<description><![CDATA[<p>Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.</p>
-<p>The post <a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
