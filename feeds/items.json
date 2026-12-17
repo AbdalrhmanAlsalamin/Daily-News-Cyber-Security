@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T06:01:41+00:00",
+ "fetched_utc": "2026-12-17T07:01:46+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -44,6 +44,14 @@
     "funding",
     "Irregular"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "published_utc": "2026-12-17T05:16:22+00:00",
+   "description": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
+   "categories": []
   },
   {
    "source": "BleepingComputer",
@@ -924,14 +932,6 @@
    "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
    "published_utc": "2026-12-10T18:07:02+00:00",
    "description": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "published_utc": "2026-12-10T17:43:18+00:00",
-   "description": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
    "categories": []
   },
   {
