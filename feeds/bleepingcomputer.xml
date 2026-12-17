@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 17 Dec 2026 08:53:32 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 10:00:32 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>New GhostBroker Android malware uses 133 exploits to root devices</title>
+        <link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
+        <pubDate>Thu, 17 Dec 2026 05:00:00 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Mobile]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</guid>
+        <description><![CDATA[A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]]]></description>
+ </item>
+
  <item>
         <title>US Justice Department confirms cyberattack amid AI hacking wave</title>
         <link>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</link>
@@ -184,18 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/</guid>
         <description><![CDATA[Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]]]></description>
- </item>
-
- <item>
-        <title>Insurance giant MetLife discloses breach of groups benefits portals</title>
-        <link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
-        <pubDate>Wed, 16 Dec 2026 02:19:18 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</guid>
-        <description><![CDATA[MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]]]></description>
  </item>
 
 </channel>

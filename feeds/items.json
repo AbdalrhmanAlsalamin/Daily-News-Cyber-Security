@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T09:01:52+00:00",
+ "fetched_utc": "2026-12-17T10:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,41 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "published_utc": "2026-12-17T10:00:00+00:00",
+   "description": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "categories": [
+    "Security",
+    "Mobile"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "published_utc": "2026-12-17T08:47:35+00:00",
+   "description": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "published_utc": "2026-12-17T08:36:28+00:00",
+   "description": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "published_utc": "2026-12-17T08:30:11+00:00",
+   "description": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
@@ -442,16 +477,6 @@
     "Featured",
     "VMware",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "published_utc": "2026-12-16T07:19:18+00:00",
-   "description": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
@@ -887,22 +912,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "published_utc": "2026-12-11T06:35:13+00:00",
-   "description": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "published_utc": "2026-12-11T05:03:54+00:00",
-   "description": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
@@ -924,14 +933,6 @@
    "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
    "published_utc": "2026-12-10T19:38:50+00:00",
    "description": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "published_utc": "2026-12-10T18:44:25+00:00",
-   "description": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
    "categories": []
   },
   {
