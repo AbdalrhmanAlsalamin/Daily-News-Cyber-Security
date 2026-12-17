@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 17 Dec 2026 05:59:59 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 10:54:37 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
+		<link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 10:54:33 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Abbott]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51560</guid>
+
+					<description><![CDATA[<p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p>
+<p>The post <a href="https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Code Execution Flaw in Cisco Firewalls Exploited in Attacks</title>
+		<link>https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 10:37:49 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Cisco]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[firewall]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51558</guid>
+
+					<description><![CDATA[<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>
+<p>The post <a href="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
 		<link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
 		
@@ -184,48 +224,6 @@
 
 					<description><![CDATA[<p>The cyberattacks across the country hit several states’ unemployment insurance portals. </p>
 <p>The post <a href="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
-		<link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 09:30:43 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[CISA KEV]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[OnlyOffice]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51517</guid>
-
-					<description><![CDATA[<p>The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.</p>
-<p>The post <a href="https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/">CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</title>
-		<link>https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 08:18:44 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[VMware]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51515</guid>
-
-					<description><![CDATA[<p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p>
-<p>The post <a href="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/">Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
