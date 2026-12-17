@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 17 Dec 2026 12:59:48 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 13:52:25 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>TikTok fined $2 bilion in Europe over addictive design</title>
+        <link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
+        <pubDate>Thu, 17 Dec 2026 08:24:48 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</guid>
+        <description><![CDATA[The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft: Users may need to reinstall Windows to fix update failures</title>
         <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
@@ -188,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/</guid>
         <description><![CDATA[Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]]]></description>
- </item>
-
- <item>
-        <title>Microsoft fixes Windows Hello issues caused by December updates</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</link>
-        <pubDate>Wed, 16 Dec 2026 05:54:04 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</guid>
-        <description><![CDATA[Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]]]></description>
  </item>
 
 </channel>
