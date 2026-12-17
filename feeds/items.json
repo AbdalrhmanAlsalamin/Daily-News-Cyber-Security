@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T22:01:52+00:00",
+ "fetched_utc": "2026-12-17T23:01:55+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "published_utc": "2026-12-17T22:35:32+00:00",
+   "description": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -1189,14 +1197,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
    "published_utc": "2026-12-03T09:00:00+00:00",
    "description": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-   "link": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-   "published_utc": "2026-12-02T21:57:23+00:00",
-   "description": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
    "categories": []
   },
   {
