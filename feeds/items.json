@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T16:01:48+00:00",
+ "fetched_utc": "2026-12-17T16:57:17+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,16 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "published_utc": "2026-12-17T16:38:25+00:00",
+   "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
    "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
    "published_utc": "2026-12-17T15:29:51+00:00",
@@ -47,7 +57,7 @@
   },
   {
    "source": "The Hacker News",
-   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
    "published_utc": "2026-12-17T14:55:00+00:00",
    "description": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
@@ -228,7 +238,7 @@
    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
    "published_utc": "2026-12-17T08:47:35+00:00",
-   "description": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "description": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years. \"These releases are part of PHP's",
    "categories": []
   },
   {
@@ -411,16 +421,6 @@
    "published_utc": "2026-12-16T16:56:17+00:00",
    "description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "published_utc": "2026-12-16T16:46:07+00:00",
-   "description": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
