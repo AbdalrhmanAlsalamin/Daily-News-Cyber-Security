@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T12:01:41+00:00",
+ "fetched_utc": "2026-12-17T13:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "published_utc": "2026-12-17T12:34:51+00:00",
+   "description": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+   "categories": [
+    "Government",
+    "Vulnerabilities",
+    "data breach",
+    "DOJ",
+    "Featured",
+    "Justice Department"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "published_utc": "2026-12-17T12:21:42+00:00",
+   "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
@@ -442,19 +467,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "published_utc": "2026-12-16T11:18:31+00:00",
-   "description": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "SAP",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft fixes Windows Hello issues caused by December updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
@@ -471,16 +483,6 @@
    "published_utc": "2026-12-16T10:24:02+00:00",
    "description": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "published_utc": "2026-12-16T09:34:00+00:00",
-   "description": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",

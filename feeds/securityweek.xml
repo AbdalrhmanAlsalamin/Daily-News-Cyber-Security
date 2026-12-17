@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 17 Dec 2026 11:53:21 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 12:34:56 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
+		<link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[DOJ]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Justice Department]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51565</guid>
+
+					<description><![CDATA[<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>
+<p>The post <a href="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
 		<link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
 		
@@ -209,25 +230,6 @@
 
 					<description><![CDATA[<p>Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI.</p>
 <p>The post <a href="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</title>
-		<link>https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[SAP]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51521</guid>
-
-					<description><![CDATA[<p>CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.</p>
-<p>The post <a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
