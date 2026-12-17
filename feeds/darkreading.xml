@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[What We Missed: Chinese Code Found in Air Force's Platform One]]></title>
+            <link><![CDATA[https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one]]></link>
+                        <description><![CDATA[In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.]]></description>
+                                                        <pubDate>Thu, 17 Dec 2026 21:30:07 GMT</pubDate>
+                                                                <dc:creator>Rob Wright, Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">airforce-aire_images-Getty-2268044162.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[UAE, Saudi Institutions Targeted by Hackers for Hire]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire]]></link>
                         <description><![CDATA[A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda0bd4d289b9aab1/6b1088925ba44d3eafda3174/vieo_dotshock_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltda0bd4d289b9aab1/6b1088925ba44d3eafda3174/vieo_dotshock_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">vieo_dotshock_shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp]]></link>
-                        <description><![CDATA[AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.]]></description>
-                                                        <pubDate>Wed, 02 Dec 2026 20:53:15 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">sound_wave-piranka-GettyImages-1287065728.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
