@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 16 Dec 2026 19:02:58 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 05:33:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
+		<link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Cybersecurity Funding]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[funding]]></category>
+		<category><![CDATA[Irregular]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51548</guid>
+
+					<description><![CDATA[<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>
+<p>The post <a href="https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Recently Patched FortiWeb Vulnerability Comes Under Attack</title>
 		<link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
 		
@@ -206,24 +226,6 @@
 
 					<description><![CDATA[<p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p>
 <p>The post <a href="https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/">Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
-		<link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[funding]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51509</guid>
-
-					<description><![CDATA[<p>Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.</p>
-<p>The post <a href="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/">Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

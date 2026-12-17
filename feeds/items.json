@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T02:01:44+00:00",
+ "fetched_utc": "2026-12-17T06:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,28 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "published_utc": "2026-12-17T06:00:00+00:00",
+   "description": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "published_utc": "2026-12-17T05:31:30+00:00",
+   "description": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Cybersecurity Funding",
+    "AI",
+    "funding",
+    "Irregular"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -509,18 +531,6 @@
    "published_utc": "2026-12-15T17:46:26+00:00",
    "description": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "published_utc": "2026-12-15T17:26:33+00:00",
-   "description": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Cybersecurity Funding",
-    "funding"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -1207,14 +1217,6 @@
     "Persona Identities",
     "The Industry Group"
    ]
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-   "published_utc": "2026-12-02T14:46:10+00:00",
-   "description": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
-   "categories": []
   },
   {
    "source": "Krebs on Security",
