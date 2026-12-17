@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-17T11:01:55+00:00",
+ "fetched_utc": "2026-12-17T12:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,32 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "published_utc": "2026-12-17T11:53:15+00:00",
+   "description": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "IIS",
+    "IIS2Bleed",
+    "Microsoft",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "published_utc": "2026-12-17T11:19:46+00:00",
+   "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "categories": [
+    "Microsoft",
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
@@ -429,17 +455,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-   "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-   "published_utc": "2026-12-16T11:08:31+00:00",
-   "description": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-   "categories": [
-    "Government",
-    "US"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft fixes Windows Hello issues caused by December updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
@@ -463,16 +478,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
    "published_utc": "2026-12-16T09:34:00+00:00",
    "description": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "published_utc": "2026-12-16T08:29:14+00:00",
-   "description": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
    "categories": [
     "Security"
    ]

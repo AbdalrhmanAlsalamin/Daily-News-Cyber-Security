@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 17 Dec 2026 10:54:37 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 11:53:21 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
+		<link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[IIS]]></category>
+		<category><![CDATA[IIS2Bleed]]></category>
+		<category><![CDATA[Microsoft]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51563</guid>
+
+					<description><![CDATA[<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p>
+<p>The post <a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Abbott Data Breach Reportedly Impacts 14.5 Million People</title>
 		<link>https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/</link>
 		
@@ -207,23 +228,6 @@
 
 					<description><![CDATA[<p>CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems.</p>
 <p>The post <a href="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</title>
-		<link>https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[US]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51519</guid>
-
-					<description><![CDATA[<p>The cyberattacks across the country hit several states’ unemployment insurance portals. </p>
-<p>The post <a href="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
