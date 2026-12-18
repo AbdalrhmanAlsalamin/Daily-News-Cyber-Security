@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Amid Increasing Attacks, Small Businesses Need More Government Support]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support]]></link>
+                        <description><![CDATA[The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.]]></description>
+                                                        <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+                                                                <dc:creator>Robert Lemos</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">small-business-computer-SaiArLawKa2-shutterstock.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall]]></link>
                         <description><![CDATA[The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.]]></description>
@@ -597,18 +609,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">databreach-Just_Super-Getty-1472024368.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms']]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms]]></link>
-                        <description><![CDATA[Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.]]></description>
-                                                        <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
-                                                                <dc:creator>Nate Nelson</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt68257ec1bf17bf37/6b103fcae912e1cac138ae95/Ghana_currency-RODWORKS-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Ghana_currency-RODWORKS-Getty.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

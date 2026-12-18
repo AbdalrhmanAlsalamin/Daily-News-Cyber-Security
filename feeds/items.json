@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T13:02:05+00:00",
+ "fetched_utc": "2026-12-18T14:02:07+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+   "published_utc": "2026-12-18T14:00:00+00:00",
+   "description": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Microsoft Security Scan Triggered Major Azure Outage",
@@ -1185,14 +1193,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
    "published_utc": "2026-12-03T20:50:06+00:00",
    "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "published_utc": "2026-12-03T09:00:00+00:00",
-   "description": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
    "categories": []
   },
   {
