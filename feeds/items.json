@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T11:02:06+00:00",
+ "fetched_utc": "2026-12-18T12:01:41+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,52 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "published_utc": "2026-12-18T11:41:57+00:00",
+   "description": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Ping Identity",
+    "PingAM",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "published_utc": "2026-12-18T11:24:48+00:00",
+   "description": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "published_utc": "2026-12-18T11:13:35+00:00",
+   "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "published_utc": "2026-12-18T11:04:15+00:00",
+   "description": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Drupal",
+    "exploited",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
@@ -124,10 +170,10 @@
   },
   {
    "source": "The Hacker News",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "published_utc": "2026-12-18T05:18:19+00:00",
-   "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+   "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
    "categories": []
   },
   {
@@ -464,36 +510,12 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "published_utc": "2026-12-17T05:31:30+00:00",
-   "description": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Cybersecurity Funding",
-    "AI",
-    "funding",
-    "Irregular"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
    "published_utc": "2026-12-17T05:16:22+00:00",
    "description": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "published_utc": "2026-12-17T01:34:34+00:00",
-   "description": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -566,21 +588,6 @@
    "published_utc": "2026-12-16T14:46:24+00:00",
    "description": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "published_utc": "2026-12-16T14:22:28+00:00",
-   "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "Fortinet",
-    "FortiWeb",
-    "vulnerability"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -866,14 +873,6 @@
    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
    "published_utc": "2026-12-14T10:03:00+00:00",
    "description": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "published_utc": "2026-12-14T09:28:23+00:00",
-   "description": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
    "categories": []
   },
   {

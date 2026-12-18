@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 18 Dec 2026 09:13:16 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 11:42:04 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Critical Ping Identity Vulnerability Exploited in Attacks</title>
+		<link>https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 11:41:57 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Ping Identity]]></category>
+		<category><![CDATA[PingAM]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51581</guid>
+
+					<description><![CDATA[<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p>
+<p>The post <a href="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Second Anthropic-Found Drupal Flaw Comes Under Attack</title>
+		<link>https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 11:04:15 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Drupal]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51579</guid>
+
+					<description><![CDATA[<p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.</p>
+<p>The post <a href="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/">Second Anthropic-Found Drupal Flaw Comes Under Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Barracuda Warns of Third Exploited ESG Vulnerability Since November</title>
 		<link>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</link>
 		
@@ -182,47 +222,6 @@
 
 					<description><![CDATA[<p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p>
 <p>The post <a href="https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
-		<link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 05:31:30 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Cybersecurity Funding]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[funding]]></category>
-		<category><![CDATA[Irregular]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51548</guid>
-
-					<description><![CDATA[<p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p>
-<p>The post <a href="https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Recently Patched FortiWeb Vulnerability Comes Under Attack</title>
-		<link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 14:22:28 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Fortinet]]></category>
-		<category><![CDATA[FortiWeb]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51533</guid>
-
-					<description><![CDATA[<p>Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally.</p>
-<p>The post <a href="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/">Recently Patched FortiWeb Vulnerability Comes Under Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
