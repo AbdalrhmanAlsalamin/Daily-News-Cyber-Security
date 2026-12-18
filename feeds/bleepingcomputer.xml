@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 18 Dec 2026 09:59:30 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 10:53:09 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Deloitte data breach exposed info of nearly 390,000 employees</title>
+        <link>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</link>
+        <pubDate>Fri, 18 Dec 2026 05:20:40 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</guid>
+        <description><![CDATA[Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]]]></description>
+ </item>
+
  <item>
         <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
         <link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/</guid>
         <description><![CDATA[The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]]]></description>
- </item>
-
- <item>
-        <title>Luxury watchmaker OMEGA discloses data breach impacting customers</title>
-        <link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
-        <pubDate>Wed, 16 Dec 2026 17:32:21 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</guid>
-        <description><![CDATA[Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]]]></description>
  </item>
 
 </channel>
