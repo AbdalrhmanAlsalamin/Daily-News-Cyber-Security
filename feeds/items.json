@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T16:01:58+00:00",
+ "fetched_utc": "2026-12-18T17:02:31+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -279,6 +279,14 @@
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "published_utc": "2026-12-18T05:18:19+00:00",
    "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "published_utc": "2026-12-17T22:55:02+00:00",
+   "description": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
    "categories": []
   },
   {
@@ -1183,14 +1191,6 @@
    "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
    "published_utc": "2026-12-03T21:47:22+00:00",
    "description": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "published_utc": "2026-12-03T21:23:04+00:00",
-   "description": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
    "categories": []
   },
   {
