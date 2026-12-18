@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T18:01:49+00:00",
+ "fetched_utc": "2026-12-18T19:01:56+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "published_utc": "2026-12-18T18:38:26+00:00",
+   "description": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -300,7 +308,7 @@
   {
    "source": "Dark Reading",
    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
    "published_utc": "2026-12-17T22:55:02+00:00",
    "description": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
    "categories": []
@@ -1183,14 +1191,6 @@
    "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
    "published_utc": "2026-12-03T22:27:31+00:00",
    "description": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "published_utc": "2026-12-03T21:47:22+00:00",
-   "description": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
    "categories": []
   },
   {
