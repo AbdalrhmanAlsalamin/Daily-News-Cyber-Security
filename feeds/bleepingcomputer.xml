@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Fri, 18 Dec 2026 07:59:08 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 08:59:28 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>1Password links November security breach to fake job interview</title>
+        <link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</link>
+        <pubDate>Fri, 18 Dec 2026 03:13:51 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</guid>
+        <description><![CDATA[1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]]]></description>
+ </item>
+
  <item>
         <title>Booking.com warns of third-party breach exposing ID verification data</title>
         <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
@@ -190,20 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</guid>
         <description><![CDATA[Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]]]></description>
- </item>
-
- <item>
-        <title>Resy dining reservation service taken offline after security incident</title>
-        <link>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</link>
-        <pubDate>Wed, 16 Dec 2026 15:46:03 -0500</pubDate>
-        <dc:creator>Mayank Parmar</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Business]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</guid>
-        <description><![CDATA[Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]]]></description>
  </item>
 
 </channel>
