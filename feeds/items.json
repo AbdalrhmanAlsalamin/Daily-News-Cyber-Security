@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T14:02:07+00:00",
+ "fetched_utc": "2026-12-18T15:02:00+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,41 @@
  "items": [
   {
    "source": "Dark Reading",
+   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+   "published_utc": "2026-12-18T15:00:00+00:00",
+   "description": "If your team can't report time to ownership, you need to build that metric.",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "published_utc": "2026-12-18T14:36:17+00:00",
+   "description": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Breaches",
+    "In Other News"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "published_utc": "2026-12-18T14:31:09+00:00",
+   "description": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Incident Response",
+    "1Password",
+    "data breach",
+    "Featured",
+    "Incident response"
+   ]
+  },
+  {
+   "source": "Dark Reading",
    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
    "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
    "published_utc": "2026-12-18T14:00:00+00:00",
@@ -38,8 +73,10 @@
    "published_utc": "2026-12-18T12:53:57+00:00",
    "description": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
    "categories": [
+    "Cloud Security",
     "Incident Response",
     "Azure",
+    "Featured",
     "Microsoft",
     "outage"
    ]
@@ -422,21 +459,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "published_utc": "2026-12-17T12:34:51+00:00",
-   "description": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-   "categories": [
-    "Government",
-    "Vulnerabilities",
-    "data breach",
-    "DOJ",
-    "Featured",
-    "Justice Department"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
@@ -444,21 +466,6 @@
    "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
    "categories": [
     "Microsoft"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "published_utc": "2026-12-17T11:53:15+00:00",
-   "description": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "IIS",
-    "IIS2Bleed",
-    "Microsoft",
-    "vulnerability"
    ]
   },
   {
@@ -1185,14 +1192,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
    "published_utc": "2026-12-03T21:23:04+00:00",
    "description": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "published_utc": "2026-12-03T20:50:06+00:00",
-   "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
    "categories": []
   },
   {

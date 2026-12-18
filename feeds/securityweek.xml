@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 18 Dec 2026 12:54:02 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 18 Dec 2026 14:50:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,13 +28,54 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</title>
+		<link>https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:36:17 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[In Other News]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51589</guid>
+
+					<description><![CDATA[<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p>
+<p>The post <a href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Fake Job Interview Led to 1Password Data Breach</title>
+		<link>https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 14:31:09 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Incident Response]]></category>
+		<category><![CDATA[1Password]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Incident response]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51587</guid>
+
+					<description><![CDATA[<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p>
+<p>The post <a href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Microsoft Security Scan Triggered Major Azure Outage</title>
 		<link>https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</link>
 		
 		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
 		<pubDate>Fri, 18 Dec 2026 12:53:57 +0000</pubDate>
-				<category><![CDATA[Incident Response]]></category>
+				<category><![CDATA[Cloud Security]]></category>
+		<category><![CDATA[Incident Response]]></category>
 		<category><![CDATA[Azure]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Microsoft]]></category>
 		<category><![CDATA[outage]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51585</guid>
@@ -178,48 +219,6 @@
 
 					<description><![CDATA[<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>
 <p>The post <a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/">Redis Development Systems Hacked, Customer Data Exposed</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
-		<link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
-				<category><![CDATA[Government]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[DOJ]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Justice Department]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51565</guid>
-
-					<description><![CDATA[<p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p>
-<p>The post <a href="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
-		<link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 11:53:15 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[IIS]]></category>
-		<category><![CDATA[IIS2Bleed]]></category>
-		<category><![CDATA[Microsoft]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51563</guid>
-
-					<description><![CDATA[<p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p>
-<p>The post <a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
