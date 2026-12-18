@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T21:01:46+00:00",
+ "fetched_utc": "2026-12-18T22:01:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "published_utc": "2026-12-18T21:36:22+00:00",
+   "description": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "published_utc": "2026-12-18T21:11:31+00:00",
+   "description": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -493,16 +511,6 @@
    "published_utc": "2026-12-17T13:51:19+00:00",
    "description": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "published_utc": "2026-12-17T13:24:48+00:00",
-   "description": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -1182,14 +1190,6 @@
    "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
    "published_utc": "2026-12-03T22:51:31+00:00",
    "description": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "published_utc": "2026-12-03T22:27:31+00:00",
-   "description": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
    "categories": []
   },
   {
