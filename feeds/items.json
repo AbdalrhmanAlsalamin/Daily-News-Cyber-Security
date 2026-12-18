@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T19:01:56+00:00",
+ "fetched_utc": "2026-12-18T20:02:17+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "published_utc": "2026-12-18T19:54:51+00:00",
+   "description": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -517,17 +527,6 @@
    "published_utc": "2026-12-17T11:30:39+00:00",
    "description": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "published_utc": "2026-12-17T11:19:46+00:00",
-   "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "categories": [
-    "Microsoft",
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
