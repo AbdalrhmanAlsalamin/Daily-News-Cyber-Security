@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T22:01:54+00:00",
+ "fetched_utc": "2026-12-18T23:01:56+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "published_utc": "2026-12-18T22:41:27+00:00",
+   "description": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "categories": [
+    "Security",
+    "Healthcare"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
@@ -484,16 +495,6 @@
     "Data Breaches",
     "data breach",
     "Redis"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "published_utc": "2026-12-17T14:27:54+00:00",
-   "description": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
