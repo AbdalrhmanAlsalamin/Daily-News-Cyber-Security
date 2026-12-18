@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T15:02:00+00:00",
+ "fetched_utc": "2026-12-18T16:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "published_utc": "2026-12-18T15:00:10+00:00",
+   "description": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "Dark Reading",
    "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
@@ -485,17 +495,6 @@
    "categories": [
     "Microsoft",
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "published_utc": "2026-12-17T10:00:00+00:00",
-   "description": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "categories": [
-    "Security",
-    "Mobile"
    ]
   },
   {
