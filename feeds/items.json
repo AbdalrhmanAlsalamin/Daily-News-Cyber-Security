@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T09:01:38+00:00",
+ "fetched_utc": "2026-12-18T10:01:59+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,53 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "published_utc": "2026-12-18T09:16:32+00:00",
+   "description": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "published_utc": "2026-12-18T09:12:30+00:00",
+   "description": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Barracuda",
+    "exploited",
+    "Featured",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "published_utc": "2026-12-18T09:06:31+00:00",
+   "description": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "SonicWall",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "published_utc": "2026-12-18T08:56:08+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "1Password links November security breach to fake job interview",
@@ -457,16 +504,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "published_utc": "2026-12-16T21:37:40+00:00",
-   "description": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
@@ -543,35 +580,6 @@
     "Fortinet",
     "FortiWeb",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "published_utc": "2026-12-16T13:05:45+00:00",
-   "description": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Oracle",
-    "Oracle CSPU",
-    "patches",
-    "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "published_utc": "2026-12-16T13:00:23+00:00",
-   "description": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-   "categories": [
-    "Cybersecurity Funding",
-    "Data Protection",
-    "Cyera",
-    "Data Security",
-    "funding",
-    "valuation"
    ]
   },
   {
@@ -866,14 +874,6 @@
    "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
    "published_utc": "2026-12-14T09:28:23+00:00",
    "description": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "published_utc": "2026-12-14T07:57:25+00:00",
-   "description": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
    "categories": []
   },
   {
