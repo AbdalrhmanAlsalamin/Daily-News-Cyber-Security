@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-19T08:01:55+00:00",
+ "fetched_utc": "2026-12-19T13:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,37 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "published_utc": "2026-12-19T12:58:06+00:00",
+   "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "Acronis",
+    "CISA KEV",
+    "exploited",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "published_utc": "2026-12-19T12:24:27+00:00",
+   "description": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+   "categories": [
+    "Cybercrime",
+    "ICS/OT",
+    "Featured",
+    "hacker",
+    "ICS",
+    "prison",
+    "Russia",
+    "sentenced"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -439,19 +470,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "published_utc": "2026-12-17T18:35:51+00:00",
-   "description": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Patch",
-    "PHP",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Germany sends Android device alerts to Keenadu malware victims",
    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
@@ -508,18 +526,6 @@
    "published_utc": "2026-12-17T14:49:19+00:00",
    "description": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "published_utc": "2026-12-17T14:41:17+00:00",
-   "description": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Redis"
-   ]
   },
   {
    "source": "The Hacker News",
