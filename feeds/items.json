@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-19T13:01:49+00:00",
+ "fetched_utc": "2026-12-19T16:01:59+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,27 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "published_utc": "2026-12-19T15:26:32+00:00",
+   "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published_utc": "2026-12-19T15:17:34+00:00",
+   "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "categories": [
+    "Security",
+    "Gaming"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -485,28 +506,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
    "published_utc": "2026-12-17T16:38:25+00:00",
    "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "published_utc": "2026-12-17T15:29:51+00:00",
-   "description": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence",
-    "Legal"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "published_utc": "2026-12-17T15:01:11+00:00",
-   "description": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
    "categories": [
     "Security"
    ]

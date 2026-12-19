@@ -11,11 +11,37 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Sat, 19 Dec 2026 14:57:23 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 15:52:56 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware</title>
+        <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
+        <pubDate>Sat, 19 Dec 2026 10:26:32 -0500</pubDate>
+        <dc:creator>Ax Sharma</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</guid>
+        <description><![CDATA[Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
+        <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
+        <pubDate>Sat, 19 Dec 2026 10:17:34 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Gaming]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</guid>
+        <description><![CDATA[Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]]]></description>
+ </item>
+
  <item>
         <title>Quest Diagnostics breach exposes health data of 2.45 million patients</title>
         <link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
@@ -172,34 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</guid>
         <description><![CDATA[The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]]]></description>
- </item>
-
- <item>
-        <title>FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
-        <link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
-        <pubDate>Thu, 17 Dec 2026 10:29:51 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Artificial Intelligence]]></category>
-
-        <category><![CDATA[Legal]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</guid>
-        <description><![CDATA[The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]]]></description>
- </item>
-
- <item>
-        <title>NemesIIS exploitation: From reconnaissance to ransomware   </title>
-        <link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
-        <pubDate>Thu, 17 Dec 2026 10:01:11 -0500</pubDate>
-        <dc:creator>Sponsored by ThreatLocker</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</guid>
-        <description><![CDATA[NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]]]></description>
  </item>
 
 </channel>
