@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-19T17:02:01+00:00",
+ "fetched_utc": "2026-12-19T20:01:45+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -38,7 +38,7 @@
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "published_utc": "2026-12-19T15:17:34+00:00",
-   "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "categories": [
     "Security",
     "Gaming"
