@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-18T23:01:56+00:00",
+ "fetched_utc": "2026-12-19T07:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -351,7 +351,7 @@
    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
    "published_utc": "2026-12-18T05:18:19+00:00",
-   "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+   "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:",
    "categories": []
   },
   {
