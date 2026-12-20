@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-20T11:01:54+00:00",
+ "fetched_utc": "2026-12-20T16:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "published_utc": "2026-12-20T15:26:44+00:00",
+   "description": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "categories": [
+    "Security",
+    "Legal"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
@@ -496,16 +507,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
    "published_utc": "2026-12-17T17:32:37+00:00",
    "description": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "published_utc": "2026-12-17T16:38:25+00:00",
-   "description": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
    "categories": [
     "Security"
    ]
