@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Sat, 19 Dec 2026 12:58:18 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 18:53:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</title>
+		<link>https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Mitel]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51600</guid>
+
+					<description><![CDATA[<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>
+<p>The post <a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</title>
 		<link>https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</link>
 		
@@ -205,26 +225,6 @@
 
 					<description><![CDATA[<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>
 <p>The post <a href="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</title>
-		<link>https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 09:06:31 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[SonicWall]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51574</guid>
-
-					<description><![CDATA[<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p>
-<p>The post <a href="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
