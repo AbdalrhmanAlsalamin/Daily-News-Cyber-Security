@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-20T17:02:04+00:00",
+ "fetched_utc": "2026-12-20T18:01:44+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -168,7 +168,7 @@
    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
    "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
    "published_utc": "2026-12-18T20:11:56+00:00",
-   "description": "Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "description": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
    "categories": []
   },
   {
