@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T16:02:00+00:00",
+ "fetched_utc": "2026-12-21T18:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "published_utc": "2026-12-21T16:59:49+00:00",
+   "description": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Protection",
+    "Meta",
+    "Microsoft",
+    "Post quantum cryptography",
+    "PQC",
+    "Quantum"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "LastPass warns of new phishing attacks targeting master passwords",
@@ -328,20 +344,6 @@
    "categories": [
     "Security",
     "Gaming"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-   "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-   "published_utc": "2026-12-19T12:58:06+00:00",
-   "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Acronis",
-    "CISA KEV",
-    "exploited",
-    "vulnerability"
    ]
   },
   {
