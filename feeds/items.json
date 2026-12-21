@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T08:01:59+00:00",
+ "fetched_utc": "2026-12-21T09:01:47+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,35 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "published_utc": "2026-12-21T08:37:18+00:00",
+   "description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Government",
+    "AI",
+    "bill",
+    "export controls",
+    "law"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "published_utc": "2026-12-21T08:26:35+00:00",
+   "description": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Featured",
+    "Japan",
+    "Konami"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
@@ -361,20 +390,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "published_utc": "2026-12-18T11:04:15+00:00",
-   "description": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Drupal",
-    "exploited",
-    "vulnerability",
-    "Zero-Day"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
    "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
@@ -392,21 +407,6 @@
    "description": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "published_utc": "2026-12-18T09:12:30+00:00",
-   "description": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Barracuda",
-    "exploited",
-    "Featured",
-    "vulnerability",
-    "Zero-Day"
    ]
   },
   {
