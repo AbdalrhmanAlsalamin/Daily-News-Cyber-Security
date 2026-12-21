@@ -11,6 +11,30 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[How SelectQuote Turned Compliance Into Better Access Control]]></title>
+            <link><![CDATA[https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control]]></link>
+                        <description><![CDATA[Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.]]></description>
+                                                        <pubDate>Mon, 21 Dec 2026 15:27:39 GMT</pubDate>
+                                                                <dc:creator>Jai Vijayan</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">access_Andrey_Popov_shutterstok.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[America's Cybersecurity Wake-Up Call]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call]]></link>
+                        <description><![CDATA[How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.]]></description>
+                                                        <pubDate>Mon, 21 Dec 2026 14:00:24 GMT</pubDate>
+                                                                <dc:creator>Bryson Byrd</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0d8d5e9636d74624/6b25c1c8badfa8c64268abf6/wake_up_Olga_Ihnatsyeva_getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">wake_up_Olga_Ihnatsyeva_getty.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Hollie Hennessy: OT has no air gap. Here's what leaders must fix]]></title>
             <link><![CDATA[https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix]]></link>
                         <description><![CDATA[Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.]]></description>
@@ -570,30 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">PLC-piyaset-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[How Frontier Models Change Everything &amp; Nothing About Cybersecurity]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity]]></link>
-                        <description><![CDATA[Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.]]></description>
-                                                        <pubDate>Fri, 04 Dec 2026 18:59:17 GMT</pubDate>
-                                                                <dc:creator>Ericka Chickowski</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">crossroads-gremlin-Getty2289528312.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[A Security Skeptic's Guide to Frontier Model Speculation]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation]]></link>
-                        <description><![CDATA[A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.]]></description>
-                                                        <pubDate>Fri, 04 Dec 2026 18:15:04 GMT</pubDate>
-                                                                <dc:creator>Ericka Chickowski</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">skeptic-ArmandBurger-Getty2067745860.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

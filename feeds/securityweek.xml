@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 21 Dec 2026 11:17:54 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 13:45:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Quest Diagnostics Data Breach Impacts 2.45 Million People</title>
+		<link>https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 13:45:35 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[healthcare]]></category>
+		<category><![CDATA[Quest Diagnostics]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51634</guid>
+
+					<description><![CDATA[<p>Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system.</p>
+<p>The post <a href="https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/">Quest Diagnostics Data Breach Impacts 2.45 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Max-Severity Vulnerabilities Patched in Apache Traffic Server</title>
+		<link>https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 13:10:55 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Apache]]></category>
+		<category><![CDATA[Apache Traffic Server]]></category>
+		<category><![CDATA[ATS]]></category>
+		<category><![CDATA[patches]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51631</guid>
+
+					<description><![CDATA[<p>Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.</p>
+<p>The post <a href="https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/">Max-Severity Vulnerabilities Patched in Apache Traffic Server</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
 		<link>https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</link>
 		
@@ -184,45 +224,6 @@
 
 					<description><![CDATA[<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>
 <p>The post <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</title>
-		<link>https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 14:36:17 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[In Other News]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51589</guid>
-
-					<description><![CDATA[<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p>
-<p>The post <a href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Fake Job Interview Led to 1Password Data Breach</title>
-		<link>https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 14:31:09 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Incident Response]]></category>
-		<category><![CDATA[1Password]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Incident response]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51587</guid>
-
-					<description><![CDATA[<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p>
-<p>The post <a href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
