@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 21 Dec 2026 11:58:04 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 12:56:25 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Nestlé data breach exposed information of 1 million accounts</title>
+        <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
+        <pubDate>Mon, 21 Dec 2026 07:56:24 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</guid>
+        <description><![CDATA[Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]]]></description>
+ </item>
+
  <item>
         <title>European railway operator Eurostar discloses data breach</title>
         <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
@@ -188,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</guid>
         <description><![CDATA[1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]]]></description>
- </item>
-
- <item>
-        <title>Booking.com warns of third-party breach exposing ID verification data</title>
-        <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
-        <pubDate>Thu, 17 Dec 2026 15:19:23 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</guid>
-        <description><![CDATA[Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]]]></description>
  </item>
 
 </channel>
