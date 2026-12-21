@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T09:01:47+00:00",
+ "fetched_utc": "2026-12-21T10:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,18 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "published_utc": "2026-12-21T09:50:31+00:00",
+   "description": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Guitar Center"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
@@ -340,20 +352,6 @@
    "published_utc": "2026-12-18T12:02:23+00:00",
    "description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "published_utc": "2026-12-18T11:41:57+00:00",
-   "description": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Ping Identity",
-    "PingAM",
-    "vulnerability"
-   ]
   },
   {
    "source": "The Hacker News",
