@@ -11,11 +11,47 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 21 Dec 2026 14:56:28 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 16:01:22 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>LastPass warns of new phishing attacks targeting master passwords</title>
+        <link>https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</link>
+        <pubDate>Mon, 21 Dec 2026 11:01:21 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</guid>
+        <description><![CDATA[LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Coinbase data breach exposes customer KYC verification information</title>
+        <link>https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</link>
+        <pubDate>Mon, 21 Dec 2026 10:26:55 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/</guid>
+        <description><![CDATA[Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Why Infostealer-Stolen Passwords Outlive the Infection</title>
+        <link>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</link>
+        <pubDate>Mon, 21 Dec 2026 10:01:11 -0500</pubDate>
+        <dc:creator>Sponsored by Specops Software</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</guid>
+        <description><![CDATA[Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]]]></description>
+ </item>
+
  <item>
         <title>Nestlé data breach exposed information of 1 million accounts</title>
         <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/</link>
@@ -164,42 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</guid>
         <description><![CDATA[Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]]]></description>
- </item>
-
- <item>
-        <title>Deloitte data breach exposed info of nearly 390,000 employees</title>
-        <link>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</link>
-        <pubDate>Fri, 18 Dec 2026 05:20:40 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</guid>
-        <description><![CDATA[Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]]]></description>
- </item>
-
- <item>
-        <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
-        <pubDate>Fri, 18 Dec 2026 04:16:32 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</guid>
-        <description><![CDATA[SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]]]></description>
- </item>
-
- <item>
-        <title>1Password links November security breach to fake job interview</title>
-        <link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</link>
-        <pubDate>Fri, 18 Dec 2026 03:13:51 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</guid>
-        <description><![CDATA[1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]]]></description>
  </item>
 
 </channel>
