@@ -11,13 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 21 Dec 2026 21:52:58 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 23:00:17 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
  <item>
-        <title>OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</title>
+        <title>Yazio data breach exposes personal data of 26.5 million users</title>
+        <link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
+        <pubDate>Mon, 21 Dec 2026 18:00:16 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</guid>
+        <description><![CDATA[Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]]]></description>
+ </item>
+
+ <item>
+        <title>OpenAI pauses experimental AI model after agents plan wedding, go off-task</title>
         <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
         <pubDate>Mon, 21 Dec 2026 16:02:55 -0500</pubDate>
         <dc:creator>Bill Toulas</dc:creator>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</guid>
         <description><![CDATA[Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]]]></description>
- </item>
-
- <item>
-        <title>Side-channel attack could leak 1Password vault data to any site</title>
-        <link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
-        <pubDate>Fri, 18 Dec 2026 14:54:51 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</guid>
-        <description><![CDATA[A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]]]></description>
  </item>
 
 </channel>

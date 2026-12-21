@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T22:02:11+00:00",
+ "fetched_utc": "2026-12-21T23:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,7 +25,25 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "published_utc": "2026-12-21T23:00:16+00:00",
+   "description": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "published_utc": "2026-12-21T21:48:37+00:00",
+   "description": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
    "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
    "published_utc": "2026-12-21T21:02:55+00:00",
    "description": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
@@ -477,16 +495,6 @@
    "published_utc": "2026-12-18T20:11:56+00:00",
    "description": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "published_utc": "2026-12-18T19:54:51+00:00",
-   "description": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1190,14 +1198,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
    "published_utc": "2026-12-07T18:20:28+00:00",
    "description": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-   "published_utc": "2026-12-07T15:55:18+00:00",
-   "description": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
    "categories": []
   },
   {
