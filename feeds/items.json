@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T19:31:36+00:00",
+ "fetched_utc": "2026-12-21T21:02:10+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "published_utc": "2026-12-21T19:31:58+00:00",
+   "description": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -1190,14 +1198,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
    "published_utc": "2026-12-07T15:55:18+00:00",
    "description": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-   "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-   "published_utc": "2026-12-04T20:39:25+00:00",
-   "description": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
    "categories": []
   },
   {
