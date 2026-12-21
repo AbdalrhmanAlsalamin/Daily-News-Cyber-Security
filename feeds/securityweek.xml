@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 21 Dec 2026 13:45:39 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 14:15:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>2026: The Year Cybersecurity Changed Speed</title>
+		<link>https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</link>
+		
+		<dc:creator><![CDATA[Brian Schleifer]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[ICS/OT]]></category>
+		<category><![CDATA[Management & Strategy]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[analysis]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[ICS]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51553</guid>
+
+					<description><![CDATA[<p>AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.</p>
+<p>The post <a href="https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/">2026: The Year Cybersecurity Changed Speed</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Quest Diagnostics Data Breach Impacts 2.45 Million People</title>
 		<link>https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/</link>
 		
@@ -201,29 +223,6 @@
 
 					<description><![CDATA[<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p>
 <p>The post <a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/">Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Russian Jailed in US for Role in ICS Hacking Spree</title>
-		<link>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Sat, 19 Dec 2026 12:24:27 +0000</pubDate>
-				<category><![CDATA[Cybercrime]]></category>
-		<category><![CDATA[ICS/OT]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[hacker]]></category>
-		<category><![CDATA[ICS]]></category>
-		<category><![CDATA[prison]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[sentenced]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51596</guid>
-
-					<description><![CDATA[<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>
-<p>The post <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

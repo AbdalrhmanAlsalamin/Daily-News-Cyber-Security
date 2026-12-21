@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T14:02:12+00:00",
+ "fetched_utc": "2026-12-21T15:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -38,6 +38,22 @@
    "published_utc": "2026-12-21T14:00:24+00:00",
    "description": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
    "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "published_utc": "2026-12-21T14:00:00+00:00",
+   "description": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "ICS/OT",
+    "Management & Strategy",
+    "AI",
+    "analysis",
+    "Featured",
+    "ICS"
+   ]
   },
   {
    "source": "SecurityWeek",
@@ -288,23 +304,6 @@
     "CISA KEV",
     "exploited",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "published_utc": "2026-12-19T12:24:27+00:00",
-   "description": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
-   "categories": [
-    "Cybercrime",
-    "ICS/OT",
-    "Featured",
-    "hacker",
-    "ICS",
-    "prison",
-    "Russia",
-    "sentenced"
    ]
   },
   {
