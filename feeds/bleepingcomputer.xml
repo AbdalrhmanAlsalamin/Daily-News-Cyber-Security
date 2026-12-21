@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 21 Dec 2026 10:54:26 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 11:58:04 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>European railway operator Eurostar discloses data breach</title>
+        <link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
+        <pubDate>Mon, 21 Dec 2026 06:38:02 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</guid>
+        <description><![CDATA[Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]]]></description>
+ </item>
+
  <item>
         <title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
         <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
@@ -188,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</guid>
         <description><![CDATA[Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]]]></description>
- </item>
-
- <item>
-        <title>Redis suffers security breach exposing customer database backups</title>
-        <link>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</link>
-        <pubDate>Thu, 17 Dec 2026 14:24:00 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</guid>
-        <description><![CDATA[Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]]]></description>
  </item>
 
 </channel>

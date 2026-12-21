@@ -11,6 +11,27 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Hollie Hennessy: OT has no air gap. Here's what leaders must fix]]></title>
+            <link><![CDATA[https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix]]></link>
+                        <description><![CDATA[Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.]]></description>
+                                                        <pubDate>Mon, 21 Dec 2026 11:30:35 GMT</pubDate>
+                                                                <dc:creator>Joan Goodchild</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix]]></guid>
+                    </item>        <item>
+            <title><![CDATA[Theresa Lanowitz on AI-driven offensive security and cyber resilience]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience]]></link>
+                        <description><![CDATA[Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.]]></description>
+                                                        <pubDate>Mon, 21 Dec 2026 11:14:11 GMT</pubDate>
+                                                                <dc:creator>Joan Goodchild</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience]]></guid>
+                    </item>        <item>
+            <title><![CDATA[Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks]]></link>
+                        <description><![CDATA[Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.]]></description>
+                                                        <pubDate>Mon, 21 Dec 2026 11:05:15 GMT</pubDate>
+                                                                <dc:creator>Joan Goodchild</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks]]></guid>
+                    </item>        <item>
             <title><![CDATA[Hackers Hit 2 Polish Energy Companies, Cause Disruption]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption]]></link>
                         <description><![CDATA[Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.]]></description>
@@ -573,42 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">skeptic-ArmandBurger-Getty2067745860.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[November's Outages Are a Resilience Wake-up Call]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call]]></link>
-                        <description><![CDATA[From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.]]></description>
-                                                        <pubDate>Fri, 04 Dec 2026 16:25:19 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Who's Responsible for the AI Agents Running in Your Network?]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network]]></link>
-                        <description><![CDATA[If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.]]></description>
-                                                        <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
-                                                                <dc:creator>Justin Henkel</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor]]></title>
-            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor]]></link>
-                        <description><![CDATA[US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.]]></description>
-                                                        <pubDate>Fri, 04 Dec 2026 14:14:58 GMT</pubDate>
-                                                                <dc:creator>Robert Lemos</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

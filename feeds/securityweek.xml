@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 21 Dec 2026 10:41:13 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 11:17:54 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
+		<link>https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 11:17:50 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[rogue AI]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51629</guid>
+
+					<description><![CDATA[<p>OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude.</p>
+<p>The post <a href="https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/">OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>British Tax Agency Data Breach Impacts 8.5 Million</title>
 		<link>https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/</link>
 		
@@ -202,27 +223,6 @@
 
 					<description><![CDATA[<p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p>
 <p>The post <a href="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Microsoft Security Scan Triggered Major Azure Outage</title>
-		<link>https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 12:53:57 +0000</pubDate>
-				<category><![CDATA[Cloud Security]]></category>
-		<category><![CDATA[Incident Response]]></category>
-		<category><![CDATA[Azure]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Microsoft]]></category>
-		<category><![CDATA[outage]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51585</guid>
-
-					<description><![CDATA[<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p>
-<p>The post <a href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">Microsoft Security Scan Triggered Major Azure Outage</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
