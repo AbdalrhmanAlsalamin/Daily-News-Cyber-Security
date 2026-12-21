@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T10:01:58+00:00",
+ "fetched_utc": "2026-12-21T11:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "published_utc": "2026-12-21T10:40:10+00:00",
+   "description": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "HMRC",
+    "UK"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
@@ -330,19 +343,6 @@
     "Featured",
     "Microsoft",
     "outage"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "published_utc": "2026-12-18T12:20:42+00:00",
-   "description": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
-   "categories": [
-    "M&A Tracker",
-    "Acquisition",
-    "M&A",
-    "Palo Alto Networks"
    ]
   },
   {

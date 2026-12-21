@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 21 Dec 2026 09:50:35 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 10:41:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>British Tax Agency Data Breach Impacts 8.5 Million</title>
+		<link>https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 10:40:10 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[HMRC]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51627</guid>
+
+					<description><![CDATA[<p>HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.</p>
+<p>The post <a href="https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/">British Tax Agency Data Breach Impacts 8.5 Million</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Guitar Center Data Breach Hits Nearly 4.4 Million People</title>
 		<link>https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</link>
 		
@@ -204,25 +223,6 @@
 
 					<description><![CDATA[<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p>
 <p>The post <a href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">Microsoft Security Scan Triggered Major Azure Outage</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</title>
-		<link>https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Fri, 18 Dec 2026 12:20:42 +0000</pubDate>
-				<category><![CDATA[M&A Tracker]]></category>
-		<category><![CDATA[Acquisition]]></category>
-		<category><![CDATA[M&A]]></category>
-		<category><![CDATA[Palo Alto Networks]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51583</guid>
-
-					<description><![CDATA[<p>Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.</p>
-<p>The post <a href="https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/">Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
