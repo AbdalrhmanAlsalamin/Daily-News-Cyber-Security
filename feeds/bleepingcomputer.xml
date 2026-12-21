@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 21 Dec 2026 02:53:46 GMT</pubDate>
+        <pubDate>Mon, 21 Dec 2026 03:53:56 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
+        <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
+        <pubDate>Sun, 20 Dec 2026 22:53:54 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</guid>
+        <description><![CDATA[A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]]]></description>
+ </item>
+
  <item>
         <title>Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
         <link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
@@ -188,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</guid>
         <description><![CDATA[Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]]]></description>
- </item>
-
- <item>
-        <title>Germany sends Android device alerts to Keenadu malware victims</title>
-        <link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</link>
-        <pubDate>Thu, 17 Dec 2026 12:32:37 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</guid>
-        <description><![CDATA[Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]]]></description>
  </item>
 
 </channel>
