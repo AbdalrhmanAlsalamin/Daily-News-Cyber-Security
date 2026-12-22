@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 12:27:07 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 13:47:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,43 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</title>
+		<link>https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 13:47:29 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[GPT-6.2 Cyber]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51659</guid>
+
+					<description><![CDATA[<p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p>
+<p>The post <a href="https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/">OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</title>
+		<link>https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 13:33:46 +0000</pubDate>
+				<category><![CDATA[Government]]></category>
+		<category><![CDATA[Australia]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51656</guid>
+
+					<description><![CDATA[<p>The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.</p>
+<p>The post <a href="https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/">Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>1 Million Email Addresses Exposed in Nestle Data Breach</title>
 		<link>https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/</link>
 		
@@ -186,46 +223,6 @@
 
 					<description><![CDATA[<p>AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.</p>
 <p>The post <a href="https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/">2026: The Year Cybersecurity Changed Speed</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Quest Diagnostics Data Breach Impacts 2.45 Million People</title>
-		<link>https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 13:45:35 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[healthcare]]></category>
-		<category><![CDATA[Quest Diagnostics]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51634</guid>
-
-					<description><![CDATA[<p>Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system.</p>
-<p>The post <a href="https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/">Quest Diagnostics Data Breach Impacts 2.45 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Max-Severity Vulnerabilities Patched in Apache Traffic Server</title>
-		<link>https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 13:10:55 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Apache]]></category>
-		<category><![CDATA[Apache Traffic Server]]></category>
-		<category><![CDATA[ATS]]></category>
-		<category><![CDATA[patches]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51631</guid>
-
-					<description><![CDATA[<p>Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.</p>
-<p>The post <a href="https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/">Max-Severity Vulnerabilities Patched in Apache Traffic Server</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

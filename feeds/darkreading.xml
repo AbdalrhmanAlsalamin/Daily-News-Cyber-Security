@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[AI Auditors Are Training Up to Find Proof of Governance In Action]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement]]></link>
+                        <description><![CDATA[A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.]]></description>
+                                                        <pubDate>Mon, 21 Dec 2026 23:18:38 GMT</pubDate>
+                                                                <dc:creator>Arielle Waldman</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">trust-puzzle-yusnizam-getty-1409309926.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[1Password Breach Illustrates the Dangers of Fake Interviews]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews]]></link>
                         <description><![CDATA[A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk]]></title>
-            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk]]></link>
-                        <description><![CDATA[Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.]]></description>
-                                                        <pubDate>Mon, 07 Dec 2026 18:20:28 GMT</pubDate>
-                                                                <dc:creator>Vaishnavi Khosla</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">magnifying_glass_-_spawns_-_Getty-2251056437.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

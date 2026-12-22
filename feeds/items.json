@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T13:01:53+00:00",
+ "fetched_utc": "2026-12-22T14:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "published_utc": "2026-12-22T13:47:29+00:00",
+   "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "AI",
+    "GPT-6.2 Cyber",
+    "OpenAI"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "published_utc": "2026-12-22T13:33:46+00:00",
+   "description": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
+   "categories": [
+    "Government",
+    "Australia",
+    "cyberattack"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
@@ -200,6 +225,14 @@
    "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
    "published_utc": "2026-12-22T02:26:28+00:00",
    "description": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "published_utc": "2026-12-21T23:18:38+00:00",
+   "description": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
    "categories": []
   },
   {
@@ -404,34 +437,6 @@
     "analysis",
     "Featured",
     "ICS"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-   "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-   "published_utc": "2026-12-21T13:45:35+00:00",
-   "description": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "healthcare",
-    "Quest Diagnostics"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "published_utc": "2026-12-21T13:10:55+00:00",
-   "description": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "Apache",
-    "Apache Traffic Server",
-    "ATS",
-    "patches",
-    "vulnerability"
    ]
   },
   {
@@ -1227,14 +1232,6 @@
    "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
    "published_utc": "2026-12-07T21:35:47+00:00",
    "description": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-   "published_utc": "2026-12-07T18:20:28+00:00",
-   "description": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
    "categories": []
   },
   {
