@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T22:01:58+00:00",
+ "fetched_utc": "2026-12-22T23:02:04+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "published_utc": "2026-12-22T22:32:06+00:00",
+   "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "published_utc": "2026-12-22T22:27:55+00:00",
+   "description": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -505,16 +523,6 @@
    "published_utc": "2026-12-21T14:00:24+00:00",
    "description": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "published_utc": "2026-12-21T12:56:24+00:00",
-   "description": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -1218,14 +1226,6 @@
    "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
    "published_utc": "2026-12-08T15:35:21+00:00",
    "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-   "published_utc": "2026-12-07T22:53:21+00:00",
-   "description": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
    "categories": []
   },
   {
