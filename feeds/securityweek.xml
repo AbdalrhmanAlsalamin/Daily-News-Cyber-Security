@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 13:47:32 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 14:29:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Game Over: Continue?</title>
+		<link>https://www.securityweek.com/game-over-continue/</link>
+		
+		<dc:creator><![CDATA[Tod Beardsley]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
+				<category><![CDATA[Incident Response]]></category>
+		<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Patch]]></category>
+		<category><![CDATA[vulnerabiliites]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51661</guid>
+
+					<description><![CDATA[<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>
+<p>The post <a href="https://www.securityweek.com/game-over-continue/">Game Over: Continue?</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</title>
 		<link>https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/</link>
 		
@@ -201,28 +220,6 @@
 
 					<description><![CDATA[<p>Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.</p>
 <p>The post <a href="https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/">AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>2026: The Year Cybersecurity Changed Speed</title>
-		<link>https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/</link>
-		
-		<dc:creator><![CDATA[Brian Schleifer]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[ICS/OT]]></category>
-		<category><![CDATA[Management & Strategy]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[analysis]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[ICS]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51553</guid>
-
-					<description><![CDATA[<p>AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies.</p>
-<p>The post <a href="https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/">2026: The Year Cybersecurity Changed Speed</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

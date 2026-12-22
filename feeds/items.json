@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T14:02:03+00:00",
+ "fetched_utc": "2026-12-22T15:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Game Over: Continue?",
+   "link": "https://www.securityweek.com/game-over-continue/",
+   "published_utc": "2026-12-22T14:30:00+00:00",
+   "description": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+   "categories": [
+    "Incident Response",
+    "Vulnerabilities",
+    "Patch",
+    "vulnerabiliites"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
@@ -422,22 +435,6 @@
    "published_utc": "2026-12-21T14:00:24+00:00",
    "description": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "2026: The Year Cybersecurity Changed Speed",
-   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-   "published_utc": "2026-12-21T14:00:00+00:00",
-   "description": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "ICS/OT",
-    "Management & Strategy",
-    "AI",
-    "analysis",
-    "Featured",
-    "ICS"
-   ]
   },
   {
    "source": "BleepingComputer",
