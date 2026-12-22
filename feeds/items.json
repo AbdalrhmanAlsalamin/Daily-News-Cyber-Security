@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-21T23:01:52+00:00",
+ "fetched_utc": "2026-12-22T00:01:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,44 @@
   }
  },
  "items": [
+  {
+   "source": "Krebs on Security",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "published_utc": "2026-12-21T23:05:56+00:00",
+   "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+   "categories": [
+    "A Little Sunshine",
+    "Data Breaches",
+    "Ne'er-Do-Well News",
+    "Abdel-Kahim El Ahmadi",
+    "Adel Zohair El Mainy",
+    "Allison Nixon",
+    "Austin Larsen",
+    "Charles Carmakal",
+    "Gabriel Kimiaie-Asadi Bildstein",
+    "Gnostic Players",
+    "Google Threat Intelligence Group",
+    "Instructure",
+    "iVerify",
+    "Kuroi",
+    "LAPSUS$",
+    "Pepijn van der Stap",
+    "Raphael Lenoir",
+    "RTL",
+    "Salesloft",
+    "Salesloft Drift",
+    "Scattered LAPSUS$ Hunters",
+    "Scattered Spider",
+    "Sébastien Raoult",
+    "Sezyo Kaizen",
+    "ShinyHunters",
+    "Snowflake",
+    "TeamPCP",
+    "The Department of Justice",
+    "Unit 221B"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Yazio data breach exposes personal data of 26.5 million users",
@@ -1332,40 +1370,6 @@
     "Spur",
     "Synthient",
     "Vladimir Fomenko"
-   ]
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-   "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-   "published_utc": "2026-11-03T02:24:31+00:00",
-   "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown say the action is likely to sever the botnet's access to more than 10 million additional compromised systems, including other Internet of Things (IoT) products such as Android-based healthcare devices and karaoke machines.",
-   "categories": [
-    "A Little Sunshine",
-    "Internet of Things (IoT)",
-    "Ne'er-Do-Well News",
-    "Web Fraud 2.0",
-    "Alarum Technologies",
-    "AppSalt",
-    "Ben Brundage",
-    "BMW/IPWeb",
-    "EarnFM",
-    "GaGaNode",
-    "google",
-    "Google Threat Intelligence Group",
-    "Honeygain",
-    "Jaguar",
-    "Kimwolf",
-    "LINKFOG",
-    "MECOOL",
-    "Motion Picture Association",
-    "NetNut",
-    "Skyworth Technology",
-    "Source",
-    "Superbox",
-    "Synthient",
-    "Traffmonetizer",
-    "XCPE botnet"
    ]
   }
  ]
