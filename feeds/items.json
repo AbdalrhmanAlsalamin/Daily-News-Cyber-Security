@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T11:02:01+00:00",
+ "fetched_utc": "2026-12-22T12:01:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "published_utc": "2026-12-22T11:52:33+00:00",
+   "description": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+   "categories": [
+    "Cybercrime",
+    "arrested",
+    "charged",
+    "Featured",
+    "hacker",
+    "ShinyHunters"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "published_utc": "2026-12-22T11:11:31+00:00",
+   "description": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
@@ -462,18 +487,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "published_utc": "2026-12-21T09:50:31+00:00",
-   "description": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Guitar Center"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
    "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
@@ -546,17 +559,6 @@
    "published_utc": "2026-12-19T06:49:06+00:00",
    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "published_utc": "2026-12-18T22:41:27+00:00",
-   "description": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "categories": [
-    "Security",
-    "Healthcare"
-   ]
   },
   {
    "source": "Dark Reading",
