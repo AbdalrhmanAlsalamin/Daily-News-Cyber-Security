@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 21 Dec 2026 16:59:53 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 05:51:37 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -35,6 +35,7 @@
 		<pubDate>Mon, 21 Dec 2026 16:59:49 +0000</pubDate>
 				<category><![CDATA[Artificial Intelligence]]></category>
 		<category><![CDATA[Data Protection]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[Meta]]></category>
 		<category><![CDATA[Microsoft]]></category>
 		<category><![CDATA[Post quantum cryptography]]></category>
