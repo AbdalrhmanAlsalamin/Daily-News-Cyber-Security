@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T12:01:50+00:00",
+ "fetched_utc": "2026-12-22T13:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,58 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "published_utc": "2026-12-22T12:26:58+00:00",
+   "description": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Nestle"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "published_utc": "2026-12-22T12:18:55+00:00",
+   "description": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+   "categories": [
+    "Incident Response",
+    "AdvancedMD",
+    "cyberattack",
+    "healthcare",
+    "LifeStance"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "published_utc": "2026-12-22T12:17:34+00:00",
+   "description": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "published_utc": "2026-12-22T12:01:04+00:00",
+   "description": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "published_utc": "2026-12-22T12:00:00+00:00",
+   "description": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
@@ -87,7 +139,7 @@
   },
   {
    "source": "BleepingComputer",
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
    "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
    "published_utc": "2026-12-22T09:01:11+00:00",
    "description": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
@@ -443,21 +495,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "published_utc": "2026-12-21T11:17:50+00:00",
-   "description": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "AI",
-    "Anthropic",
-    "Featured",
-    "OpenAI",
-    "rogue AI"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
    "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
@@ -472,19 +509,6 @@
    "published_utc": "2026-12-21T11:05:15+00:00",
    "description": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "published_utc": "2026-12-21T10:40:10+00:00",
-   "description": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "HMRC",
-    "UK"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -523,17 +547,6 @@
    "description": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "published_utc": "2026-12-19T15:17:34+00:00",
-   "description": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
-   "categories": [
-    "Security",
-    "Gaming"
    ]
   },
   {
@@ -889,27 +902,11 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "published_utc": "2026-12-16T16:56:17+00:00",
-   "description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
    "published_utc": "2026-12-16T15:48:55+00:00",
    "description": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "published_utc": "2026-12-16T15:16:11+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
    "categories": []
   },
   {

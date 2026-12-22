@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 22 Dec 2026 12:01:34 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 12:52:24 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Archetyp dark web marketplace admin gets nine years in prison</title>
+        <link>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</link>
+        <pubDate>Tue, 22 Dec 2026 07:17:34 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</guid>
+        <description><![CDATA[The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]]]></description>
+ </item>
+
  <item>
         <title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
         <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
@@ -41,7 +53,7 @@
  </item>
 
  <item>
-        <title>US charges ShinyHunters members of operating BreachForums hacker forum</title>
+        <title>US charges ShinyHunters members with operating BreachForums hacker forum</title>
         <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
         <pubDate>Tue, 22 Dec 2026 04:01:11 -0500</pubDate>
         <dc:creator>Sergiu Gatlan</dc:creator>
@@ -186,20 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
         <description><![CDATA[Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]]]></description>
- </item>
-
- <item>
-        <title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
-        <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
-        <pubDate>Sat, 19 Dec 2026 10:17:34 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Gaming]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</guid>
-        <description><![CDATA[Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]]]></description>
  </item>
 
 </channel>
