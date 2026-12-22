@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T16:01:51+00:00",
+ "fetched_utc": "2026-12-22T17:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,29 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "published_utc": "2026-12-22T16:33:51+00:00",
+   "description": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Yazio"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "published_utc": "2026-12-22T16:32:08+00:00",
+   "description": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
@@ -384,23 +407,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "published_utc": "2026-12-21T16:59:49+00:00",
-   "description": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Protection",
-    "Featured",
-    "Meta",
-    "Microsoft",
-    "Post quantum cryptography",
-    "PQC",
-    "Quantum"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "LastPass warns of new phishing attacks targeting master passwords",
    "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
@@ -546,17 +552,6 @@
    "description": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "published_utc": "2026-12-20T15:26:44+00:00",
-   "description": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-   "categories": [
-    "Security",
-    "Legal"
    ]
   },
   {

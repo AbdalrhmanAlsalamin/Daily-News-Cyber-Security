@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 14:29:05 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 16:33:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Hackers Accessed Data of 26.5 Million Yazio Users</title>
+		<link>https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 16:33:51 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Yazio]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51664</guid>
+
+					<description><![CDATA[<p>Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p>
+<p>The post <a href="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">Hackers Accessed Data of 26.5 Million Yazio Users</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Game Over: Continue?</title>
 		<link>https://www.securityweek.com/game-over-continue/</link>
 		
@@ -197,29 +215,6 @@
 
 					<description><![CDATA[<p>OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.</p>
 <p>The post <a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/">Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</title>
-		<link>https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 16:59:49 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Data Protection]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Meta]]></category>
-		<category><![CDATA[Microsoft]]></category>
-		<category><![CDATA[Post quantum cryptography]]></category>
-		<category><![CDATA[PQC]]></category>
-		<category><![CDATA[Quantum]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51641</guid>
-
-					<description><![CDATA[<p>Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.</p>
-<p>The post <a href="https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/">AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
