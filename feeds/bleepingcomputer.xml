@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 22 Dec 2026 17:52:11 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 19:01:00 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>German police investigate teen behind AI-built Prime Market drug platform</title>
+        <link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
+        <pubDate>Tue, 22 Dec 2026 13:50:58 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Legal]]></category>
+
+        <category><![CDATA[Artificial Intelligence]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</guid>
+        <description><![CDATA[German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]]]></description>
+ </item>
+
  <item>
         <title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
         <link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
@@ -186,18 +200,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</guid>
         <description><![CDATA[Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]]]></description>
- </item>
-
- <item>
-        <title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
-        <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
-        <pubDate>Sun, 20 Dec 2026 22:53:54 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</guid>
-        <description><![CDATA[A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]]]></description>
  </item>
 
 </channel>
