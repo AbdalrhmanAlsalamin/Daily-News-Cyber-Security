@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 22 Dec 2026 07:56:24 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 09:01:13 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>US charges ShinyHunters members of operating BreachForums hacker forum</title>
+        <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
+        <pubDate>Tue, 22 Dec 2026 04:01:11 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</guid>
+        <description><![CDATA[The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]]]></description>
+ </item>
+
  <item>
         <title>Yazio data breach exposes personal data of 26.5 million users</title>
         <link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/</guid>
         <description><![CDATA[Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]]]></description>
- </item>
-
- <item>
-        <title>Polish energy giants hit by cyberattacks disrupting gas station sales</title>
-        <link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
-        <pubDate>Fri, 18 Dec 2026 15:12:09 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</guid>
-        <description><![CDATA[Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]]]></description>
  </item>
 
 </channel>
