@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 09:44:49 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 10:50:30 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense</title>
+		<link>https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Microsoft]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51648</guid>
+
+					<description><![CDATA[<p>Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. </p>
+<p>The post <a href="https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/">Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</title>
 		<link>https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</link>
 		
@@ -207,27 +225,6 @@
 
 					<description><![CDATA[<p>Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.</p>
 <p>The post <a href="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/">Guitar Center Data Breach Hits Nearly 4.4 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
-		<link>https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 08:37:18 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Government]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[bill]]></category>
-		<category><![CDATA[export controls]]></category>
-		<category><![CDATA[law]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51616</guid>
-
-					<description><![CDATA[<p>Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.</p>
-<p>The post <a href="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/">Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
