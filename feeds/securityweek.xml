@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 05:51:37 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 07:07:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</title>
+		<link>https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 07:06:58 +0000</pubDate>
+				<category><![CDATA[Mobile & Wireless]]></category>
+		<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Apple]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[iOS]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51643</guid>
+
+					<description><![CDATA[<p>OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.</p>
+<p>The post <a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/">Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</title>
 		<link>https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/</link>
 		
@@ -206,26 +227,6 @@
 
 					<description><![CDATA[<p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p>
 <p>The post <a href="https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/">Konami Data Breach May Affect 2.2 Million Records</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</title>
-		<link>https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[CISA KEV]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Mitel]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51600</guid>
-
-					<description><![CDATA[<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>
-<p>The post <a href="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

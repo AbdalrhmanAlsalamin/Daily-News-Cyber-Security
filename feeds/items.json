@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T06:02:01+00:00",
+ "fetched_utc": "2026-12-22T08:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,29 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "published_utc": "2026-12-22T07:33:08+00:00",
+   "description": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+   "published_utc": "2026-12-22T07:06:58+00:00",
+   "description": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
+   "categories": [
+    "Mobile & Wireless",
+    "Vulnerabilities",
+    "Apple",
+    "Featured",
+    "iOS",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -291,7 +314,7 @@
   },
   {
    "source": "The Hacker News",
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
    "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
    "published_utc": "2026-12-21T12:29:54+00:00",
    "description": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
@@ -451,20 +474,6 @@
    "categories": [
     "Security",
     "Legal"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "published_utc": "2026-12-20T11:00:00+00:00",
-   "description": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "CISA KEV",
-    "exploited",
-    "Mitel",
-    "vulnerability"
    ]
   },
   {
@@ -909,14 +918,6 @@
    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
    "published_utc": "2026-12-16T12:54:08+00:00",
    "description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Rebuild the planet",
-   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "published_utc": "2026-12-16T11:46:04+00:00",
-   "description": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
    "categories": []
   },
   {
