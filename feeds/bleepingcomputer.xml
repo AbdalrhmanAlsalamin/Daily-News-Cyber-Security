@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 22 Dec 2026 14:52:27 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 15:54:53 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>USPS confirms cyberattack after 'The Cabal' claims data theft</title>
+        <link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
+        <pubDate>Tue, 22 Dec 2026 10:36:47 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</guid>
+        <description><![CDATA[The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]]]></description>
+ </item>
+
  <item>
         <title>Archetyp dark web marketplace admin gets nine years in prison</title>
         <link>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</link>
@@ -186,18 +198,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</guid>
         <description><![CDATA[A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]]]></description>
- </item>
-
- <item>
-        <title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
-        <link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-        <pubDate>Sat, 19 Dec 2026 10:26:32 -0500</pubDate>
-        <dc:creator>Ax Sharma</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</guid>
-        <description><![CDATA[Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]]]></description>
  </item>
 
 </channel>
