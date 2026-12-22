@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 07:07:31 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 09:44:49 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</title>
+		<link>https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 09:44:41 +0000</pubDate>
+				<category><![CDATA[Cloud Security]]></category>
+		<category><![CDATA[cloud security]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Ivanti]]></category>
+		<category><![CDATA[Ivanti ITSM]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51646</guid>
+
+					<description><![CDATA[<p>The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.</p>
+<p>The post <a href="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/">Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</title>
 		<link>https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</link>
 		
@@ -207,26 +228,6 @@
 
 					<description><![CDATA[<p>Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.</p>
 <p>The post <a href="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/">Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Konami Data Breach May Affect 2.2 Million Records</title>
-		<link>https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 08:26:35 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[Japan]]></category>
-		<category><![CDATA[Konami]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51613</guid>
-
-					<description><![CDATA[<p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p>
-<p>The post <a href="https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/">Konami Data Breach May Affect 2.2 Million Records</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

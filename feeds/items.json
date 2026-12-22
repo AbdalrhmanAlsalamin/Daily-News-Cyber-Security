@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T09:01:55+00:00",
+ "fetched_utc": "2026-12-22T10:01:55+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -24,6 +24,21 @@
  },
  "items": [
   {
+   "source": "SecurityWeek",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "published_utc": "2026-12-22T09:44:41+00:00",
+   "description": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "Cloud Security",
+    "cloud security",
+    "cyberattack",
+    "Featured",
+    "Ivanti",
+    "Ivanti ITSM"
+   ]
+  },
+  {
    "source": "BleepingComputer",
    "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
    "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
@@ -32,6 +47,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "published_utc": "2026-12-22T08:51:20+00:00",
+   "description": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+   "categories": []
   },
   {
    "source": "The Hacker News",
@@ -441,20 +464,6 @@
     "bill",
     "export controls",
     "law"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
-   "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-   "published_utc": "2026-12-21T08:26:35+00:00",
-   "description": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Featured",
-    "Japan",
-    "Konami"
    ]
   },
   {
@@ -910,14 +919,6 @@
    "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
    "published_utc": "2026-12-16T14:46:24+00:00",
    "description": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "published_utc": "2026-12-16T12:54:08+00:00",
-   "description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
    "categories": []
   },
   {
