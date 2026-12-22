@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Zero-Click RCE Chain Opens Devices to Takeover via Google Messages]]></title>
+            <link><![CDATA[https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages]]></link>
+                        <description><![CDATA[A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.]]></description>
+                                                        <pubDate>Tue, 22 Dec 2026 19:22:06 GMT</pubDate>
+                                                                <dc:creator>Alexander Culafi</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[AI Auditors Are Training Up to Find Proof of Governance in Action]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement]]></link>
                         <description><![CDATA[A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">apicyber_Who_is_Danny_shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[FBI: Artex Won't Wait for Human-Speed Containment Measures]]></title>
-            <link><![CDATA[https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures]]></link>
-                        <description><![CDATA[A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.]]></description>
-                                                        <pubDate>Mon, 07 Dec 2026 21:35:47 GMT</pubDate>
-                                                                <dc:creator>Alexander Culafi</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
