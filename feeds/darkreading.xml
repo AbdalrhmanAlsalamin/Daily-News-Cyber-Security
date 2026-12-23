@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Carnegie Mellon, Duke Face AI-Assisted Cyberattacks]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks]]></link>
+                        <description><![CDATA[The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.]]></description>
+                                                        <pubDate>Wed, 23 Dec 2026 20:00:16 GMT</pubDate>
+                                                                <dc:creator>Tara Seals</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">graduation-Rattankun-GettyImages-1127339203.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA['SyncPress' Campaign Kicks Off WordPress Attackapalooza]]></title>
             <link><![CDATA[https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza]]></link>
                         <description><![CDATA[A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">bugs_TSViPhoto_shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem]]></link>
-                        <description><![CDATA[Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.]]></description>
-                                                        <pubDate>Tue, 08 Dec 2026 21:38:32 GMT</pubDate>
-                                                                <dc:creator>Rob Wright</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1de639cb6b7e8ba2/6b185e3725d1960360cfa7b2/mcp-Narong_Rammanee-Getty-2300887422.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1de639cb6b7e8ba2/6b185e3725d1960360cfa7b2/mcp-Narong_Rammanee-Getty-2300887422.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">mcp-Narong_Rammanee-Getty-2300887422.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

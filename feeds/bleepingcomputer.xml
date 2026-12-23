@@ -11,11 +11,37 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 23 Dec 2026 19:53:17 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 20:56:30 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Casio says Yotpo breach exposed 1.35 million customer records</title>
+        <link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+        <pubDate>Wed, 23 Dec 2026 15:56:29 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</guid>
+        <description><![CDATA[Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Australian agencies pause online services over holidays to thwart hackers</title>
+        <link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
+        <pubDate>Wed, 23 Dec 2026 15:19:22 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Government]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</guid>
+        <description><![CDATA[Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]]]></description>
+ </item>
+
  <item>
         <title>W3C resets all account passwords after hackers breach its systems</title>
         <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
@@ -178,30 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</guid>
         <description><![CDATA[The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]]]></description>
- </item>
-
- <item>
-        <title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
-        <link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
-        <pubDate>Tue, 22 Dec 2026 06:11:31 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</guid>
-        <description><![CDATA[Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]]]></description>
- </item>
-
- <item>
-        <title>Apple patches MobileBackup zero-day flaw exploited in attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</link>
-        <pubDate>Tue, 22 Dec 2026 05:05:05 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</guid>
-        <description><![CDATA[Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]]]></description>
  </item>
 
 </channel>
