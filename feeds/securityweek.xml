@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 23 Dec 2026 11:50:20 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 13:49:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
+		<link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[aerospace]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[defense]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51700</guid>
+
+					<description><![CDATA[<p>The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.</p>
+<p>The post <a href="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</title>
 		<link>https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</link>
 		
@@ -193,26 +212,6 @@
 
 					<description><![CDATA[<p>A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.</p>
 <p>The post <a href="https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/">1 Million Email Addresses Exposed in Nestle Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</title>
-		<link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
-				<category><![CDATA[Incident Response]]></category>
-		<category><![CDATA[AdvancedMD]]></category>
-		<category><![CDATA[cyberattack]]></category>
-		<category><![CDATA[healthcare]]></category>
-		<category><![CDATA[LifeStance]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51652</guid>
-
-					<description><![CDATA[<p>AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.</p>
-<p>The post <a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T13:01:58+00:00",
+ "fetched_utc": "2026-12-23T14:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,29 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "published_utc": "2026-12-23T13:54:39+00:00",
+   "description": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "published_utc": "2026-12-23T13:49:52+00:00",
+   "description": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "aerospace",
+    "AI",
+    "defense"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
@@ -192,6 +215,14 @@
    "categories": []
   },
   {
+   "source": "Dark Reading",
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "published_utc": "2026-12-22T21:30:16+00:00",
+   "description": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "categories": []
+  },
+  {
    "source": "BleepingComputer",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
    "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
@@ -326,20 +357,6 @@
     "Data Breaches",
     "data breach",
     "Nestle"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-   "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-   "published_utc": "2026-12-22T12:18:55+00:00",
-   "description": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
-   "categories": [
-    "Incident Response",
-    "AdvancedMD",
-    "cyberattack",
-    "healthcare",
-    "LifeStance"
    ]
   },
   {
@@ -519,17 +536,6 @@
    "published_utc": "2026-12-21T19:31:58+00:00",
    "description": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "published_utc": "2026-12-21T19:02:59+00:00",
-   "description": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -1217,14 +1223,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
    "published_utc": "2026-12-08T18:37:33+00:00",
    "description": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-   "published_utc": "2026-12-08T15:35:21+00:00",
-   "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
    "categories": []
   },
   {
