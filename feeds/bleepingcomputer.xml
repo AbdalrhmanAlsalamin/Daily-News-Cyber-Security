@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 23 Dec 2026 07:52:09 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 08:53:09 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Man pleads guilty to laundering crypto stolen in $190 million heist</title>
+        <link>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</link>
+        <pubDate>Wed, 23 Dec 2026 03:30:49 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[CryptoCurrency]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</guid>
+        <description><![CDATA[A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]]]></description>
+ </item>
+
  <item>
         <title>Insurance giant Sompo warns of breach exposing 27.6 million records</title>
         <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
@@ -190,18 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/</guid>
         <description><![CDATA[Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]]]></description>
- </item>
-
- <item>
-        <title>Why Infostealer-Stolen Passwords Outlive the Infection</title>
-        <link>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</link>
-        <pubDate>Mon, 21 Dec 2026 10:01:11 -0500</pubDate>
-        <dc:creator>Sponsored by Specops Software</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/</guid>
-        <description><![CDATA[Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]]]></description>
  </item>
 
 </channel>
