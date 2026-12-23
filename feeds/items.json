@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T10:01:51+00:00",
+ "fetched_utc": "2026-12-23T10:57:09+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,34 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "published_utc": "2026-12-23T10:40:05+00:00",
+   "description": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "published_utc": "2026-12-23T10:00:46+00:00",
+   "description": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "published_utc": "2026-12-23T09:34:17+00:00",
+   "description": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -498,32 +526,12 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "published_utc": "2026-12-21T16:01:21+00:00",
-   "description": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "How SelectQuote Turned Compliance Into Better Access Control",
    "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
    "published_utc": "2026-12-21T15:27:39+00:00",
    "description": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "published_utc": "2026-12-21T15:26:55+00:00",
-   "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -883,14 +891,6 @@
    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
    "published_utc": "2026-12-17T08:30:11+00:00",
    "description": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "published_utc": "2026-12-17T08:01:26+00:00",
-   "description": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
    "categories": []
   },
   {
