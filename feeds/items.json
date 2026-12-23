@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T14:01:57+00:00",
+ "fetched_utc": "2026-12-23T16:01:49+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,32 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "published_utc": "2026-12-23T15:43:25+00:00",
+   "description": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "published_utc": "2026-12-23T15:29:06+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "published_utc": "2026-12-23T15:00:10+00:00",
+   "description": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Game marketplace itch.io discloses data breach affecting early users",
@@ -520,16 +546,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "published_utc": "2026-12-21T21:02:55+00:00",
-   "description": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
    "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
@@ -879,22 +895,6 @@
    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
    "published_utc": "2026-12-17T14:24:20+00:00",
    "description": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "published_utc": "2026-12-17T13:51:19+00:00",
-   "description": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "published_utc": "2026-12-17T12:57:41+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
    "categories": []
   },
   {
