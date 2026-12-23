@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T16:01:49+00:00",
+ "fetched_utc": "2026-12-23T17:01:55+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "published_utc": "2026-12-23T16:50:51+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "published_utc": "2026-12-23T16:09:00+00:00",
+   "description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -882,22 +898,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "published_utc": "2026-12-17T14:49:19+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "published_utc": "2026-12-17T14:24:20+00:00",
-   "description": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
@@ -1218,14 +1218,6 @@
    "categories": []
   },
   {
-   "source": "Dark Reading",
-   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
-   "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-   "published_utc": "2026-12-08T18:37:33+00:00",
-   "description": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-   "categories": []
-  },
-  {
    "source": "Krebs on Security",
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
@@ -1358,6 +1350,14 @@
     "Synthient",
     "Vladimir Fomenko"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "published_utc": null,
+   "description": "",
+   "categories": []
   }
  ]
 }
