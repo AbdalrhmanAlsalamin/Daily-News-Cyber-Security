@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T09:01:48+00:00",
+ "fetched_utc": "2026-12-23T10:01:51+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,33 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "published_utc": "2026-12-23T09:22:29+00:00",
+   "description": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Featured",
+    "ServiceNow",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "published_utc": "2026-12-23T09:15:10+00:00",
+   "description": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Voya Financial"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
@@ -286,18 +313,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-   "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-   "published_utc": "2026-12-22T10:50:26+00:00",
-   "description": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "AI",
-    "Microsoft"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
@@ -305,21 +320,6 @@
    "description": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-   "published_utc": "2026-12-22T09:44:41+00:00",
-   "description": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Cloud Security",
-    "cloud security",
-    "cyberattack",
-    "Featured",
-    "Ivanti",
-    "Ivanti ITSM"
    ]
   },
   {
