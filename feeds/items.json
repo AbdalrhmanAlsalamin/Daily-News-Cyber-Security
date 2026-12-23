@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T17:01:55+00:00",
+ "fetched_utc": "2026-12-23T18:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published_utc": "2026-12-23T17:40:49+00:00",
+   "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -541,16 +551,6 @@
     "TeamPCP",
     "The Department of Justice",
     "Unit 221B"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "published_utc": "2026-12-21T23:00:16+00:00",
-   "description": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
