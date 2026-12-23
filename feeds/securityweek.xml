@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 22 Dec 2026 16:33:55 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 06:47:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</title>
+		<link>https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 06:47:22 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Trellix]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51688</guid>
+
+					<description><![CDATA[<p>The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.</p>
+<p>The post <a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Hackers Accessed Data of 26.5 Million Yazio Users</title>
 		<link>https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/</link>
 		
@@ -194,27 +215,6 @@
 
 					<description><![CDATA[<p>The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.</p>
 <p>The post <a href="https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/">Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</title>
-		<link>https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 07:06:58 +0000</pubDate>
-				<category><![CDATA[Mobile & Wireless]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Apple]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[iOS]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51643</guid>
-
-					<description><![CDATA[<p>OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.</p>
-<p>The post <a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/">Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-22T23:02:04+00:00",
+ "fetched_utc": "2026-12-23T07:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,21 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "published_utc": "2026-12-23T06:47:22+00:00",
+   "description": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "Featured",
+    "Trellix",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
@@ -125,7 +140,7 @@
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
    "published_utc": "2026-12-22T14:53:38+00:00",
-   "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+   "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
    "categories": []
   },
   {
@@ -305,21 +320,6 @@
    "published_utc": "2026-12-22T07:33:08+00:00",
    "description": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "link": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-   "published_utc": "2026-12-22T07:06:58+00:00",
-   "description": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek .",
-   "categories": [
-    "Mobile & Wireless",
-    "Vulnerabilities",
-    "Apple",
-    "Featured",
-    "iOS",
-    "Zero-Day"
-   ]
   },
   {
    "source": "The Hacker News",
