@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 23 Dec 2026 09:22:33 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 11:50:20 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</title>
+		<link>https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 11:49:58 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Japan]]></category>
+		<category><![CDATA[Sompo]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51697</guid>
+
+					<description><![CDATA[<p>Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.</p>
+<p>The post <a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/">Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day</title>
 		<link>https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/</link>
 		
@@ -194,27 +213,6 @@
 
 					<description><![CDATA[<p>AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.</p>
 <p>The post <a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>US Charges Two Suspected ShinyHunters Hackers Held in France</title>
-		<link>https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 11:52:33 +0000</pubDate>
-				<category><![CDATA[Cybercrime]]></category>
-		<category><![CDATA[arrested]]></category>
-		<category><![CDATA[charged]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[hacker]]></category>
-		<category><![CDATA[ShinyHunters]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51650</guid>
-
-					<description><![CDATA[<p>Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023.</p>
-<p>The post <a href="https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/">US Charges Two Suspected ShinyHunters Hackers Held in France</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
