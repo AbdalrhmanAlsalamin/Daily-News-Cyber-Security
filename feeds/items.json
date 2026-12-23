@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T18:01:52+00:00",
+ "fetched_utc": "2026-12-23T19:02:23+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,6 +25,16 @@
  "items": [
   {
    "source": "BleepingComputer",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "published_utc": "2026-12-23T18:33:14+00:00",
+   "description": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "published_utc": "2026-12-23T17:40:49+00:00",
@@ -32,6 +42,14 @@
    "categories": [
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "published_utc": "2026-12-23T17:05:31+00:00",
+   "description": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "categories": []
   },
   {
    "source": "The Hacker News",
@@ -453,16 +471,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
    "published_utc": "2026-12-22T10:05:05+00:00",
    "description": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "published_utc": "2026-12-22T09:01:11+00:00",
-   "description": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
    "categories": [
     "Security"
    ]
@@ -1207,14 +1215,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
    "published_utc": "2026-12-08T21:38:32+00:00",
    "description": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-   "published_utc": "2026-12-08T21:19:05+00:00",
-   "description": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
    "categories": []
   },
   {

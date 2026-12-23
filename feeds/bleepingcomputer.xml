@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 23 Dec 2026 18:10:51 GMT</pubDate>
+        <pubDate>Wed, 23 Dec 2026 18:53:16 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>W3C resets all account passwords after hackers breach its systems</title>
+        <link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+        <pubDate>Wed, 23 Dec 2026 13:33:14 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</guid>
+        <description><![CDATA[The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]]]></description>
+ </item>
+
  <item>
         <title>DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
         <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</guid>
         <description><![CDATA[Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]]]></description>
- </item>
-
- <item>
-        <title>US charges ShinyHunters members with operating BreachForums hacker forum</title>
-        <link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
-        <pubDate>Tue, 22 Dec 2026 04:01:11 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</guid>
-        <description><![CDATA[The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]]]></description>
  </item>
 
 </channel>
