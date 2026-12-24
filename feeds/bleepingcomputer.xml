@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 24 Dec 2026 09:59:53 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 10:54:54 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
+        <link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
+        <pubDate>Thu, 24 Dec 2026 05:50:25 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Microsoft]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</guid>
+        <description><![CDATA[Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]]]></description>
+ </item>
+
  <item>
         <title>MongoDB warns of critical flaw enabling admin password resets</title>
         <link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
@@ -192,18 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</guid>
         <description><![CDATA[Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]]]></description>
- </item>
-
- <item>
-        <title>USPS confirms cyberattack after 'The Cabal' claims data theft</title>
-        <link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
-        <pubDate>Tue, 22 Dec 2026 10:36:47 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</guid>
-        <description><![CDATA[The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]]]></description>
  </item>
 
 </channel>
