@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[As AI Finds More Flaws, Insurers Debate the Breach Risk]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk]]></link>
+                        <description><![CDATA[The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.]]></description>
+                                                        <pubDate>Thu, 24 Dec 2026 14:00:33 GMT</pubDate>
+                                                                <dc:creator>Arielle Waldman</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">Breach_(1800)_Anthony_Brown_Alamy.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Carnegie Mellon, Duke Face AI-Assisted Cyberattacks]]></title>
             <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks]]></link>
                         <description><![CDATA[The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">asia-night-lights-kmls-shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes]]></link>
-                        <description><![CDATA[December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;]]></description>
-                                                        <pubDate>Tue, 08 Dec 2026 22:35:06 GMT</pubDate>
-                                                                <dc:creator>Jai Vijayan</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">bugs_TSViPhoto_shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

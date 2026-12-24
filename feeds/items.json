@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T13:02:02+00:00",
+ "fetched_utc": "2026-12-24T14:02:01+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,35 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "published_utc": "2026-12-24T14:00:43+00:00",
+   "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "published_utc": "2026-12-24T14:00:33+00:00",
+   "description": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "published_utc": "2026-12-24T13:02:50+00:00",
+   "description": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
@@ -481,17 +510,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "published_utc": "2026-12-22T18:50:58+00:00",
-   "description": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-   "categories": [
-    "Legal",
-    "Artificial Intelligence"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
@@ -506,17 +524,6 @@
    "published_utc": "2026-12-22T17:31:20+00:00",
    "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "published_utc": "2026-12-22T16:32:08+00:00",
-   "description": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -1227,14 +1234,6 @@
     "Satnam Narang",
     "Tenable"
    ]
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "published_utc": "2026-12-08T22:35:06+00:00",
-   "description": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-   "categories": []
   },
   {
    "source": "Krebs on Security",
