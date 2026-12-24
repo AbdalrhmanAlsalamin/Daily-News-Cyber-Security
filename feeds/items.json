@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T15:02:06+00:00",
+ "fetched_utc": "2026-12-24T17:02:07+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "published_utc": "2026-12-24T16:02:30+00:00",
+   "description": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -209,7 +217,7 @@
   },
   {
    "source": "Dark Reading",
-   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
    "published_utc": "2026-12-23T22:51:14+00:00",
    "description": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
@@ -250,6 +258,14 @@
    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
    "published_utc": "2026-12-23T19:36:16+00:00",
    "description": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "published_utc": "2026-12-23T18:49:38+00:00",
+   "description": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
    "categories": []
   },
   {
@@ -924,14 +940,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "published_utc": "2026-12-18T06:04:58+00:00",
-   "description": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
@@ -1201,14 +1209,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
    "published_utc": "2026-12-09T21:14:07+00:00",
    "description": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-   "published_utc": "2026-12-09T16:58:35+00:00",
-   "description": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
    "categories": []
   },
   {
