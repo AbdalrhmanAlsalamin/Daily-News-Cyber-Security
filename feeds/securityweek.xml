@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 24 Dec 2026 09:03:08 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 12:34:25 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,69 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</title>
+		<link>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 12:34:14 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Quantum CatDV]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51715</guid>
+
+					<description><![CDATA[<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>
+<p>The post <a href="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Three Movable Type Vulnerabilities Exploited in Attacks</title>
+		<link>https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 12:25:47 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[CMS]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Movable Type]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51713</guid>
+
+					<description><![CDATA[<p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p>
+<p>The post <a href="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">Three Movable Type Vulnerabilities Exploited in Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
+		<link>https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 12:19:04 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Scylla]]></category>
+		<category><![CDATA[ScyllaDB]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51711</guid>
+
+					<description><![CDATA[<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p>
+<p>The post <a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</title>
 		<link>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</link>
 		
@@ -36,6 +99,7 @@
 				<category><![CDATA[Funding/M&A]]></category>
 		<category><![CDATA[M&A Tracker]]></category>
 		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Featured]]></category>
 		<category><![CDATA[M&A]]></category>
 		<category><![CDATA[Palo Alto Networks]]></category>
 		<category><![CDATA[Terra Security]]></category>
@@ -165,62 +229,6 @@
 
 					<description><![CDATA[<p>The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.</p>
 <p>The post <a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Hackers Accessed Data of 26.5 Million Yazio Users</title>
-		<link>https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 16:33:51 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Yazio]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51664</guid>
-
-					<description><![CDATA[<p>Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p>
-<p>The post <a href="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">Hackers Accessed Data of 26.5 Million Yazio Users</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Game Over: Continue?</title>
-		<link>https://www.securityweek.com/game-over-continue/</link>
-		
-		<dc:creator><![CDATA[Tod Beardsley]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
-				<category><![CDATA[Incident Response]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Patch]]></category>
-		<category><![CDATA[vulnerabiliites]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51661</guid>
-
-					<description><![CDATA[<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p>
-<p>The post <a href="https://www.securityweek.com/game-over-continue/">Game Over: Continue?</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</title>
-		<link>https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 13:47:29 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[GPT-6.2 Cyber]]></category>
-		<category><![CDATA[OpenAI]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51659</guid>
-
-					<description><![CDATA[<p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p>
-<p>The post <a href="https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/">OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

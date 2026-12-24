@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T10:57:52+00:00",
+ "fetched_utc": "2026-12-24T13:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,51 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "published_utc": "2026-12-24T12:34:14+00:00",
+   "description": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Quantum CatDV",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "published_utc": "2026-12-24T12:25:47+00:00",
+   "description": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "CMS",
+    "exploited",
+    "Featured",
+    "Movable Type",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "published_utc": "2026-12-24T12:19:04+00:00",
+   "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Scylla",
+    "ScyllaDB"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
@@ -70,6 +115,7 @@
     "Funding/M&A",
     "M&A Tracker",
     "AI",
+    "Featured",
     "M&A",
     "Palo Alto Networks",
     "Terra Security"
@@ -462,18 +508,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-   "published_utc": "2026-12-22T16:33:51+00:00",
-   "description": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Yazio"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
    "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
@@ -491,32 +525,6 @@
    "published_utc": "2026-12-22T14:53:38+00:00",
    "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Game Over: Continue?",
-   "link": "https://www.securityweek.com/game-over-continue/",
-   "published_utc": "2026-12-22T14:30:00+00:00",
-   "description": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-   "categories": [
-    "Incident Response",
-    "Vulnerabilities",
-    "Patch",
-    "vulnerabiliites"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-   "published_utc": "2026-12-22T13:47:29+00:00",
-   "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "AI",
-    "GPT-6.2 Cyber",
-    "OpenAI"
-   ]
   },
   {
    "source": "The Hacker News",
