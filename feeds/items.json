@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T14:02:01+00:00",
+ "fetched_utc": "2026-12-24T15:02:06+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,30 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "published_utc": "2026-12-24T14:30:00+00:00",
+   "description": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "published_utc": "2026-12-24T14:09:37+00:00",
+   "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "published_utc": "2026-12-24T14:06:20+00:00",
+   "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -181,6 +205,14 @@
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
    "published_utc": "2026-12-24T05:48:28+00:00",
    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+   "categories": []
+  },
+  {
+   "source": "Dark Reading",
+   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "published_utc": "2026-12-23T22:51:14+00:00",
+   "description": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "categories": []
   },
   {
@@ -900,22 +932,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "published_utc": "2026-12-18T06:00:54+00:00",
-   "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "published_utc": "2026-12-18T05:21:43+00:00",
-   "description": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
@@ -1193,22 +1209,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
    "published_utc": "2026-12-09T16:58:35+00:00",
    "description": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-   "published_utc": "2026-12-09T15:41:45+00:00",
-   "description": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-   "published_utc": "2026-12-09T02:00:00+00:00",
-   "description": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
    "categories": []
   },
   {

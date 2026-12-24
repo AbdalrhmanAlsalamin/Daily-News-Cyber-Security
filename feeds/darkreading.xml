@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting]]></link>
+                        <description><![CDATA[Security culture works best when the dull, essential routines become the easiest thing for people to do.]]></description>
+                                                        <pubDate>Thu, 24 Dec 2026 14:30:00 GMT</pubDate>
+                                                                <dc:creator>Chris Skipworth</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">boring-easy-freshsplash-getty-1496098052.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[As AI Finds More Flaws, Insurers Debate the Breach Risk]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk]]></link>
                         <description><![CDATA[The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.]]></description>
@@ -21,6 +33,18 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">Breach_(1800)_Anthony_Brown_Alamy.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
+            <title><![CDATA[F5 Bets Agent Intent will Become a Critical Security Control]]></title>
+            <link><![CDATA[https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control]]></link>
+                        <description><![CDATA[While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.]]></description>
+                                                        <pubDate>Wed, 23 Dec 2026 22:51:14 GMT</pubDate>
+                                                                <dc:creator>Jeffrey Schwartz</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">permissions-Cybrain-AdobeStock.png</media:title>
                 </media:content>
                                     </item>        <item>
             <title><![CDATA[Carnegie Mellon, Duke Face AI-Assisted Cyberattacks]]></title>
@@ -570,30 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">rogue_AO_bot_Chris_Light_Alamy.png</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Linux Bug Enables Sandbox Escape in Claude Cowork]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork]]></link>
-                        <description><![CDATA[Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.]]></description>
-                                                        <pubDate>Wed, 09 Dec 2026 15:41:45 GMT</pubDate>
-                                                                <dc:creator>Nate Nelson</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">Sandbox_escape-Paha_L-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[South Korea, Singapore, Hong Kong Scramble Following Financial Breaches]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches]]></link>
-                        <description><![CDATA[Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.]]></description>
-                                                        <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
-                                                                <dc:creator>Robert Lemos</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">asia-night-lights-kmls-shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
