@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 23 Dec 2026 13:49:57 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 06:33:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</title>
+		<link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 06:29:15 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Anthorpic]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[open source]]></category>
+		<category><![CDATA[OSS]]></category>
+		<category><![CDATA[OSS Scanner]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51702</guid>
+
+					<description><![CDATA[<p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.</p>
+<p>The post <a href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
 		<link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
 		
@@ -37,6 +60,7 @@
 		<category><![CDATA[aerospace]]></category>
 		<category><![CDATA[AI]]></category>
 		<category><![CDATA[defense]]></category>
+		<category><![CDATA[Featured]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51700</guid>
 
 					<description><![CDATA[<p>The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.</p>
@@ -194,24 +218,6 @@
 
 					<description><![CDATA[<p>The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.</p>
 <p>The post <a href="https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/">Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>1 Million Email Addresses Exposed in Nestle Data Breach</title>
-		<link>https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 12:26:58 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Nestle]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51654</guid>
-
-					<description><![CDATA[<p>A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.</p>
-<p>The post <a href="https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/">1 Million Email Addresses Exposed in Nestle Data Breach</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

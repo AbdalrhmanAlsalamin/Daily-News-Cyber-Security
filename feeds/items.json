@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-23T21:01:51+00:00",
+ "fetched_utc": "2026-12-24T07:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,39 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "published_utc": "2026-12-24T06:32:03+00:00",
+   "description": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "published_utc": "2026-12-24T06:29:15+00:00",
+   "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Vulnerabilities",
+    "Anthorpic",
+    "Featured",
+    "open source",
+    "OSS",
+    "OSS Scanner",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "published_utc": "2026-12-24T05:48:28+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -150,7 +183,8 @@
     "Artificial Intelligence",
     "aerospace",
     "AI",
-    "defense"
+    "defense",
+    "Featured"
    ]
   },
   {
@@ -452,18 +486,6 @@
     "Government",
     "Australia",
     "cyberattack"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-   "published_utc": "2026-12-22T12:26:58+00:00",
-   "description": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Nestle"
    ]
   },
   {
@@ -896,22 +918,6 @@
    "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
    "published_utc": "2026-12-17T21:30:07+00:00",
    "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "published_utc": "2026-12-17T19:48:21+00:00",
-   "description": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "published_utc": "2026-12-17T18:55:47+00:00",
-   "description": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
    "categories": []
   },
   {
