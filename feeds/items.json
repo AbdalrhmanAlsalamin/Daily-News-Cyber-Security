@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-25T11:02:27+00:00",
+ "fetched_utc": "2026-12-25T13:02:12+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "published_utc": "2026-12-25T12:33:46+00:00",
+   "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "In Other News"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -547,21 +558,6 @@
    "published_utc": "2026-12-23T08:06:55+00:00",
    "description": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "published_utc": "2026-12-23T06:47:22+00:00",
-   "description": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "Trellix",
-    "vulnerability",
-    "Zero-Day"
-   ]
   },
   {
    "source": "BleepingComputer",
