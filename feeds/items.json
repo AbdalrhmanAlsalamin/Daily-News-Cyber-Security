@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-24T21:02:02+00:00",
+ "fetched_utc": "2026-12-25T07:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published_utc": "2026-12-25T06:09:38+00:00",
+   "description": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "published_utc": "2026-12-25T05:46:28+00:00",
+   "description": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -921,22 +937,6 @@
    "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
    "published_utc": "2026-12-18T11:25:19+00:00",
    "description": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "published_utc": "2026-12-18T11:13:35+00:00",
-   "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "published_utc": "2026-12-18T08:56:08+00:00",
-   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
    "categories": []
   },
   {
