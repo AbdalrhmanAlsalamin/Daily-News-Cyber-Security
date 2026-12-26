@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-26T16:02:00+00:00",
+ "fetched_utc": "2026-12-26T17:02:10+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published_utc": "2026-12-26T16:49:38+00:00",
+   "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -554,16 +565,6 @@
    "published_utc": "2026-12-23T11:41:17+00:00",
    "description": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "published_utc": "2026-12-23T10:40:05+00:00",
-   "description": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
