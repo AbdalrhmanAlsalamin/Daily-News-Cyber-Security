@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-26T17:02:10+00:00",
+ "fetched_utc": "2026-12-26T18:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -25,7 +25,7 @@
  "items": [
   {
    "source": "BleepingComputer",
-   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
    "published_utc": "2026-12-26T16:49:38+00:00",
    "description": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
