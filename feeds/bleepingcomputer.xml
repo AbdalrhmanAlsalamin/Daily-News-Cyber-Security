@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Sat, 26 Dec 2026 13:53:29 GMT</pubDate>
+        <pubDate>Sat, 26 Dec 2026 14:53:31 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
+        <link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
+        <pubDate>Sat, 26 Dec 2026 09:31:40 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</guid>
+        <description><![CDATA[Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]]]></description>
+ </item>
+
  <item>
         <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
         <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
@@ -190,20 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/</guid>
         <description><![CDATA[ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]]]></description>
- </item>
-
- <item>
-        <title>Man pleads guilty to laundering crypto stolen in $190 million heist</title>
-        <link>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</link>
-        <pubDate>Wed, 23 Dec 2026 03:30:49 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[CryptoCurrency]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/</guid>
-        <description><![CDATA[A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]]]></description>
  </item>
 
 </channel>
