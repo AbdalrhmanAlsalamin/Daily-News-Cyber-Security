@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Sun, 27 Dec 2026 14:54:40 GMT</pubDate>
+        <pubDate>Sun, 27 Dec 2026 15:57:48 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Rogers warns of data breach impacting internet and TV customers</title>
+        <link>https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</link>
+        <pubDate>Sun, 27 Dec 2026 10:37:46 -0500</pubDate>
+        <dc:creator>Lawrence Abrams</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</guid>
+        <description><![CDATA[Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]]]></description>
+ </item>
+
  <item>
         <title>Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
         <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
@@ -192,18 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/</guid>
         <description><![CDATA[Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]]]></description>
- </item>
-
- <item>
-        <title>Game marketplace itch.io discloses data breach affecting early users</title>
-        <link>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</link>
-        <pubDate>Wed, 23 Dec 2026 08:54:39 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/</guid>
-        <description><![CDATA[Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]]]></description>
  </item>
 
 </channel>
