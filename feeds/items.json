@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T03:21:46+00:00",
+ "fetched_utc": "2026-12-28T06:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,44 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published_utc": "2026-12-28T05:41:08+00:00",
+   "description": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Featured",
+    "Rogers",
+    "telecom"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "published_utc": "2026-12-28T04:34:56+00:00",
+   "description": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "published_utc": "2026-12-28T04:16:20+00:00",
+   "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "published_utc": "2026-12-28T03:49:24+00:00",
+   "description": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
@@ -598,18 +636,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "published_utc": "2026-12-23T09:15:10+00:00",
-   "description": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Voya Financial"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
    "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
@@ -848,35 +874,11 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "published_utc": "2026-12-21T12:29:54+00:00",
-   "description": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "published_utc": "2026-12-21T12:21:36+00:00",
-   "description": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
    "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
    "published_utc": "2026-12-21T11:30:35+00:00",
    "description": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "published_utc": "2026-12-21T11:30:25+00:00",
-   "description": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
    "categories": []
   },
   {

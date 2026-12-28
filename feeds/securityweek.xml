@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Fri, 25 Dec 2026 12:33:51 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 05:41:21 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</title>
+		<link>https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 05:41:08 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Rogers]]></category>
+		<category><![CDATA[telecom]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51718</guid>
+
+					<description><![CDATA[<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p>
+<p>The post <a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</title>
 		<link>https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/</link>
 		
@@ -207,24 +227,6 @@
 
 					<description><![CDATA[<p>The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.</p>
 <p>The post <a href="https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/">CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Voya Financial Discloses Data Breach Impacting Thousands</title>
-		<link>https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 09:15:10 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[Voya Financial]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51693</guid>
-
-					<description><![CDATA[<p>Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.</p>
-<p>The post <a href="https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/">Voya Financial Discloses Data Breach Impacting Thousands</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
