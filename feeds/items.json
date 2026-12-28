@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T06:01:57+00:00",
+ "fetched_utc": "2026-12-28T07:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published_utc": "2026-12-28T05:46:55+00:00",
+   "description": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
@@ -855,14 +863,6 @@
    "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
    "published_utc": "2026-12-21T15:27:39+00:00",
    "description": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "published_utc": "2026-12-21T15:10:41+00:00",
-   "description": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
    "categories": []
   },
   {
