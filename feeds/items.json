@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T20:01:57+00:00",
+ "fetched_utc": "2026-12-28T22:01:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "published_utc": "2026-12-28T21:37:41+00:00",
+   "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "categories": [
+    "Security",
+    "Education"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -479,17 +490,6 @@
    "published_utc": "2026-12-24T14:00:33+00:00",
    "description": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "published_utc": "2026-12-24T13:02:50+00:00",
-   "description": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
-   ]
   },
   {
    "source": "SecurityWeek",
