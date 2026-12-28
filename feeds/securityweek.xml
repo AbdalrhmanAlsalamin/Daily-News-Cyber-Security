@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 28 Dec 2026 09:57:28 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 12:17:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Mistral AI Discloses Security Breach Affecting Vibe Users</title>
+		<link>https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 12:15:22 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Mistral]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51739</guid>
+
+					<description><![CDATA[<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p>
+<p>The post <a href="https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/">Mistral AI Discloses Security Breach Affecting Vibe Users</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</title>
 		<link>https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/</link>
 		
@@ -204,28 +225,6 @@
 
 					<description><![CDATA[<p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p>
 <p>The post <a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</title>
-		<link>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 08:59:53 +0000</pubDate>
-				<category><![CDATA[Funding/M&A]]></category>
-		<category><![CDATA[M&A Tracker]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[M&A]]></category>
-		<category><![CDATA[Palo Alto Networks]]></category>
-		<category><![CDATA[Terra Security]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51704</guid>
-
-					<description><![CDATA[<p>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>
-<p>The post <a href="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

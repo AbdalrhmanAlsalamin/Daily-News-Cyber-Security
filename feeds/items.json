@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T10:02:21+00:00",
+ "fetched_utc": "2026-12-28T12:31:04+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,31 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "published_utc": "2026-12-28T12:23:41+00:00",
+   "description": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "published_utc": "2026-12-28T12:15:22+00:00",
+   "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Breaches",
+    "AI",
+    "data breach",
+    "Featured",
+    "Mistral"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
@@ -450,22 +475,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "published_utc": "2026-12-24T08:59:53+00:00",
-   "description": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-   "categories": [
-    "Funding/M&A",
-    "M&A Tracker",
-    "AI",
-    "Featured",
-    "M&A",
-    "Palo Alto Networks",
-    "Terra Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
@@ -540,16 +549,6 @@
    "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
    "published_utc": "2026-12-23T18:33:14+00:00",
    "description": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "published_utc": "2026-12-23T17:40:49+00:00",
-   "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
    "categories": [
     "Security"
    ]
