@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T07:02:03+00:00",
+ "fetched_utc": "2026-12-28T08:02:11+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,36 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "published_utc": "2026-12-28T07:50:08+00:00",
+   "description": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+   "categories": [
+    "Privacy",
+    "ban",
+    "Meta",
+    "Meta glasses",
+    "Netherlands"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "published_utc": "2026-12-28T07:27:09+00:00",
+   "description": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "AI",
+    "exploited",
+    "Featured",
+    "PaperCut",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -592,19 +622,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "published_utc": "2026-12-23T11:49:58+00:00",
-   "description": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Japan",
-    "Sompo"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Why Helpdesk Verification Has to Work Both Ways",
    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
@@ -627,21 +644,6 @@
    "published_utc": "2026-12-23T10:00:46+00:00",
    "description": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "published_utc": "2026-12-23T09:22:29+00:00",
-   "description": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "ServiceNow",
-    "vulnerability",
-    "Zero-Day"
-   ]
   },
   {
    "source": "The Hacker News",
