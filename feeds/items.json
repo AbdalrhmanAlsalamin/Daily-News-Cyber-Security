@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T17:01:59+00:00",
+ "fetched_utc": "2026-12-28T18:01:59+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "published_utc": "2026-12-28T17:00:39+00:00",
+   "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
@@ -791,14 +799,6 @@
    "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
    "published_utc": "2026-12-22T02:28:11+00:00",
    "description": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "published_utc": "2026-12-22T02:26:28+00:00",
-   "description": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
    "categories": []
   },
   {
