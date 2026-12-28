@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[A Tour of Hacktivism in the United States]]></title>
+            <link><![CDATA[https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states]]></link>
+                        <description><![CDATA[Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.]]></description>
+                                                        <pubDate>Mon, 28 Dec 2026 14:30:00 GMT</pubDate>
+                                                                <dc:creator>Dark Reading Editorial Team</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">dark-reading-confidential-logo-sq.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?]]></title>
             <link><![CDATA[https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation]]></link>
                         <description><![CDATA[A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">CGM-miodrag_ignjatovic-Getty.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation]]></title>
-            <link><![CDATA[https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation]]></link>
-                        <description><![CDATA[CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.]]></description>
-                                                        <pubDate>Wed, 09 Dec 2026 22:52:05 GMT</pubDate>
-                                                                <dc:creator>Rob Wright</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">webservers-primeimages-Getty-2273302968.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T22:01:54+00:00",
+ "fetched_utc": "2026-12-28T23:00:48+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "published_utc": "2026-12-28T22:51:08+00:00",
+   "description": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "categories": [
+    "Security",
+    "Government"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Blackboard confirms security breach behind global LMS outage",
@@ -114,6 +125,14 @@
     "Microsoft",
     "Security"
    ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "A Tour of Hacktivism in the United States",
+   "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "published_utc": "2026-12-28T14:30:00+00:00",
+   "description": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "categories": []
   },
   {
    "source": "Dark Reading",
@@ -472,16 +491,6 @@
    "published_utc": "2026-12-24T14:06:20+00:00",
    "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "published_utc": "2026-12-24T14:00:43+00:00",
-   "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
@@ -1196,14 +1205,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
    "published_utc": "2026-12-10T11:20:00+00:00",
    "description": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "published_utc": "2026-12-09T22:52:05+00:00",
-   "description": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
    "categories": []
   },
   {
