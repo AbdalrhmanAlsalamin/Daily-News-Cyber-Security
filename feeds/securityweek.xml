@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Mon, 28 Dec 2026 08:01:56 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 09:57:28 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,46 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</title>
+		<link>https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/</link>
+		
+		<dc:creator><![CDATA[Associated Press]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 09:57:23 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[telecom]]></category>
+		<category><![CDATA[UK]]></category>
+		<category><![CDATA[Vodafone]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51731</guid>
+
+					<description><![CDATA[<p>The company said “limited information” about some customers was accessed and that affected users were told by email.</p>
+<p>The post <a href="https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/">UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Blackboard Breach Triggers Global Learning Platform Outage</title>
+		<link>https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 09:04:53 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[Blackboard]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[education]]></category>
+		<category><![CDATA[university]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51727</guid>
+
+					<description><![CDATA[<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.</p>
+<p>The post <a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">Blackboard Breach Triggers Global Learning Platform Outage</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</title>
 		<link>https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/</link>
 		
@@ -186,49 +226,6 @@
 
 					<description><![CDATA[<p>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p>
 <p>The post <a href="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</title>
-		<link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 06:29:15 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Anthorpic]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[open source]]></category>
-		<category><![CDATA[OSS]]></category>
-		<category><![CDATA[OSS Scanner]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51702</guid>
-
-					<description><![CDATA[<p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.</p>
-<p>The post <a href="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
-		<link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
-				<category><![CDATA[Artificial Intelligence]]></category>
-		<category><![CDATA[aerospace]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[defense]]></category>
-		<category><![CDATA[Featured]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51700</guid>
-
-					<description><![CDATA[<p>The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.</p>
-<p>The post <a href="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

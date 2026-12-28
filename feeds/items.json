@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T08:02:11+00:00",
+ "fetched_utc": "2026-12-28T10:02:21+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,34 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "published_utc": "2026-12-28T09:57:23+00:00",
+   "description": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "telecom",
+    "UK",
+    "Vodafone"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "published_utc": "2026-12-28T09:04:53+00:00",
+   "description": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Blackboard",
+    "cyberattack",
+    "data breach",
+    "education",
+    "university"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
@@ -446,23 +474,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "published_utc": "2026-12-24T06:29:15+00:00",
-   "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Vulnerabilities",
-    "Anthorpic",
-    "Featured",
-    "open source",
-    "OSS",
-    "OSS Scanner",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
@@ -582,20 +593,6 @@
    "published_utc": "2026-12-23T15:29:06+00:00",
    "description": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "published_utc": "2026-12-23T13:49:52+00:00",
-   "description": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "aerospace",
-    "AI",
-    "defense",
-    "Featured"
-   ]
   },
   {
    "source": "The Hacker News",
