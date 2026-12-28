@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T12:31:04+00:00",
+ "fetched_utc": "2026-12-28T14:02:25+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "published_utc": "2026-12-28T13:28:56+00:00",
+   "description": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "categories": [
+    "Microsoft"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Academic publishing giant Springer Nature hit by cyberattack",
@@ -542,16 +552,6 @@
    "published_utc": "2026-12-23T18:49:38+00:00",
    "description": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "published_utc": "2026-12-23T18:33:14+00:00",
-   "description": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
