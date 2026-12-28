@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T14:02:25+00:00",
+ "fetched_utc": "2026-12-28T15:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,17 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "published_utc": "2026-12-28T14:39:18+00:00",
+   "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "categories": [
+    "Microsoft",
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft Teams now lets admins block custom file extensions",
@@ -516,17 +527,6 @@
    "description": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "published_utc": "2026-12-23T20:19:22+00:00",
-   "description": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-   "categories": [
-    "Security",
-    "Government"
    ]
   },
   {

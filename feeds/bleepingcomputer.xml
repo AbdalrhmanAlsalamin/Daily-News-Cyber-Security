@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Mon, 28 Dec 2026 13:53:45 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 14:53:46 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Microsoft to disable Exchange Online basic auth by default in January</title>
+        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/</link>
+        <pubDate>Mon, 28 Dec 2026 09:39:18 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Microsoft]]></category>
+
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/</guid>
+        <description><![CDATA[Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]]]></description>
+ </item>
+
  <item>
         <title>Microsoft Teams now lets admins block custom file extensions</title>
         <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/</link>
@@ -190,20 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</guid>
         <description><![CDATA[Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]]]></description>
- </item>
-
- <item>
-        <title>Australian agencies pause online services over holidays to thwart hackers</title>
-        <link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
-        <pubDate>Wed, 23 Dec 2026 15:19:22 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Government]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</guid>
-        <description><![CDATA[Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]]]></description>
  </item>
 
 </channel>
