@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T15:02:02+00:00",
+ "fetched_utc": "2026-12-28T16:02:04+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,26 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published_utc": "2026-12-28T15:45:22+00:00",
+   "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "published_utc": "2026-12-28T15:23:54+00:00",
+   "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft to disable Exchange Online basic auth by default in January",
@@ -470,16 +490,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "published_utc": "2026-12-24T09:49:51+00:00",
-   "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -518,16 +528,6 @@
    "published_utc": "2026-12-23T22:51:14+00:00",
    "description": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "published_utc": "2026-12-23T20:56:29+00:00",
-   "description": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "Dark Reading",
