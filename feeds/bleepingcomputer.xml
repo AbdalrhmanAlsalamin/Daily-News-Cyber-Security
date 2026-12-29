@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 29 Dec 2026 08:55:00 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 10:00:01 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>CISA confirms SonicWall auth bypass now exploited in attacks</title>
+        <link>https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/</link>
+        <pubDate>Tue, 29 Dec 2026 04:16:32 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/</guid>
+        <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]]]></description>
+ </item>
+
  <item>
         <title>Citrix discloses breach, urges customers to rotate credentials</title>
         <link>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</link>
@@ -190,18 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</guid>
         <description><![CDATA[Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]]]></description>
- </item>
-
- <item>
-        <title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
-        <link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</link>
-        <pubDate>Fri, 25 Dec 2026 10:21:32 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/</guid>
-        <description><![CDATA[Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]]]></description>
  </item>
 
 </channel>
