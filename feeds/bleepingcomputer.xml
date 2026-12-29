@@ -11,11 +11,25 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Tue, 29 Dec 2026 16:01:10 GMT</pubDate>
+        <pubDate>Tue, 29 Dec 2026 16:52:46 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Wyoming declares state of emergency after flood of cyberattacks</title>
+        <link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</link>
+        <pubDate>Tue, 29 Dec 2026 11:32:43 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <category><![CDATA[Government]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</guid>
+        <description><![CDATA[The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]]]></description>
+ </item>
+
  <item>
         <title>Google confirms hackers stole Gemini 4 AI model code in breach</title>
         <link>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</link>
@@ -194,18 +208,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/</guid>
         <description><![CDATA[Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]]]></description>
- </item>
-
- <item>
-        <title>Vodafone data breach exposes banking details of some UK customers</title>
-        <link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
-        <pubDate>Sun, 27 Dec 2026 11:40:59 -0500</pubDate>
-        <dc:creator>Lawrence Abrams</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</guid>
-        <description><![CDATA[Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]]]></description>
  </item>
 
 </channel>
