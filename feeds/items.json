@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T13:02:24+00:00",
+ "fetched_utc": "2026-12-29T13:59:31+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,18 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "published_utc": "2026-12-29T13:02:30+00:00",
+   "description": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+   "categories": [
+    "CISO Conversations",
+    "CISO Strategy",
+    "CISO"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Red Hat Investigating Ansible Galaxy Hack",
@@ -429,22 +441,6 @@
     "Meta",
     "Meta glasses",
     "Netherlands"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "published_utc": "2026-12-28T07:27:09+00:00",
-   "description": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "AI",
-    "exploited",
-    "Featured",
-    "PaperCut",
-    "vulnerability",
-    "Zero-Day"
    ]
   },
   {

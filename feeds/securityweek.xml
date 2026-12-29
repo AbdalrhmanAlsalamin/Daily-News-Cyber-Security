@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 29 Dec 2026 13:00:23 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 13:02:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>CISO Conversations: James Blake, CISO of CISOs</title>
+		<link>https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/</link>
+		
+		<dc:creator><![CDATA[Kevin Townsend]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 13:02:30 +0000</pubDate>
+				<category><![CDATA[CISO Conversations]]></category>
+		<category><![CDATA[CISO Strategy]]></category>
+		<category><![CDATA[CISO]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51752</guid>
+
+					<description><![CDATA[<p>James Blake is a British – one could say ‘very British’ – cybersecurity expert.</p>
+<p>The post <a href="https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/">CISO Conversations: James Blake, CISO of CISOs</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Red Hat Investigating Ansible Galaxy Hack</title>
 		<link>https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/</link>
 		
@@ -208,28 +226,6 @@
 
 					<description><![CDATA[<p>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p>
 <p>The post <a href="https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/">Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</title>
-		<link>https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 07:27:09 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[PaperCut]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51721</guid>
-
-					<description><![CDATA[<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p>
-<p>The post <a href="https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/">PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
