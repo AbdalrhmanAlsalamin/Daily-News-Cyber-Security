@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 29 Dec 2026 13:02:32 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 17:58:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Google Working to Identify Hacker Who Stole Gemini AI Code</title>
+		<link>https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 17:58:28 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Gemini]]></category>
+		<category><![CDATA[google]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51772</guid>
+
+					<description><![CDATA[<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>
+<p>The post <a href="https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/">Google Working to Identify Hacker Who Stole Gemini AI Code</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>CISO Conversations: James Blake, CISO of CISOs</title>
 		<link>https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/</link>
 		
@@ -206,26 +228,6 @@
 
 					<description><![CDATA[<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.</p>
 <p>The post <a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">Blackboard Breach Triggers Global Learning Platform Outage</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</title>
-		<link>https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/</link>
-		
-		<dc:creator><![CDATA[Associated Press]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 07:50:08 +0000</pubDate>
-				<category><![CDATA[Privacy]]></category>
-		<category><![CDATA[ban]]></category>
-		<category><![CDATA[Meta]]></category>
-		<category><![CDATA[Meta glasses]]></category>
-		<category><![CDATA[Netherlands]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51723</guid>
-
-					<description><![CDATA[<p>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p>
-<p>The post <a href="https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/">Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

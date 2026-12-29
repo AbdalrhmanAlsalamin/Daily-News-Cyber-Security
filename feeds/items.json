@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T17:02:00+00:00",
+ "fetched_utc": "2026-12-29T18:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "published_utc": "2026-12-29T17:58:28+00:00",
+   "description": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Breaches",
+    "AI",
+    "data breach",
+    "Featured",
+    "Gemini",
+    "google"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
@@ -500,20 +516,6 @@
     "data breach",
     "education",
     "university"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "published_utc": "2026-12-28T07:50:08+00:00",
-   "description": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-   "categories": [
-    "Privacy",
-    "ban",
-    "Meta",
-    "Meta glasses",
-    "Netherlands"
    ]
   },
   {
