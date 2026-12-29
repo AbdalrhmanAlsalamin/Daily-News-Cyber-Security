@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-28T23:00:48+00:00",
+ "fetched_utc": "2026-12-29T04:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "published_utc": "2026-12-29T03:01:25+00:00",
+   "description": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Japan suspends some online services after My Number Portal breach",
@@ -799,14 +807,6 @@
    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
    "published_utc": "2026-12-22T02:39:40+00:00",
    "description": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "published_utc": "2026-12-22T02:28:11+00:00",
-   "description": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
    "categories": []
   },
   {
