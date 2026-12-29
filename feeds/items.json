@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T04:58:11+00:00",
+ "fetched_utc": "2026-12-29T09:02:31+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,52 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "published_utc": "2026-12-29T08:42:00+00:00",
+   "description": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "PaperCut",
+    "vulnerability",
+    "Zero-Day"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "published_utc": "2026-12-29T08:22:46+00:00",
+   "description": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+   "categories": [
+    "ICS/OT",
+    "cyberattack",
+    "Featured",
+    "ICS",
+    "Phoenix Contact"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "published_utc": "2026-12-29T08:14:58+00:00",
+   "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "published_utc": "2026-12-29T07:50:25+00:00",
+   "description": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -113,7 +159,7 @@
   },
   {
    "source": "The Hacker News",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "published_utc": "2026-12-28T17:00:39+00:00",
    "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
@@ -124,7 +170,7 @@
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
    "published_utc": "2026-12-28T16:27:40+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+   "description": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
    "categories": []
   },
   {
@@ -506,17 +552,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "published_utc": "2026-12-24T20:35:45+00:00",
-   "description": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-   "categories": [
-    "Security",
-    "Healthcare"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -569,36 +604,6 @@
     "Quantum CatDV",
     "vulnerability",
     "Zero-Day"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "published_utc": "2026-12-24T12:25:47+00:00",
-   "description": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "CISA KEV",
-    "CMS",
-    "exploited",
-    "Featured",
-    "Movable Type",
-    "vulnerability",
-    "Zero-Day"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "published_utc": "2026-12-24T12:19:04+00:00",
-   "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Scylla",
-    "ScyllaDB"
    ]
   },
   {
@@ -799,14 +804,6 @@
    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
    "published_utc": "2026-12-22T17:42:41+00:00",
    "description": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "published_utc": "2026-12-22T17:31:20+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
    "categories": []
   },
   {
