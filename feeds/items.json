@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T15:02:21+00:00",
+ "fetched_utc": "2026-12-29T16:01:50+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -123,7 +123,7 @@
   },
   {
    "source": "The Hacker News",
-   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
    "published_utc": "2026-12-29T12:03:05+00:00",
    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
