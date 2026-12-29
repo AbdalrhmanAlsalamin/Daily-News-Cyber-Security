@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T11:02:04+00:00",
+ "fetched_utc": "2026-12-29T13:02:24+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,62 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "published_utc": "2026-12-29T13:00:19+00:00",
+   "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "Ansible",
+    "exploited",
+    "red hat",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "published_utc": "2026-12-29T12:46:39+00:00",
+   "description": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "published_utc": "2026-12-29T12:31:15+00:00",
+   "description": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "published_utc": "2026-12-29T12:28:42+00:00",
+   "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "published_utc": "2026-12-29T12:15:11+00:00",
+   "description": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "published_utc": "2026-12-29T12:03:05+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Microsoft Defender fails to block malicious sites on iPhones",
@@ -400,20 +456,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "published_utc": "2026-12-28T05:41:08+00:00",
-   "description": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "data breach",
-    "Featured",
-    "Rogers",
-    "telecom"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
    "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
@@ -474,16 +516,6 @@
    "categories": [
     "Security",
     "Artificial Intelligence"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "published_utc": "2026-12-26T15:32:34+00:00",
-   "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
@@ -759,30 +791,6 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "published_utc": "2026-12-23T10:00:46+00:00",
-   "description": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "published_utc": "2026-12-23T08:21:46+00:00",
-   "description": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "published_utc": "2026-12-23T08:06:55+00:00",
-   "description": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
@@ -804,14 +812,6 @@
    "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
    "published_utc": "2026-12-22T19:22:06+00:00",
    "description": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "published_utc": "2026-12-22T17:42:41+00:00",
-   "description": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
    "categories": []
   },
   {
