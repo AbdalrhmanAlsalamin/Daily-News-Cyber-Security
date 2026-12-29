@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T18:01:53+00:00",
+ "fetched_utc": "2026-12-29T20:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "published_utc": "2026-12-29T19:17:32+00:00",
+   "description": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -463,16 +473,6 @@
    "description": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
    "categories": [
     "Microsoft"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "published_utc": "2026-12-28T12:23:41+00:00",
-   "description": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
