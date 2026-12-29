@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 29 Dec 2026 08:42:05 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 10:52:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,51 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>Citrix Cloud Service Hacked via Known Apache Vulnerability</title>
+		<link>https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 10:50:00 +0000</pubDate>
+				<category><![CDATA[Cloud Security]]></category>
+		<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[Apache Axis]]></category>
+		<category><![CDATA[Citrix]]></category>
+		<category><![CDATA[cloud security]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51765</guid>
+
+					<description><![CDATA[<p>An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.</p>
+<p>The post <a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">Citrix Cloud Service Hacked via Known Apache Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</title>
+		<link>https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 10:25:43 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[Halo2Shell]]></category>
+		<category><![CDATA[HaloPSA]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<category><![CDATA[Zero-Day]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51763</guid>
+
+					<description><![CDATA[<p>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.</p>
+<p>The post <a href="https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/">HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>PaperCut Rolls Out Patches for Exploited Zero-Days</title>
 		<link>https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/</link>
 		
@@ -185,44 +230,6 @@
 
 					<description><![CDATA[<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p>
 <p>The post <a href="https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</title>
-		<link>https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/</link>
-		
-		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
-		<pubDate>Fri, 25 Dec 2026 12:33:46 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[In Other News]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51706</guid>
-
-					<description><![CDATA[<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p>
-<p>The post <a href="https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</title>
-		<link>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</link>
-		
-		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
-		<pubDate>Thu, 24 Dec 2026 12:34:14 +0000</pubDate>
-				<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[CISA KEV]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Quantum CatDV]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<category><![CDATA[Zero-Day]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51715</guid>
-
-					<description><![CDATA[<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p>
-<p>The post <a href="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
