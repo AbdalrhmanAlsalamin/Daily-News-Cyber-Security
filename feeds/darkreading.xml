@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[3 AI Adoption Risks That Can Be Corrected — If You Act Now]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now]]></link>
+                        <description><![CDATA[Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.]]></description>
+                                                        <pubDate>Tue, 29 Dec 2026 14:30:00 GMT</pubDate>
+                                                                <dc:creator>Rob Wright</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4c7f8bd3b9d5e81d/6b2c1f1bf60ce6cf63b66476/aitrend-Techa_Tungateja-Getty-2284440452.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4c7f8bd3b9d5e81d/6b2c1f1bf60ce6cf63b66476/aitrend-Techa_Tungateja-Getty-2284440452.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">aitrend-Techa_Tungateja-Getty-2284440452.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention]]></title>
             <link><![CDATA[https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention]]></link>
                         <description><![CDATA[Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Emperador Ransomware Attack Spills From One Company to Another]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another]]></link>
-                        <description><![CDATA[The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.]]></description>
-                                                        <pubDate>Thu, 10 Dec 2026 16:33:02 GMT</pubDate>
-                                                                <dc:creator>Jai Vijayan</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">waves-Jordan_Lye-Getty-1514121703.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>
