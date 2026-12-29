@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T13:59:31+00:00",
+ "fetched_utc": "2026-12-29T14:02:13+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
+   "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "published_utc": "2026-12-29T14:00:00+00:00",
+   "description": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "CISO Conversations: James Blake, CISO of CISOs",
@@ -1198,14 +1206,6 @@
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
    "published_utc": "2026-12-10T16:33:02+00:00",
    "description": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-   "published_utc": "2026-12-10T11:20:00+00:00",
-   "description": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
    "categories": []
   },
   {
