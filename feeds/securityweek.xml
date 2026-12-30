@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Wed, 30 Dec 2026 05:40:27 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 07:23:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>ezTaxReturn Data Breach Impacts 2.6 Million People</title>
+		<link>https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/</link>
+		
+		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 07:23:20 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[ezTaxReturn]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51774</guid>
+
+					<description><![CDATA[<p>ezTaxReturn provides online services for preparing and filing federal and state tax returns.</p>
+<p>The post <a href="https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/">ezTaxReturn Data Breach Impacts 2.6 Million People</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>Google Working to Identify Hacker Who Stole Gemini AI Code</title>
 		<link>https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/</link>
 		
@@ -208,27 +226,6 @@
 
 					<description><![CDATA[<p>The company said “limited information” about some customers was accessed and that affected users were told by email.</p>
 <p>The post <a href="https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/">UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Blackboard Breach Triggers Global Learning Platform Outage</title>
-		<link>https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 09:04:53 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Blackboard]]></category>
-		<category><![CDATA[cyberattack]]></category>
-		<category><![CDATA[data breach]]></category>
-		<category><![CDATA[education]]></category>
-		<category><![CDATA[university]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51727</guid>
-
-					<description><![CDATA[<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.</p>
-<p>The post <a href="https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/">Blackboard Breach Triggers Global Learning Platform Outage</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		

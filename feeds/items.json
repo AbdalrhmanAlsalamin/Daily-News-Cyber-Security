@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T06:01:51+00:00",
+ "fetched_utc": "2026-12-30T08:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,18 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published_utc": "2026-12-30T07:23:20+00:00",
+   "description": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "ezTaxReturn"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -536,21 +548,6 @@
     "telecom",
     "UK",
     "Vodafone"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "published_utc": "2026-12-28T09:04:53+00:00",
-   "description": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Blackboard",
-    "cyberattack",
-    "data breach",
-    "education",
-    "university"
    ]
   },
   {
