@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T08:02:02+00:00",
+ "fetched_utc": "2026-12-30T09:01:58+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,36 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "published_utc": "2026-12-30T08:22:42+00:00",
+   "description": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "exploited",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "published_utc": "2026-12-30T08:14:11+00:00",
+   "description": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "published_utc": "2026-12-30T07:57:59+00:00",
+   "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+   "categories": []
+  },
   {
    "source": "SecurityWeek",
    "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -496,17 +526,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft to disable Exchange Online basic auth by default in January",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-   "published_utc": "2026-12-28T14:39:18+00:00",
-   "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-   "categories": [
-    "Microsoft",
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "A Tour of Hacktivism in the United States",
    "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
@@ -535,19 +554,6 @@
     "data breach",
     "Featured",
     "Mistral"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-   "published_utc": "2026-12-28T09:57:23+00:00",
-   "description": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "telecom",
-    "UK",
-    "Vodafone"
    ]
   },
   {
@@ -812,14 +818,6 @@
    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
    "published_utc": "2026-12-23T15:43:25+00:00",
    "description": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "published_utc": "2026-12-23T15:29:06+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
    "categories": []
   },
   {
