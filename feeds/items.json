@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T17:01:59+00:00",
+ "fetched_utc": "2026-12-30T18:02:10+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,19 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "published_utc": "2026-12-30T17:34:33+00:00",
+   "description": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "vulnerability"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Princess Cruises phishing emails use real customer booking data",
@@ -450,20 +463,6 @@
    "description": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
    "categories": [
     "Security"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "link": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-   "published_utc": "2026-12-29T08:42:00+00:00",
-   "description": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "PaperCut",
-    "vulnerability",
-    "Zero-Day"
    ]
   },
   {
