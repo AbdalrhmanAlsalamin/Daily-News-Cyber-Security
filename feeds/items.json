@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T02:01:53+00:00",
+ "fetched_utc": "2026-12-30T04:02:12+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "published_utc": "2026-12-30T02:38:42+00:00",
+   "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -814,14 +822,6 @@
    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
    "published_utc": "2026-12-23T12:56:04+00:00",
    "description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "published_utc": "2026-12-23T12:16:48+00:00",
-   "description": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
    "categories": []
   },
   {
