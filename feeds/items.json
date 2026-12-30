@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T09:01:58+00:00",
+ "fetched_utc": "2026-12-30T09:55:01+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,44 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "published_utc": "2026-12-30T09:16:32+00:00",
+   "description": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "categories": [
+    "Security",
+    "CryptoCurrency"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published_utc": "2026-12-30T09:06:43+00:00",
+   "description": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "insurance",
+    "Oscar Health"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "published_utc": "2026-12-30T09:03:21+00:00",
+   "description": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+   "categories": [
+    "Government",
+    "cyberattack",
+    "Featured",
+    "state of emergency",
+    "Wyoming"
+   ]
+  },
   {
    "source": "SecurityWeek",
    "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
@@ -346,20 +384,6 @@
    ]
   },
   {
-   "source": "SecurityWeek",
-   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "link": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-   "published_utc": "2026-12-29T08:22:46+00:00",
-   "description": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-   "categories": [
-    "ICS/OT",
-    "cyberattack",
-    "Featured",
-    "ICS",
-    "Phoenix Contact"
-   ]
-  },
-  {
    "source": "BleepingComputer",
    "title": "Citrix discloses breach, urges customers to rotate credentials",
    "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
@@ -516,16 +540,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "Anthropic removes Claude app system scanner after privacy backlash",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "published_utc": "2026-12-28T15:23:54+00:00",
-   "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-   "categories": [
-    "Security"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "A Tour of Hacktivism in the United States",
    "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
@@ -540,21 +554,6 @@
    "published_utc": "2026-12-28T14:00:00+00:00",
    "description": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-   "published_utc": "2026-12-28T12:15:22+00:00",
-   "description": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-   "categories": [
-    "Artificial Intelligence",
-    "Data Breaches",
-    "AI",
-    "data breach",
-    "Featured",
-    "Mistral"
-   ]
   },
   {
    "source": "The Hacker News",
