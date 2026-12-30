@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T16:02:00+00:00",
+ "fetched_utc": "2026-12-30T17:01:59+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "published_utc": "2026-12-30T16:31:42+00:00",
+   "description": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -454,16 +464,6 @@
     "PaperCut",
     "vulnerability",
     "Zero-Day"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "published_utc": "2026-12-29T08:14:58+00:00",
-   "description": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
