@@ -11,6 +11,18 @@
                 <language>en</language>
         <atom:link href="https://www.darkreading.com/feeds/rss.xml" rel="self" type="application/rss+xml" />
                  <item>
+            <title><![CDATA[Why One-Size-Fits-All AI Governance Fails in APAC]]></title>
+            <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac]]></link>
+                        <description><![CDATA[Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.]]></description>
+                                                        <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
+                                                                <dc:creator>Kristina Beek</dc:creator>
+                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac]]></guid>
+                             
+                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=720&amp;quality=80&amp;disable=upscale" />
+                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
+                    <media:title type="html">global1800_NicoElNino_GettyImages.jpg</media:title>
+                </media:content>
+                                    </item>        <item>
             <title><![CDATA[3 AI Adoption Risks That Can Be Corrected — If You Act Now]]></title>
             <link><![CDATA[https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now]]></link>
                         <description><![CDATA[Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.]]></description>
@@ -582,18 +594,6 @@
                 <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" />
                 <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
                     <media:title type="html">DNA_Alexey_Kotelnikov_Alamy.jpg</media:title>
-                </media:content>
-                                    </item>        <item>
-            <title><![CDATA[Sharing Isn't Caring: Break One System, Chill a Whole Industry]]></title>
-            <link><![CDATA[https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk]]></link>
-                        <description><![CDATA[Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.]]></description>
-                                                        <pubDate>Thu, 10 Dec 2026 19:38:50 GMT</pubDate>
-                                                                <dc:creator>Robert Lemos</dc:creator>
-                                    <guid isPermaLink="false"><![CDATA[https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk]]></guid>
-                             
-                <media:thumbnail url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" />
-                <media:content url="https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&amp;quality=80&amp;disable=upscale" medium="image">
-                    <media:title type="html">jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg</media:title>
                 </media:content>
                                     </item>    </channel>
 </rss>

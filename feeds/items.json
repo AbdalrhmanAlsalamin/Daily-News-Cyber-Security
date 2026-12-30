@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T00:01:55+00:00",
+ "fetched_utc": "2026-12-30T02:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "published_utc": "2026-12-30T02:00:00+00:00",
+   "description": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "categories": []
+  },
   {
    "source": "Krebs on Security",
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -1212,14 +1220,6 @@
    "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
    "published_utc": "2026-12-10T20:38:29+00:00",
    "description": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-   "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-   "published_utc": "2026-12-10T19:38:50+00:00",
-   "description": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
    "categories": []
   },
   {
