@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Tue, 29 Dec 2026 17:58:33 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 05:40:27 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -58,6 +58,7 @@
 				<category><![CDATA[CISO Conversations]]></category>
 		<category><![CDATA[CISO Strategy]]></category>
 		<category><![CDATA[CISO]]></category>
+		<category><![CDATA[Featured]]></category>
 		<guid isPermaLink="false">https://www.securityweek.com/?p=51752</guid>
 
 					<description><![CDATA[<p>James Blake is a British – one could say ‘very British’ – cybersecurity expert.</p>
