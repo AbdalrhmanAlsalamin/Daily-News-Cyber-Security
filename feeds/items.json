@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T09:55:01+00:00",
+ "fetched_utc": "2026-12-30T12:02:03+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "published_utc": "2026-12-30T11:42:48+00:00",
+   "description": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -809,14 +817,6 @@
    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
    "published_utc": "2026-12-23T16:09:00+00:00",
    "description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "published_utc": "2026-12-23T15:43:25+00:00",
-   "description": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
    "categories": []
   },
   {
