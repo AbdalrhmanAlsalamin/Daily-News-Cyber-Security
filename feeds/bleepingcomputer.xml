@@ -11,11 +11,35 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 30 Dec 2026 13:01:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 13:59:53 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Apache Software Foundation discloses breach, resets credentials</title>
+        <link>https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</link>
+        <pubDate>Wed, 30 Dec 2026 08:58:29 -0500</pubDate>
+        <dc:creator>Sergiu Gatlan</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</guid>
+        <description><![CDATA[The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]]]></description>
+ </item>
+
+ <item>
+        <title>Webinar: Why protecting passwords is no longer enough</title>
+        <link>https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/</link>
+        <pubDate>Wed, 30 Dec 2026 08:10:18 -0500</pubDate>
+        <dc:creator>BleepingComputer</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/</guid>
+        <description><![CDATA[Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]]]></description>
+ </item>
+
  <item>
         <title>26-year-old Linux glibc flaw gives hackers root on most distros</title>
         <link>https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/</link>
@@ -184,32 +208,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</guid>
         <description><![CDATA[Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]]]></description>
- </item>
-
- <item>
-        <title>Blackboard confirms security breach behind global LMS outage</title>
-        <link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
-        <pubDate>Mon, 28 Dec 2026 16:37:41 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Education]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</guid>
-        <description><![CDATA[Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]]]></description>
- </item>
-
- <item>
-        <title>HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
-        <link>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</link>
-        <pubDate>Mon, 28 Dec 2026 14:59:35 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/</guid>
-        <description><![CDATA[Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]]]></description>
  </item>
 
 </channel>

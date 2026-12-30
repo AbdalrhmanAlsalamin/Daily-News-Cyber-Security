@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-30T13:02:00+00:00",
+ "fetched_utc": "2026-12-30T14:02:10+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,34 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "published_utc": "2026-12-30T14:00:00+00:00",
+   "description": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "categories": []
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "published_utc": "2026-12-30T13:58:29+00:00",
+   "description": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "published_utc": "2026-12-30T13:10:18+00:00",
+   "description": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -485,27 +513,6 @@
    "categories": [
     "Security",
     "Government"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Blackboard confirms security breach behind global LMS outage",
-   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-   "published_utc": "2026-12-28T21:37:41+00:00",
-   "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-   "categories": [
-    "Security",
-    "Education"
-   ]
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "published_utc": "2026-12-28T19:59:35+00:00",
-   "description": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-   "categories": [
-    "Security"
    ]
   },
   {
@@ -1208,14 +1215,6 @@
    "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
    "published_utc": "2026-12-10T21:43:49+00:00",
    "description": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-   "published_utc": "2026-12-10T20:38:29+00:00",
-   "description": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
    "categories": []
   },
   {
