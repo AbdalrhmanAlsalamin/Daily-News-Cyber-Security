@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Wed, 30 Dec 2026 14:54:54 GMT</pubDate>
+        <pubDate>Wed, 30 Dec 2026 15:56:20 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes</title>
+        <link>https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</link>
+        <pubDate>Wed, 30 Dec 2026 10:26:18 -0500</pubDate>
+        <dc:creator>Ionut Ilascu</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/</guid>
+        <description><![CDATA[An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]]]></description>
+ </item>
+
  <item>
         <title>Apache Software Foundation discloses breach, resets credentials</title>
         <link>https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/</link>
@@ -194,20 +206,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/</guid>
         <description><![CDATA[Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]]]></description>
- </item>
-
- <item>
-        <title>Japan suspends some online services after My Number Portal breach</title>
-        <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
-        <pubDate>Mon, 28 Dec 2026 17:51:08 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Government]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</guid>
-        <description><![CDATA[Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]]]></description>
  </item>
 
 </channel>
