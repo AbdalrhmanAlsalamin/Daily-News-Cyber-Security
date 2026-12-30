@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-29T21:01:56+00:00",
+ "fetched_utc": "2026-12-30T00:01:55+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,16 @@
   }
  },
  "items": [
+  {
+   "source": "Krebs on Security",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published_utc": "2026-12-29T23:17:21+00:00",
+   "description": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+   "categories": [
+    "Other"
+   ]
+  },
   {
    "source": "BleepingComputer",
    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -1348,26 +1358,6 @@
     "Microsoft Outlook",
     "Mozilla",
     "SANS Institute"
-   ]
-  },
-  {
-   "source": "Krebs on Security",
-   "title": "Want to Rent an Internet Address at the White House?",
-   "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-   "published_utc": "2026-11-05T04:36:17+00:00",
-   "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was ground zero for cyberattacks against election systems in Arizona and Illinois in 2016.",
-   "categories": [
-    "A Little Sunshine",
-    "Latest Warnings",
-    "AS2650",
-    "Ben Brundage",
-    "Infoblox",
-    "King Servers",
-    "Layer3 Intel",
-    "residential proxies",
-    "Spur",
-    "Synthient",
-    "Vladimir Fomenko"
    ]
   },
   {
