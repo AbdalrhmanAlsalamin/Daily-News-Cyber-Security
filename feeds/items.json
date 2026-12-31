@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T09:01:54+00:00",
+ "fetched_utc": "2026-12-31T11:02:02+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,47 @@
   }
  },
  "items": [
+  {
+   "source": "SecurityWeek",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "published_utc": "2026-12-31T10:47:21+00:00",
+   "description": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+   "categories": [
+    "Artificial Intelligence",
+    "Data Breaches",
+    "In Other News"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "published_utc": "2026-12-31T10:30:44+00:00",
+   "description": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+   "categories": [
+    "Vulnerabilities",
+    "CISA KEV",
+    "exploited",
+    "Featured",
+    "VMware",
+    "vulnerability"
+   ]
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "published_utc": "2026-12-31T10:11:07+00:00",
+   "description": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "categories": [
+    "Data Breaches",
+    "data breach",
+    "Featured",
+    "social engineering",
+    "Zoho"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -424,33 +465,6 @@
    "categories": []
   },
   {
-   "source": "SecurityWeek",
-   "title": "CISO Conversations: James Blake, CISO of CISOs",
-   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-   "published_utc": "2026-12-29T13:02:30+00:00",
-   "description": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-   "categories": [
-    "CISO Conversations",
-    "CISO Strategy",
-    "CISO",
-    "Featured"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-   "published_utc": "2026-12-29T13:00:19+00:00",
-   "description": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-   "categories": [
-    "Data Breaches",
-    "Ansible",
-    "exploited",
-    "red hat",
-    "vulnerability"
-   ]
-  },
-  {
    "source": "The Hacker News",
    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
@@ -491,23 +505,6 @@
    "published_utc": "2026-12-29T12:03:05+00:00",
    "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
    "categories": []
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-   "published_utc": "2026-12-29T10:50:00+00:00",
-   "description": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-   "categories": [
-    "Cloud Security",
-    "Vulnerabilities",
-    "Apache Axis",
-    "Citrix",
-    "cloud security",
-    "exploited",
-    "Featured",
-    "vulnerability"
-   ]
   },
   {
    "source": "The Hacker News",

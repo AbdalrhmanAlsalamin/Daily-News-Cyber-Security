@@ -12,7 +12,7 @@
 	<atom:link href="https://www.securityweek.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.securityweek.com/</link>
 	<description>Cybersecurity News, Insights &#38; Analysis</description>
-	<lastBuildDate>Thu, 31 Dec 2026 08:39:41 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 10:49:00 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,65 @@
 	<height>32</height>
 </image> 
 	<item>
+		<title>In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</title>
+		<link>https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/</link>
+		
+		<dc:creator><![CDATA[SecurityWeek News]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 10:47:21 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[In Other News]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51799</guid>
+
+					<description><![CDATA[<p>Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.</p>
+<p>The post <a href="https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/">In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Third VMware vCenter Flaw Flagged as Exploited in Two Months</title>
+		<link>https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 10:30:44 +0000</pubDate>
+				<category><![CDATA[Vulnerabilities]]></category>
+		<category><![CDATA[CISA KEV]]></category>
+		<category><![CDATA[exploited]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[VMware]]></category>
+		<category><![CDATA[vulnerability]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51796</guid>
+
+					<description><![CDATA[<p>CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.</p>
+<p>The post <a href="https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/">Third VMware vCenter Flaw Flagged as Exploited in Two Months</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Zoho Customer Data Exfiltrated in Social Engineering Attack</title>
+		<link>https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/</link>
+		
+		<dc:creator><![CDATA[Ionut Arghire]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 10:11:07 +0000</pubDate>
+				<category><![CDATA[Data Breaches]]></category>
+		<category><![CDATA[data breach]]></category>
+		<category><![CDATA[Featured]]></category>
+		<category><![CDATA[social engineering]]></category>
+		<category><![CDATA[Zoho]]></category>
+		<guid isPermaLink="false">https://www.securityweek.com/?p=51793</guid>
+
+					<description><![CDATA[<p>Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.</p>
+<p>The post <a href="https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/">Zoho Customer Data Exfiltrated in Social Engineering Attack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
+]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>US Government Names Crypto Algorithms at Risk From AI Discoveries</title>
 		<link>https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/</link>
 		
@@ -157,68 +216,6 @@
 
 					<description><![CDATA[<p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p>
 <p>The post <a href="https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/">Google Working to Identify Hacker Who Stole Gemini AI Code</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>CISO Conversations: James Blake, CISO of CISOs</title>
-		<link>https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/</link>
-		
-		<dc:creator><![CDATA[Kevin Townsend]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 13:02:30 +0000</pubDate>
-				<category><![CDATA[CISO Conversations]]></category>
-		<category><![CDATA[CISO Strategy]]></category>
-		<category><![CDATA[CISO]]></category>
-		<category><![CDATA[Featured]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51752</guid>
-
-					<description><![CDATA[<p>James Blake is a British – one could say ‘very British’ – cybersecurity expert.</p>
-<p>The post <a href="https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/">CISO Conversations: James Blake, CISO of CISOs</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Red Hat Investigating Ansible Galaxy Hack</title>
-		<link>https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 13:00:19 +0000</pubDate>
-				<category><![CDATA[Data Breaches]]></category>
-		<category><![CDATA[Ansible]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[red hat]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51769</guid>
-
-					<description><![CDATA[<p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.</p>
-<p>The post <a href="https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/">Red Hat Investigating Ansible Galaxy Hack</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
-]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>Citrix Cloud Service Hacked via Known Apache Vulnerability</title>
-		<link>https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/</link>
-		
-		<dc:creator><![CDATA[Eduard Kovacs]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 10:50:00 +0000</pubDate>
-				<category><![CDATA[Cloud Security]]></category>
-		<category><![CDATA[Vulnerabilities]]></category>
-		<category><![CDATA[Apache Axis]]></category>
-		<category><![CDATA[Citrix]]></category>
-		<category><![CDATA[cloud security]]></category>
-		<category><![CDATA[exploited]]></category>
-		<category><![CDATA[Featured]]></category>
-		<category><![CDATA[vulnerability]]></category>
-		<guid isPermaLink="false">https://www.securityweek.com/?p=51765</guid>
-
-					<description><![CDATA[<p>An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data.</p>
-<p>The post <a href="https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/">Citrix Cloud Service Hacked via Known Apache Vulnerability</a> appeared first on <a href="https://www.securityweek.com">SecurityWeek</a>.</p>
 ]]></description>
 		
 		
