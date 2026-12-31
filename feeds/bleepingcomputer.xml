@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 31 Dec 2026 15:45:32 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 15:59:49 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Vail Resorts data breach exposed personal info of 8.9 million guests</title>
+        <link>https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/</link>
+        <pubDate>Thu, 31 Dec 2026 10:49:47 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/</guid>
+        <description><![CDATA[Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]]]></description>
+ </item>
+
  <item>
         <title>Zoho confirms data breach after hackers compromise employee accounts</title>
         <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
@@ -190,20 +202,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/</guid>
         <description><![CDATA[Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]]]></description>
- </item>
-
- <item>
-        <title>Hidden Claude Code data collector used on less than 10% of users</title>
-        <link>https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</link>
-        <pubDate>Tue, 29 Dec 2026 09:43:10 -0500</pubDate>
-        <dc:creator>Bill Toulas</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <category><![CDATA[Artificial Intelligence]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</guid>
-        <description><![CDATA[Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]]]></description>
  </item>
 
 </channel>

@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T15:02:04+00:00",
+ "fetched_utc": "2026-12-31T16:02:28+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "published_utc": "2026-12-31T15:49:47+00:00",
+   "description": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "published_utc": "2026-12-31T15:17:26+00:00",
+   "description": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Zoho confirms data breach after hackers compromise employee accounts",
@@ -472,17 +490,6 @@
    ]
   },
   {
-   "source": "BleepingComputer",
-   "title": "Hidden Claude Code data collector used on less than 10% of users",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-   "published_utc": "2026-12-29T14:43:10+00:00",
-   "description": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-   "categories": [
-    "Security",
-    "Artificial Intelligence"
-   ]
-  },
-  {
    "source": "Dark Reading",
    "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
    "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
@@ -776,14 +783,6 @@
    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
    "published_utc": "2026-12-25T05:46:28+00:00",
    "description": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "published_utc": "2026-12-24T16:02:30+00:00",
-   "description": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
    "categories": []
   },
   {
