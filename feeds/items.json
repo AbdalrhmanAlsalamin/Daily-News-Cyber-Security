@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T14:01:53+00:00",
+ "fetched_utc": "2026-12-31T15:02:04+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,24 @@
   }
  },
  "items": [
+  {
+   "source": "BleepingComputer",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "published_utc": "2026-12-31T14:45:30+00:00",
+   "description": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
+  {
+   "source": "Dark Reading",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "published_utc": "2026-12-31T14:30:54+00:00",
+   "description": "",
+   "categories": []
+  },
   {
    "source": "Dark Reading",
    "title": "The Good News: Cybersecurity's Bright Spots in 2026",
@@ -495,16 +513,6 @@
    "published_utc": "2026-12-29T12:31:15+00:00",
    "description": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
    "categories": []
-  },
-  {
-   "source": "BleepingComputer",
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "published_utc": "2026-12-29T12:28:42+00:00",
-   "description": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-   "categories": [
-    "Security"
-   ]
   },
   {
    "source": "The Hacker News",
@@ -1172,14 +1180,6 @@
    "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
    "published_utc": "2026-12-11T18:26:41+00:00",
    "description": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-   "categories": []
-  },
-  {
-   "source": "Dark Reading",
-   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "published_utc": "2026-12-11T18:24:17+00:00",
-   "description": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "categories": []
   },
   {

@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 31 Dec 2026 13:54:43 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 14:55:31 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Zoho confirms data breach after hackers compromise employee accounts</title>
+        <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</link>
+        <pubDate>Thu, 31 Dec 2026 09:45:30 -0500</pubDate>
+        <dc:creator>Bill Toulas</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/</guid>
+        <description><![CDATA[Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]]]></description>
+ </item>
+
  <item>
         <title>New Vim flaw allows Linux, macOS command execution when opening files</title>
         <link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</link>
@@ -192,18 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/</guid>
         <description><![CDATA[Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]]]></description>
- </item>
-
- <item>
-        <title>Red Hat takes Ansible Galaxy offline following security breach</title>
-        <link>https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/</link>
-        <pubDate>Tue, 29 Dec 2026 07:28:42 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/</guid>
-        <description><![CDATA[Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]]]></description>
  </item>
 
 </channel>
