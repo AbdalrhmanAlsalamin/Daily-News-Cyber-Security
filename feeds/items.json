@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T13:02:01+00:00",
+ "fetched_utc": "2026-12-31T14:01:53+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "Dark Reading",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "published_utc": "2026-12-31T14:00:00+00:00",
+   "description": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1199,14 +1207,6 @@
     "TRM Labs",
     "Xeltox Enterprises"
    ]
-  },
-  {
-   "source": "Dark Reading",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "published_utc": "2026-12-10T21:43:49+00:00",
-   "description": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-   "categories": []
   },
   {
    "source": "Krebs on Security",
