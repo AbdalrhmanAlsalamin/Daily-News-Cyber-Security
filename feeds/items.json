@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T11:02:02+00:00",
+ "fetched_utc": "2026-12-31T12:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -103,7 +103,7 @@
   },
   {
    "source": "BleepingComputer",
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "published_utc": "2026-12-31T08:15:23+00:00",
    "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",

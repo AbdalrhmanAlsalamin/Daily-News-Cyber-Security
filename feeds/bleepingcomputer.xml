@@ -11,13 +11,13 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 31 Dec 2026 11:01:49 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 11:59:41 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
  <item>
-        <title>Vim flaw lets a crafted text file run commands when opened</title>
+        <title>New Vim flaw allows Linux, macOS command execution when opening files</title>
         <link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</link>
         <pubDate>Thu, 31 Dec 2026 03:15:23 -0500</pubDate>
         <dc:creator>Ionut Ilascu</dc:creator>
