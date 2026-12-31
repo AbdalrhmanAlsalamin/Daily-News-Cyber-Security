@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T03:01:47+00:00",
+ "fetched_utc": "2026-12-31T09:01:54+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,53 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "published_utc": "2026-12-31T08:51:31+00:00",
+   "description": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "published_utc": "2026-12-31T08:48:35+00:00",
+   "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "published_utc": "2026-12-31T08:34:19+00:00",
+   "description": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+   "categories": []
+  },
+  {
+   "source": "SecurityWeek",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "published_utc": "2026-12-31T08:33:19+00:00",
+   "description": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "categories": [
+    "Data Protection",
+    "Government",
+    "Featured",
+    "PQC"
+   ]
+  },
+  {
+   "source": "BleepingComputer",
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "published_utc": "2026-12-31T08:15:23+00:00",
+   "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "categories": [
+    "Security"
+   ]
+  },
   {
    "source": "The Hacker News",
    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -446,17 +493,6 @@
    "categories": []
   },
   {
-   "source": "BleepingComputer",
-   "title": "Microsoft Defender fails to block malicious sites on iPhones",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-   "published_utc": "2026-12-29T10:56:50+00:00",
-   "description": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-   "categories": [
-    "Microsoft",
-    "Security"
-   ]
-  },
-  {
    "source": "SecurityWeek",
    "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
    "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
@@ -471,22 +507,6 @@
     "exploited",
     "Featured",
     "vulnerability"
-   ]
-  },
-  {
-   "source": "SecurityWeek",
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "published_utc": "2026-12-29T10:25:43+00:00",
-   "description": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-   "categories": [
-    "Vulnerabilities",
-    "exploited",
-    "Featured",
-    "Halo2Shell",
-    "HaloPSA",
-    "vulnerability",
-    "Zero-Day"
    ]
   },
   {
@@ -762,35 +782,11 @@
    "categories": []
   },
   {
-   "source": "The Hacker News",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "published_utc": "2026-12-24T14:06:20+00:00",
-   "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
-   "categories": []
-  },
-  {
    "source": "Dark Reading",
    "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
    "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
    "published_utc": "2026-12-24T14:00:33+00:00",
    "description": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "published_utc": "2026-12-24T09:24:19+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "published_utc": "2026-12-24T09:24:16+00:00",
-   "description": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
    "categories": []
   },
   {

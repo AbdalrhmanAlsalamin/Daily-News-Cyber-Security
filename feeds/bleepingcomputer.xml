@@ -11,11 +11,23 @@
 
         <link>https://www.bleepingcomputer.com/</link>
         <description>BleepingComputer - All Stories</description>
-        <pubDate>Thu, 31 Dec 2026 08:01:43 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 09:01:46 GMT</pubDate>
         <generator>https://www.bleepingcomputer.com/</generator>
         <language>en</language>
         <atom:link href="https://www.bleepingcomputer.com/feed/" rel="self" type="application/rss+xml" />
         
+ <item>
+        <title>Vim flaw lets a crafted text file run commands when opened</title>
+        <link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</link>
+        <pubDate>Thu, 31 Dec 2026 03:15:23 -0500</pubDate>
+        <dc:creator>Ionut Ilascu</dc:creator>
+        
+        <category><![CDATA[Security]]></category>
+
+        <guid>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</guid>
+        <description><![CDATA[A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]]]></description>
+ </item>
+
  <item>
         <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
         <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
@@ -192,20 +204,6 @@
 
         <guid>https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/</guid>
         <description><![CDATA[Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]]]></description>
- </item>
-
- <item>
-        <title>Microsoft Defender fails to block malicious sites on iPhones</title>
-        <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/</link>
-        <pubDate>Tue, 29 Dec 2026 05:56:50 -0500</pubDate>
-        <dc:creator>Sergiu Gatlan</dc:creator>
-        
-        <category><![CDATA[Microsoft]]></category>
-
-        <category><![CDATA[Security]]></category>
-
-        <guid>https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/</guid>
-        <description><![CDATA[Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]]]></description>
  </item>
 
 </channel>
