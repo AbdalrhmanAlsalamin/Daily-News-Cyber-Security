@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2027-01-01T07:02:03+00:00",
+ "fetched_utc": "2027-01-01T08:02:25+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,22 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "published_utc": "2027-01-01T07:02:29+00:00",
+   "description": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "published_utc": "2027-01-01T06:54:38+00:00",
+   "description": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -765,22 +781,6 @@
    "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
    "published_utc": "2026-12-25T10:01:01+00:00",
    "description": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "published_utc": "2026-12-25T09:15:38+00:00",
-   "description": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "published_utc": "2026-12-25T06:53:34+00:00",
-   "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
    "categories": []
   },
   {
