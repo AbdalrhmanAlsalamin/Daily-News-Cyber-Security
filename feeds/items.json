@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2026-12-31T21:01:44+00:00",
+ "fetched_utc": "2027-01-01T03:01:52+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,14 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "published_utc": "2027-01-01T02:03:26+00:00",
+   "description": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+   "categories": []
+  },
   {
    "source": "BleepingComputer",
    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -773,14 +781,6 @@
    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
    "published_utc": "2026-12-25T06:09:38+00:00",
    "description": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "published_utc": "2026-12-25T05:46:28+00:00",
-   "description": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
    "categories": []
   },
   {
