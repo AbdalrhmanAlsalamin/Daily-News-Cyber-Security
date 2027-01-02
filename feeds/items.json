@@ -1,5 +1,5 @@
 {
- "fetched_utc": "2027-01-02T12:01:53+00:00",
+ "fetched_utc": "2027-01-02T13:01:57+00:00",
  "status": {
   "The Hacker News": {
    "ok": true,
@@ -23,6 +23,30 @@
   }
  },
  "items": [
+  {
+   "source": "The Hacker News",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "published_utc": "2027-01-02T12:30:52+00:00",
+   "description": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "published_utc": "2027-01-02T12:25:16+00:00",
+   "description": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+   "categories": []
+  },
+  {
+   "source": "The Hacker News",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "published_utc": "2027-01-02T12:00:38+00:00",
+   "description": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they can sign in to their central AlmaLinux account again. None of the tracker's",
+   "categories": []
+  },
   {
    "source": "The Hacker News",
    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -757,30 +781,6 @@
    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
    "published_utc": "2026-12-28T03:04:29+00:00",
    "description": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "published_utc": "2026-12-26T08:47:44+00:00",
-   "description": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-   "published_utc": "2026-12-26T06:46:11+00:00",
-   "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-   "categories": []
-  },
-  {
-   "source": "The Hacker News",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "published_utc": "2026-12-25T22:10:54+00:00",
-   "description": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
    "categories": []
   },
   {
